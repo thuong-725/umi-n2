@@ -1,0 +1,112 @@
+[
+ {
+  "id": 1,
+  "title": "Con người, sinh hoạt, thủ tục",
+  "range": [
+   11,
+   79
+  ],
+  "defaultDone": true,
+  "kind": "vocab"
+ },
+ {
+  "id": 2,
+  "title": "Tiền bạc, cảm xúc, động từ hành động",
+  "range": [
+   80,
+   160
+  ],
+  "defaultDone": false,
+  "kind": "vocab"
+ },
+ {
+  "id": 101,
+  "title": "Ngữ pháp Unit 01 · mẫu 1–12",
+  "range": [
+   1,
+   12
+  ],
+  "defaultDone": false,
+  "kind": "grammar"
+ },
+ {
+  "id": 102,
+  "title": "Ngữ pháp Unit 02 · mẫu 13–23",
+  "range": [
+   13,
+   23
+  ],
+  "defaultDone": false,
+  "kind": "grammar"
+ },
+ {
+  "id": 103,
+  "title": "Ngữ pháp Unit 03 · mẫu 24–36",
+  "range": [
+   24,
+   36
+  ],
+  "defaultDone": false,
+  "kind": "grammar"
+ },
+ {
+  "id": 104,
+  "title": "Ngữ pháp Unit 04 · mẫu 37–48",
+  "range": [
+   37,
+   48
+  ],
+  "defaultDone": false,
+  "kind": "grammar"
+ },
+ {
+  "id": 105,
+  "title": "Ngữ pháp Unit 05 · mẫu 49–60",
+  "range": [
+   49,
+   60
+  ],
+  "defaultDone": false,
+  "kind": "grammar"
+ },
+ {
+  "id": 106,
+  "title": "Ngữ pháp Unit 06 · mẫu 61–72",
+  "range": [
+   61,
+   72
+  ],
+  "defaultDone": false,
+  "kind": "grammar"
+ },
+ {
+  "id": 107,
+  "title": "Ngữ pháp Unit 07 · mẫu 73–86",
+  "range": [
+   73,
+   86
+  ],
+  "defaultDone": false,
+  "kind": "grammar"
+ },
+ {
+  "id": 108,
+  "title": "Ngữ pháp Unit 08 · mẫu 87–98",
+  "range": [
+   87,
+   98
+  ],
+  "defaultDone": false,
+  "kind": "grammar"
+ },
+ {
+  "id": 109,
+  "title": "Ngữ pháp Unit 09 · mẫu 99–110",
+  "range": [
+   99,
+   110
+  ],
+  "defaultDone": false,
+  "kind": "grammar"
+ }
+]

@@ -1,0 +1,669 @@
+[
+  {
+    "id": "g001",
+    "lesson": 101,
+    "pattern": "〜ことだ",
+    "connection": "V辞書形／Vない形 + ことだ",
+    "meaning": {
+      "vi": "nên…, tốt nhất là…",
+      "en": "you should; the best thing is to",
+      "zh": "最好…；应该…"
+    },
+    "nuance": "Dùng để khuyên một cách trực tiếp, thường là người trên nói với người dưới hoặc khuyên chung chung; không dùng với cấp trên. Khác 〜べきだ (nghĩa vụ, lẽ phải) và mềm hơn mệnh lệnh nhưng mạnh hơn 〜ほうがいい.",
+    "similar": [
+      "g044",
+      "g075",
+      "g006"
+    ],
+    "examples": [
+      {
+        "ja": "日本語が上手になりたいなら、毎日少しでも日本語を話すことだ。",
+        "blank": "日本語が上手になりたいなら、毎日少しでも日本語を話す＿＿。",
+        "vi": "Nếu muốn giỏi tiếng Nhật thì nên nói tiếng Nhật mỗi ngày, dù chỉ một chút.",
+        "en": "If you want to get good at Japanese, the key is to speak it every day, even just a little.",
+        "zh": "想把日语学好的话，最好每天都说一点日语。"
+      },
+      {
+        "ja": "風邪を早く治したければ、無理をしないでゆっくり寝ることだ。",
+        "blank": "風邪を早く治したければ、無理をしないでゆっくり寝る＿＿。",
+        "vi": "Muốn nhanh khỏi cảm thì đừng cố sức, hãy ngủ cho thật đủ.",
+        "en": "If you want to get over your cold quickly, don't push yourself—just get plenty of sleep.",
+        "zh": "想让感冒快点好，就别勉强，好好睡一觉。"
+      },
+      {
+        "ja": "面接で緊張しないためには、あまり結果のことを考えないことだ。",
+        "blank": "面接で緊張しないためには、あまり結果のことを考えない＿＿。",
+        "vi": "Để không căng thẳng khi phỏng vấn, tốt nhất là đừng nghĩ quá nhiều về kết quả.",
+        "en": "To avoid getting nervous at an interview, it's best not to think too much about the outcome.",
+        "zh": "为了面试时不紧张，最好别太去想结果。"
+      }
+    ],
+    "order": [
+      {
+        "before": "引っ越しの費用を安くしたいなら、",
+        "pieces": [
+          "繁忙期の",
+          "三月を",
+          "避ける",
+          "ことだ"
+        ],
+        "after": "。",
+        "star": 2,
+        "vi": "Nếu muốn giảm chi phí chuyển nhà thì nên tránh tháng Ba, mùa cao điểm.",
+        "en": "If you want to keep moving costs down, you should avoid March, the busy season.",
+        "zh": "想降低搬家费用的话，最好避开三月这个旺季。"
+      }
+    ]
+  },
+  {
+    "id": "g002",
+    "lesson": 101,
+    "pattern": "〜ことだから",
+    "connection": "Nの + ことだから",
+    "meaning": {
+      "vi": "vì là (người đó) nên chắc…",
+      "en": "knowing ~; since it's ~ (we're talking about)",
+      "zh": "因为是…（所以一定）"
+    },
+    "nuance": "Dựa vào tính cách, thói quen đã biết của người/vật (thường là người quen) để phán đoán; vế sau hay đi với きっと、〜だろう、〜に違いない. Khác 〜から thông thường ở chỗ lý do là \"bản chất\" của đối tượng chứ không phải một sự việc cụ thể.",
+    "similar": [
+      "g069",
+      "g070"
+    ],
+    "examples": [
+      {
+        "ja": "時間にうるさい田中さんのことだから、もう駅に着いているだろう。",
+        "blank": "時間にうるさい田中さんの＿＿、もう駅に着いているだろう。",
+        "vi": "Anh Tanaka vốn khắt khe về giờ giấc, chắc giờ đã đến ga rồi.",
+        "en": "Knowing Mr. Tanaka, who's so strict about time, he's probably already at the station.",
+        "zh": "田中先生对时间那么讲究，现在大概已经到车站了吧。"
+      },
+      {
+        "ja": "優しい母のことだから、きちんと話せばきっとわかってくれる。",
+        "blank": "優しい母の＿＿、きちんと話せばきっとわかってくれる。",
+        "vi": "Mẹ tôi vốn hiền, nói chuyện đàng hoàng thì chắc chắn mẹ sẽ hiểu.",
+        "en": "My mother is so kind—if I explain properly, she'll surely understand.",
+        "zh": "妈妈那么温柔，好好跟她说的话她一定会理解的。"
+      },
+      {
+        "ja": "人気のある店のことだから、週末は予約しないと入れないと思う。",
+        "blank": "人気のある店の＿＿、週末は予約しないと入れないと思う。",
+        "vi": "Quán đó nổi tiếng, nên cuối tuần không đặt trước chắc không vào được đâu.",
+        "en": "It's a popular restaurant, so I don't think you can get in on weekends without a reservation.",
+        "zh": "那是家很火的店，周末不预约的话恐怕进不去。"
+      }
+    ],
+    "order": [
+      {
+        "before": "忘れっぽい",
+        "pieces": [
+          "弟の",
+          "ことだから、",
+          "また傘を",
+          "置いてきた"
+        ],
+        "after": "に違いない。",
+        "star": 1,
+        "vi": "Em trai tôi hay quên, chắc chắn lại để quên ô ở đâu rồi.",
+        "en": "Knowing my forgetful little brother, he must have left his umbrella somewhere again.",
+        "zh": "弟弟那么健忘，肯定又把伞落在哪儿了。"
+      }
+    ]
+  },
+  {
+    "id": "g003",
+    "lesson": 101,
+    "pattern": "〜ことに",
+    "connection": "Vた形／Aい／Aな-な + ことに",
+    "meaning": {
+      "vi": "điều (đáng…) là…",
+      "en": "to one's ~ (surprise, regret…)",
+      "zh": "令人…的是"
+    },
+    "nuance": "Văn viết, đi với từ chỉ cảm xúc (驚いた、うれしい、残念な、ありがたい) để nêu cảm xúc của người nói trước rồi mới nói sự việc. Không dùng với động từ ý chí hay thể khả năng; khác 〜なんて／とは (đặt cảm xúc ở cuối câu).",
+    "similar": [
+      "g041",
+      "g063"
+    ],
+    "examples": [
+      {
+        "ja": "驚いたことに、十年ぶりに会った友人は同じ会社で働いていた。",
+        "blank": "驚いた＿＿、十年ぶりに会った友人は同じ会社で働いていた。",
+        "vi": "Ngạc nhiên thay, người bạn gặp lại sau mười năm lại đang làm cùng công ty với tôi.",
+        "en": "To my surprise, the friend I met for the first time in ten years was working at the same company.",
+        "zh": "令人惊讶的是，十年没见的朋友竟然和我在同一家公司工作。"
+      },
+      {
+        "ja": "残念なことに、楽しみにしていた花火大会は雨で中止になった。",
+        "blank": "残念な＿＿、楽しみにしていた花火大会は雨で中止になった。",
+        "vi": "Đáng tiếc là lễ hội pháo hoa tôi mong chờ đã bị hủy vì mưa.",
+        "en": "Unfortunately, the fireworks festival I'd been looking forward to was cancelled due to rain.",
+        "zh": "遗憾的是，我一直期待的烟花大会因为下雨取消了。"
+      },
+      {
+        "ja": "うれしいことに、留学中にお世話になった先生から手紙が届いた。",
+        "blank": "うれしい＿＿、留学中にお世話になった先生から手紙が届いた。",
+        "vi": "Vui thay, tôi nhận được thư của thầy giáo đã giúp đỡ tôi khi du học.",
+        "en": "To my delight, I received a letter from a teacher who looked after me while I was studying abroad.",
+        "zh": "令人高兴的是，我收到了留学期间照顾过我的老师寄来的信。"
+      }
+    ],
+    "order": [
+      {
+        "before": "旅行中に財布を落としたが、",
+        "pieces": [
+          "ありがたい",
+          "ことに",
+          "中身は",
+          "全部"
+        ],
+        "after": "そのまま戻ってきた。",
+        "star": 1,
+        "vi": "Tôi làm rơi ví khi đi du lịch, nhưng may mắn thay mọi thứ bên trong đều được trả lại nguyên vẹn.",
+        "en": "I dropped my wallet while traveling, but thankfully it came back with everything still inside.",
+        "zh": "旅行时把钱包弄丢了，值得庆幸的是里面的东西原封不动地全都找回来了。"
+      }
+    ]
+  },
+  {
+    "id": "g004",
+    "lesson": 101,
+    "pattern": "〜ことなく",
+    "connection": "V辞書形 + ことなく",
+    "meaning": {
+      "vi": "mà không…, không hề…",
+      "en": "without ~ing",
+      "zh": "不…（而）；没有…"
+    },
+    "nuance": "Văn viết, trang trọng hơn 〜ないで／〜ずに. Thường nhấn mạnh việc lẽ ra có thể xảy ra nhưng đã không xảy ra (休むことなく、あきらめることなく).",
+    "similar": [
+      "g080",
+      "g056"
+    ],
+    "examples": [
+      {
+        "ja": "彼は三年間一日も休むことなく、ジョギングを続けている。",
+        "blank": "彼は三年間一日も休む＿＿、ジョギングを続けている。",
+        "vi": "Suốt ba năm, anh ấy vẫn chạy bộ đều đặn không nghỉ ngày nào.",
+        "en": "He has kept up his jogging for three years without missing a single day.",
+        "zh": "他三年来一天也没休息，一直坚持慢跑。"
+      },
+      {
+        "ja": "失敗を恐れることなく、新しいことに挑戦してほしい。",
+        "blank": "失敗を恐れる＿＿、新しいことに挑戦してほしい。",
+        "vi": "Tôi mong bạn hãy thử sức với điều mới mà không sợ thất bại.",
+        "en": "I hope you'll take on new challenges without fearing failure.",
+        "zh": "希望你不要害怕失败，勇于挑战新事物。"
+      },
+      {
+        "ja": "荷物は一度も開けられることなく、無事に届いた。",
+        "blank": "荷物は一度も開けられる＿＿、無事に届いた。",
+        "vi": "Hành lý đã đến nơi an toàn mà không bị mở ra lần nào.",
+        "en": "The package arrived safely without ever being opened.",
+        "zh": "包裹一次也没被打开过，平安送到了。"
+      }
+    ],
+    "order": [
+      {
+        "before": "その作家は",
+        "pieces": [
+          "周りの",
+          "評価を",
+          "気にする",
+          "ことなく"
+        ],
+        "after": "、自分の書きたい作品を書き続けた。",
+        "star": 2,
+        "vi": "Nhà văn ấy vẫn tiếp tục viết những tác phẩm mình muốn viết mà không bận tâm đến đánh giá của người xung quanh.",
+        "en": "That writer kept writing the works he wanted to write, without worrying about what others thought.",
+        "zh": "那位作家不在意周围的评价，一直写着自己想写的作品。"
+      }
+    ]
+  },
+  {
+    "id": "g005",
+    "lesson": 101,
+    "pattern": "〜ものの",
+    "connection": "普通形（Aな-な／Nである）+ ものの",
+    "meaning": {
+      "vi": "tuy… nhưng…",
+      "en": "although, but",
+      "zh": "虽然…但是"
+    },
+    "nuance": "Văn viết; vế trước thừa nhận một sự thật, vế sau là điều không như mong đợi (thường là chưa làm được, chưa tiến triển). Hay gặp dạng 〜とはいうものの. Vế sau không dùng mệnh lệnh hay ý chí.",
+    "similar": [
+      "g047",
+      "g091",
+      "g015"
+    ],
+    "examples": [
+      {
+        "ja": "運転免許は取ったものの、ほとんど車に乗っていない。",
+        "blank": "運転免許は取った＿＿、ほとんど車に乗っていない。",
+        "vi": "Tuy đã lấy được bằng lái nhưng tôi hầu như không lái xe.",
+        "en": "Although I got my driver's license, I hardly ever drive.",
+        "zh": "虽然考了驾照，但几乎没开过车。"
+      },
+      {
+        "ja": "新しいパソコンを買ったものの、使い方がよくわからない。",
+        "blank": "新しいパソコンを買った＿＿、使い方がよくわからない。",
+        "vi": "Tuy đã mua máy tính mới nhưng tôi chưa rõ cách dùng lắm.",
+        "en": "I bought a new computer, but I don't really know how to use it.",
+        "zh": "虽然买了新电脑，但不太会用。"
+      },
+      {
+        "ja": "春になったとはいうものの、朝晩はまだ寒い。",
+        "blank": "春になったとはいう＿＿、朝晩はまだ寒い。",
+        "vi": "Tuy nói là đã sang xuân nhưng sáng tối vẫn còn lạnh.",
+        "en": "Although spring has supposedly arrived, mornings and evenings are still cold.",
+        "zh": "虽说已经到了春天，但早晚还是很冷。"
+      }
+    ],
+    "order": [
+      {
+        "before": "旅行の計画を",
+        "pieces": [
+          "立てた",
+          "ものの、",
+          "休みが",
+          "取れるか"
+        ],
+        "after": "まだわからない。",
+        "star": 1,
+        "vi": "Tuy đã lên kế hoạch du lịch nhưng tôi vẫn chưa biết có xin nghỉ được không.",
+        "en": "I've made travel plans, but I still don't know if I can get time off.",
+        "zh": "虽然制定了旅行计划，但还不知道能不能请到假。"
+      }
+    ]
+  },
+  {
+    "id": "g006",
+    "lesson": 101,
+    "pattern": "〜ものだ／ものではない",
+    "connection": "V辞書形／Vない形 + ものだ（ものではない）；Vた形 + ものだ；普通形 + ものだ",
+    "meaning": {
+      "vi": "lẽ thường là…; hồi đó hay…; thật là…",
+      "en": "one should; used to; how ~ it is",
+      "zh": "应该…；（以前）常常…；真是…啊"
+    },
+    "nuance": "Ba nghĩa chính: (1) lẽ thường, lời khuyên mang tính xã hội (〜ものだ／〜ものではない = nên/không nên); (2) Vたものだ: hồi tưởng việc hay làm trong quá khứ; (3) cảm thán (早いものだ). Khác 〜べきだ ở chỗ nói về lẽ thường chung chứ không phải nghĩa vụ cụ thể.",
+    "similar": [
+      "g044",
+      "g065",
+      "g001"
+    ],
+    "examples": [
+      {
+        "ja": "人の悪口は言うものではない。",
+        "blank": "人の悪口は言う＿＿。",
+        "vi": "Không nên nói xấu người khác.",
+        "en": "You shouldn't speak ill of others.",
+        "zh": "不应该说别人的坏话。"
+      },
+      {
+        "ja": "子どものころは、暗くなるまで近所の公園で遊んだものだ。",
+        "blank": "子どものころは、暗くなるまで近所の公園で遊んだ＿＿。",
+        "vi": "Hồi nhỏ, tôi thường chơi ở công viên gần nhà đến tận khi trời tối.",
+        "en": "As a child, I used to play in the neighborhood park until it got dark.",
+        "zh": "小时候，我常常在附近的公园玩到天黑。"
+      },
+      {
+        "ja": "時間がたつのは本当に早いものだ。",
+        "blank": "時間がたつのは本当に早い＿＿。",
+        "vi": "Thời gian trôi thật nhanh.",
+        "en": "How quickly time flies.",
+        "zh": "时间过得真快啊。"
+      }
+    ],
+    "order": [
+      {
+        "before": "目上の人に",
+        "pieces": [
+          "会ったら",
+          "自分から",
+          "あいさつする",
+          "ものだ"
+        ],
+        "after": "。",
+        "star": 2,
+        "vi": "Gặp người trên thì nên chủ động chào hỏi.",
+        "en": "When you meet someone senior to you, you should greet them first.",
+        "zh": "遇到长辈或上司，应该主动打招呼。"
+      }
+    ]
+  },
+  {
+    "id": "g007",
+    "lesson": 101,
+    "pattern": "〜ないものか／ないものだろうか",
+    "connection": "Vない形（thường là thể khả năng）+ ものか／ものだろうか",
+    "meaning": {
+      "vi": "không có cách nào… được sao",
+      "en": "isn't there some way to ~?",
+      "zh": "难道不能…吗；能不能…呢"
+    },
+    "nuance": "Diễn tả mong muốn tha thiết điều khó thực hiện; hay đi với 何とか、どうにか và động từ thể khả năng. Đừng nhầm với 〜ものか (phản ngữ: \"không đời nào\").",
+    "similar": [
+      "g093",
+      "g106"
+    ],
+    "examples": [
+      {
+        "ja": "何とかして終電に間に合わないものか。",
+        "blank": "何とかして終電に間に合わ＿＿。",
+        "vi": "Có cách nào kịp chuyến tàu cuối không nhỉ.",
+        "en": "Isn't there some way I can make the last train?",
+        "zh": "有没有什么办法能赶上末班车呢？"
+      },
+      {
+        "ja": "この渋滞、もう少し早く抜けられないものだろうか。",
+        "blank": "この渋滞、もう少し早く抜けられ＿＿。",
+        "vi": "Không biết có cách nào thoát khỏi đám kẹt xe này nhanh hơn chút không.",
+        "en": "Isn't there some way to get out of this traffic jam a bit faster?",
+        "zh": "这堵车，就不能早点儿走出去吗？"
+      },
+      {
+        "ja": "毎朝の満員電車、どうにかならないものか。",
+        "blank": "毎朝の満員電車、どうにかなら＿＿。",
+        "vi": "Tàu chật cứng mỗi sáng, không có cách nào cải thiện được sao.",
+        "en": "Can't something be done about the packed trains every morning?",
+        "zh": "每天早上的满员电车，就没有什么办法吗？"
+      }
+    ],
+    "order": [
+      {
+        "before": "忙しい毎日だが、",
+        "pieces": [
+          "家族と",
+          "過ごす時間を",
+          "もっと増やせ",
+          "ないものだろうか"
+        ],
+        "after": "。",
+        "star": 2,
+        "vi": "Ngày nào cũng bận rộn, nhưng không biết có cách nào dành thêm thời gian cho gia đình không.",
+        "en": "Every day is busy, but isn't there some way to spend more time with my family?",
+        "zh": "每天都很忙，难道就不能多些和家人在一起的时间吗？"
+      }
+    ]
+  },
+  {
+    "id": "g008",
+    "lesson": 101,
+    "pattern": "〜ばかりか",
+    "connection": "N／普通形（Aな-な／Nである）+ ばかりか",
+    "meaning": {
+      "vi": "không chỉ… mà còn…",
+      "en": "not only ~ but also",
+      "zh": "不仅…而且；不但…反而"
+    },
+    "nuance": "Văn viết; vế sau thường có も／まで／さえ, mức độ tăng dần. Dùng được cho cả điều tốt lẫn xấu. Vế sau không dùng mệnh lệnh, ý chí (khi đó dùng 〜だけでなく).",
+    "similar": [
+      "g096",
+      "g067",
+      "g076"
+    ],
+    "examples": [
+      {
+        "ja": "彼女は英語ばかりか、フランス語やスペイン語も話せる。",
+        "blank": "彼女は英語＿＿、フランス語やスペイン語も話せる。",
+        "vi": "Cô ấy không chỉ nói được tiếng Anh mà còn nói được cả tiếng Pháp và tiếng Tây Ban Nha.",
+        "en": "She can speak not only English but also French and Spanish.",
+        "zh": "她不仅会说英语，还会说法语和西班牙语。"
+      },
+      {
+        "ja": "薬を飲んだが、熱が下がらないばかりか、せきまで出てきた。",
+        "blank": "薬を飲んだが、熱が下がらない＿＿、せきまで出てきた。",
+        "vi": "Tôi đã uống thuốc nhưng không những không hạ sốt mà còn bắt đầu ho nữa.",
+        "en": "I took medicine, but not only did my fever not go down, I even started coughing.",
+        "zh": "吃了药，不但没退烧，反而还咳嗽起来了。"
+      },
+      {
+        "ja": "この店は値段が安いばかりか、店員の対応もとても丁寧だ。",
+        "blank": "この店は値段が安い＿＿、店員の対応もとても丁寧だ。",
+        "vi": "Cửa hàng này không chỉ rẻ mà nhân viên còn phục vụ rất chu đáo.",
+        "en": "This shop is not only cheap, but the staff are very courteous too.",
+        "zh": "这家店不仅价格便宜，店员的服务也非常周到。"
+      }
+    ],
+    "order": [
+      {
+        "before": "新しい課長は",
+        "pieces": [
+          "仕事が",
+          "できる",
+          "ばかりか、",
+          "部下の相談にも"
+        ],
+        "after": "親身に乗ってくれる。",
+        "star": 2,
+        "vi": "Trưởng phòng mới không chỉ giỏi việc mà còn tận tình lắng nghe tâm sự của cấp dưới.",
+        "en": "The new section chief is not only good at his job but also sincerely listens to his staff's problems.",
+        "zh": "新来的科长不仅工作能干，还会热心地倾听下属的烦恼。"
+      }
+    ]
+  },
+  {
+    "id": "g009",
+    "lesson": 101,
+    "pattern": "〜ばかりだ",
+    "connection": "V辞書形 + ばかりだ",
+    "meaning": {
+      "vi": "ngày càng… (theo chiều xấu)",
+      "en": "just keeps ~ing (getting worse)",
+      "zh": "越来越…；一直…下去"
+    },
+    "nuance": "Diễn tả sự thay đổi chỉ theo một chiều, thường là chiều xấu (悪くなる、増える、減る). Đi với V辞書形; đừng nhầm với Vたばかりだ (vừa mới). Gần nghĩa với 〜一方だ.",
+    "similar": [
+      "g027",
+      "g058"
+    ],
+    "examples": [
+      {
+        "ja": "円安で、輸入品の値段は上がるばかりだ。",
+        "blank": "円安で、輸入品の値段は上がる＿＿。",
+        "vi": "Do đồng yên mất giá, giá hàng nhập khẩu cứ tăng mãi.",
+        "en": "With the weak yen, import prices just keep rising.",
+        "zh": "由于日元贬值，进口商品的价格一直在涨。"
+      },
+      {
+        "ja": "薬を飲んでいるのに、腰の痛みはひどくなるばかりだ。",
+        "blank": "薬を飲んでいるのに、腰の痛みはひどくなる＿＿。",
+        "vi": "Dù đang uống thuốc mà cơn đau lưng cứ ngày càng nặng hơn.",
+        "en": "Even though I'm taking medicine, my back pain just keeps getting worse.",
+        "zh": "明明在吃药，腰疼却越来越厉害。"
+      },
+      {
+        "ja": "駅前に大きなスーパーができてから、商店街の客は減るばかりだ。",
+        "blank": "駅前に大きなスーパーができてから、商店街の客は減る＿＿。",
+        "vi": "Từ khi có siêu thị lớn trước ga, khách ở khu phố mua sắm cứ giảm dần.",
+        "en": "Since a big supermarket opened in front of the station, the shopping street keeps losing customers.",
+        "zh": "自从车站前开了大超市，商店街的顾客越来越少了。"
+      }
+    ],
+    "order": [
+      {
+        "before": "仕事を後回しにしていたら、",
+        "pieces": [
+          "やらなければ",
+          "ならないことが",
+          "たまる",
+          "ばかりだ"
+        ],
+        "after": "。",
+        "star": 2,
+        "vi": "Cứ trì hoãn công việc, thế là những việc phải làm cứ dồn lại mãi.",
+        "en": "Because I kept putting work off, the things I have to do just keep piling up.",
+        "zh": "一直把工作往后拖，结果要做的事越积越多。"
+      }
+    ]
+  },
+  {
+    "id": "g010",
+    "lesson": 101,
+    "pattern": "〜上（に）",
+    "connection": "Nの／普通形（Aな-な／Nである）+ 上（に）",
+    "meaning": {
+      "vi": "không những… mà còn…",
+      "en": "in addition to; on top of",
+      "zh": "不仅…而且；再加上"
+    },
+    "nuance": "Thêm một thông tin cùng chiều (tốt + tốt, xấu + xấu). Vế sau không dùng mệnh lệnh, rủ rê. Đừng nhầm với 〜上で (sau khi/trong việc) và 〜上は (một khi đã).",
+    "similar": [
+      "g008",
+      "g012",
+      "g096"
+    ],
+    "examples": [
+      {
+        "ja": "この部屋は駅から近い上に、家賃も安い。",
+        "blank": "この部屋は駅から近い＿＿、家賃も安い。",
+        "vi": "Căn phòng này không chỉ gần ga mà tiền thuê còn rẻ.",
+        "en": "This apartment is close to the station, and on top of that, the rent is cheap.",
+        "zh": "这个房间离车站近，而且房租也便宜。"
+      },
+      {
+        "ja": "昨日は道に迷った上に、雨にまで降られて大変だった。",
+        "blank": "昨日は道に迷った＿＿、雨にまで降られて大変だった。",
+        "vi": "Hôm qua vừa lạc đường lại còn bị mắc mưa, thật vất vả.",
+        "en": "Yesterday I got lost, and on top of that I got caught in the rain—it was awful.",
+        "zh": "昨天不但迷了路，还淋了雨，真够呛。"
+      },
+      {
+        "ja": "彼女は優秀な上に、誰に対しても親切だ。",
+        "blank": "彼女は優秀な＿＿、誰に対しても親切だ。",
+        "vi": "Cô ấy không chỉ giỏi giang mà còn tử tế với mọi người.",
+        "en": "She is not only talented but also kind to everyone.",
+        "zh": "她不仅优秀，而且对谁都很亲切。"
+      }
+    ],
+    "order": [
+      {
+        "before": "このレストランは",
+        "pieces": [
+          "料理が",
+          "おいしい",
+          "上に、",
+          "眺めも"
+        ],
+        "after": "すばらしい。",
+        "star": 2,
+        "vi": "Nhà hàng này không chỉ có đồ ăn ngon mà quang cảnh cũng tuyệt vời.",
+        "en": "This restaurant has delicious food, and the view is wonderful too.",
+        "zh": "这家餐厅不仅菜好吃，景色也很棒。"
+      }
+    ]
+  },
+  {
+    "id": "g011",
+    "lesson": 101,
+    "pattern": "〜以上（は）／上は",
+    "connection": "V普通形（Nである／Aな-である）+ 以上（は）；Vた形／V辞書形 + 上は",
+    "meaning": {
+      "vi": "một khi đã… thì (phải)…",
+      "en": "now that; since",
+      "zh": "既然…就"
+    },
+    "nuance": "Vế sau là quyết tâm, nghĩa vụ, phán đoán, lời khuyên (〜なければならない、〜べきだ、〜つもりだ). 上は cứng và trang trọng hơn 以上. Gần nghĩa với 〜からには; đừng nhầm 上は với 上に (thêm vào).",
+    "similar": [
+      "g010",
+      "g044",
+      "g098"
+    ],
+    "examples": [
+      {
+        "ja": "約束した以上、守らなければならない。",
+        "blank": "約束した＿＿、守らなければならない。",
+        "vi": "Một khi đã hứa thì phải giữ lời.",
+        "en": "Now that you've made a promise, you have to keep it.",
+        "zh": "既然答应了，就必须遵守。"
+      },
+      {
+        "ja": "留学すると決めた以上は、途中であきらめるつもりはない。",
+        "blank": "留学すると決めた＿＿、途中であきらめるつもりはない。",
+        "vi": "Một khi đã quyết định đi du học thì tôi không định bỏ cuộc giữa chừng.",
+        "en": "Now that I've decided to study abroad, I have no intention of giving up halfway.",
+        "zh": "既然决定去留学了，我就不打算中途放弃。"
+      },
+      {
+        "ja": "こうなった上は、正直にすべてを話すしかない。",
+        "blank": "こうなった＿＿、正直にすべてを話すしかない。",
+        "vi": "Sự việc đã đến nước này thì chỉ còn cách thành thật nói ra tất cả.",
+        "en": "Now that it's come to this, there's no choice but to tell everything honestly.",
+        "zh": "事已至此，只能老老实实全说出来了。"
+      }
+    ],
+    "order": [
+      {
+        "before": "チームの",
+        "pieces": [
+          "リーダーを",
+          "引き受けた",
+          "以上、",
+          "責任を持って"
+        ],
+        "after": "最後までやりたい。",
+        "star": 2,
+        "vi": "Một khi đã nhận làm trưởng nhóm thì tôi muốn làm có trách nhiệm đến cùng.",
+        "en": "Since I accepted the role of team leader, I want to see it through responsibly.",
+        "zh": "既然接下了团队负责人的职务，我就想负起责任做到最后。"
+      }
+    ]
+  },
+  {
+    "id": "g012",
+    "lesson": 101,
+    "pattern": "〜上で",
+    "connection": "Vた形／Nの + 上で（sau khi）；V辞書形／Nの + 上で（trong việc）",
+    "meaning": {
+      "vi": "sau khi… (rồi mới); khi…, trong việc…",
+      "en": "after ~ing; in ~ing",
+      "zh": "在…之后；在…方面"
+    },
+    "nuance": "(1) Vた／Nの上で: làm A xong rồi dựa vào đó mới làm B, hay dùng trong văn trang trọng, hướng dẫn. (2) V辞書形上で: \"khi/trong việc…\", nêu điều cần thiết cho việc đó. Đừng nhầm với 〜上に (thêm vào).",
+    "similar": [
+      "g072",
+      "g010",
+      "g084"
+    ],
+    "examples": [
+      {
+        "ja": "家族とよく相談した上で、転職するかどうか決めます。",
+        "blank": "家族とよく相談した＿＿、転職するかどうか決めます。",
+        "vi": "Tôi sẽ bàn bạc kỹ với gia đình rồi mới quyết định có chuyển việc hay không.",
+        "en": "I'll decide whether to change jobs after talking it over carefully with my family.",
+        "zh": "我会在和家人好好商量之后，再决定要不要换工作。"
+      },
+      {
+        "ja": "契約書の内容を確認した上で、サインしてください。",
+        "blank": "契約書の内容を確認した＿＿、サインしてください。",
+        "vi": "Hãy ký sau khi đã kiểm tra nội dung hợp đồng.",
+        "en": "Please sign after checking the contents of the contract.",
+        "zh": "请在确认合同内容之后签字。"
+      },
+      {
+        "ja": "外国で生活する上で、その国の習慣を知ることは大切だ。",
+        "blank": "外国で生活する＿＿、その国の習慣を知ることは大切だ。",
+        "vi": "Khi sinh sống ở nước ngoài, việc hiểu phong tục của nước đó là rất quan trọng.",
+        "en": "When living abroad, it's important to know the customs of that country.",
+        "zh": "在国外生活时，了解当地的习惯很重要。"
+      }
+    ],
+    "order": [
+      {
+        "before": "旅行の日程は、",
+        "pieces": [
+          "皆さんの",
+          "希望を",
+          "聞いた",
+          "上で"
+        ],
+        "after": "決めたいと思います。",
+        "star": 2,
+        "vi": "Lịch trình chuyến đi, tôi muốn quyết định sau khi nghe nguyện vọng của mọi người.",
+        "en": "I'd like to decide the travel schedule after hearing everyone's wishes.",
+        "zh": "旅行日程，我想在听取大家的意见之后再决定。"
+      }
+    ]
+  }
+]

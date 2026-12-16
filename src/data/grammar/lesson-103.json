@@ -1,0 +1,723 @@
+[
+  {
+    "id": "g024",
+    "lesson": 103,
+    "pattern": "〜に相違ない",
+    "connection": "普通形（Aな／N：だ không dùng）+ に相違ない",
+    "meaning": {
+      "vi": "chắc chắn là…",
+      "en": "there is no doubt that; must be",
+      "zh": "一定是…；肯定…"
+    },
+    "nuance": "Văn viết, cứng hơn 〜に違いない; diễn tả suy đoán có căn cứ, người nói tin gần như chắc chắn. Ít dùng trong hội thoại thường ngày.",
+    "similar": [
+      "g097",
+      "g065"
+    ],
+    "examples": [
+      {
+        "ja": "窓ガラスが割られている。犯人はここから入ったに相違ない。",
+        "blank": "窓ガラスが割られている。犯人はここから入った＿＿。",
+        "vi": "Kính cửa sổ bị đập vỡ. Chắc chắn thủ phạm đã vào từ đây.",
+        "en": "The window has been smashed. The culprit must have come in through here.",
+        "zh": "窗玻璃被打破了。犯人一定是从这里进来的。"
+      },
+      {
+        "ja": "これほど丁寧な仕事をするのは、ベテランの職人に相違ない。",
+        "blank": "これほど丁寧な仕事をするのは、ベテランの職人＿＿。",
+        "vi": "Làm việc tỉ mỉ đến thế này chắc chắn là một người thợ lành nghề.",
+        "en": "Work this careful must be that of a veteran craftsman.",
+        "zh": "做得这么精细的，肯定是老手工匠。"
+      },
+      {
+        "ja": "彼が青い顔をしているところを見ると、何か問題が起きたに相違ない。",
+        "blank": "彼が青い顔をしているところを見ると、何か問題が起きた＿＿。",
+        "vi": "Nhìn mặt anh ấy tái nhợt thế kia, chắc chắn đã có chuyện gì đó.",
+        "en": "Judging from how pale he looks, something must have gone wrong.",
+        "zh": "看他脸色发青，一定是出了什么问题。"
+      }
+    ],
+    "order": [
+      {
+        "before": "あれだけ練習してきた",
+        "pieces": [
+          "彼女なら",
+          "本番でも",
+          "実力を出せる",
+          "に相違ない"
+        ],
+        "after": "。",
+        "star": 2,
+        "vi": "Cô ấy đã luyện tập nhiều như thế, chắc chắn sẽ phát huy được thực lực ngay cả khi thi thật.",
+        "en": "Having practiced that much, she will surely show what she can do in the real performance.",
+        "zh": "她练习了那么多，正式上场时也一定能发挥出实力。"
+      }
+    ]
+  },
+  {
+    "id": "g025",
+    "lesson": 103,
+    "pattern": "〜得る（うる／える）",
+    "connection": "Vます形 + 得る（うる／える）／得ない（えない）",
+    "meaning": {
+      "vi": "có thể (xảy ra)",
+      "en": "can; could possibly",
+      "zh": "可能…；能够…"
+    },
+    "nuance": "Văn viết; nói về khả năng xảy ra về mặt lý thuyết (起こり得る、考え得る、あり得ない). Khẳng định đọc うる hoặc える, phủ định chỉ đọc えない. Không dùng để nói năng lực của người (×泳ぎ得る → 泳げる).",
+    "similar": [
+      "g083",
+      "g082"
+    ],
+    "examples": [
+      {
+        "ja": "大きな地震は、いつどこで起こり得る。",
+        "blank": "大きな地震は、いつどこで起こり＿＿。",
+        "vi": "Động đất lớn có thể xảy ra bất cứ lúc nào, ở bất cứ đâu.",
+        "en": "A major earthquake can happen anytime, anywhere.",
+        "zh": "大地震随时随地都可能发生。"
+      },
+      {
+        "ja": "考え得るすべての方法を試したが、うまくいかなかった。",
+        "blank": "考え＿＿すべての方法を試したが、うまくいかなかった。",
+        "vi": "Tôi đã thử mọi cách có thể nghĩ ra nhưng không thành công.",
+        "en": "I tried every method I could think of, but nothing worked.",
+        "zh": "能想到的方法都试过了，但都没成功。"
+      },
+      {
+        "ja": "あの真面目な彼が約束を破るなんて、あり得ない。",
+        "blank": "あの真面目な彼が約束を破るなんて、あり＿＿。",
+        "vi": "Người nghiêm túc như anh ấy mà lại thất hứa thì không thể nào.",
+        "en": "Someone as serious as him breaking a promise? That's impossible.",
+        "zh": "那么认真的他竟然会失约，这不可能。"
+      }
+    ],
+    "order": [
+      {
+        "before": "どんなに注意していても、",
+        "pieces": [
+          "この種の",
+          "事故は",
+          "起こり",
+          "得る"
+        ],
+        "after": "ことだ。",
+        "star": 1,
+        "vi": "Dù có cẩn thận đến đâu thì loại tai nạn này vẫn có thể xảy ra.",
+        "en": "No matter how careful you are, this kind of accident can still happen.",
+        "zh": "无论多么小心，这类事故都有可能发生。"
+      }
+    ]
+  },
+  {
+    "id": "g026",
+    "lesson": 103,
+    "pattern": "〜がたい",
+    "connection": "Vます形 + がたい",
+    "meaning": {
+      "vi": "khó mà…",
+      "en": "hard to ~; can hardly",
+      "zh": "难以…"
+    },
+    "nuance": "Khó về mặt tâm lý, cảm xúc (信じがたい、許しがたい、忘れがたい, 理解しがたい). Không dùng cho khó khăn về kỹ thuật/vật lý (×この漢字は書きがたい → 書きにくい).",
+    "similar": [
+      "g082",
+      "g106"
+    ],
+    "examples": [
+      {
+        "ja": "子どもを狙った犯罪は許しがたい。",
+        "blank": "子どもを狙った犯罪は許し＿＿。",
+        "vi": "Tội ác nhắm vào trẻ em thật khó mà tha thứ.",
+        "en": "Crimes targeting children are unforgivable.",
+        "zh": "针对儿童的犯罪令人难以原谅。"
+      },
+      {
+        "ja": "あんなに元気だった祖母が入院したとは、信じがたい。",
+        "blank": "あんなに元気だった祖母が入院したとは、信じ＿＿。",
+        "vi": "Bà vốn khỏe mạnh như thế mà lại phải nhập viện, thật khó tin.",
+        "en": "It's hard to believe that my grandmother, who was so healthy, is in the hospital.",
+        "zh": "那么硬朗的奶奶竟然住院了，真让人难以置信。"
+      },
+      {
+        "ja": "留学中に出会った人たちとの思い出は、忘れがたいものだ。",
+        "blank": "留学中に出会った人たちとの思い出は、忘れ＿＿ものだ。",
+        "vi": "Những kỷ niệm với những người tôi gặp khi du học thật khó quên.",
+        "en": "The memories of the people I met while studying abroad are hard to forget.",
+        "zh": "留学期间和遇到的人们之间的回忆，令人难以忘怀。"
+      }
+    ],
+    "order": [
+      {
+        "before": "社長の",
+        "pieces": [
+          "突然の",
+          "辞任は",
+          "社員にとって",
+          "受け入れがたい"
+        ],
+        "after": "ものだった。",
+        "star": 1,
+        "vi": "Việc giám đốc đột ngột từ chức là điều khó chấp nhận đối với nhân viên.",
+        "en": "The president's sudden resignation was hard for the employees to accept.",
+        "zh": "社长的突然辞职，对员工来说是难以接受的。"
+      }
+    ]
+  },
+  {
+    "id": "g027",
+    "lesson": 103,
+    "pattern": "〜一方（で）",
+    "connection": "普通形（Aな-な／である、N-である）+ 一方（で）",
+    "meaning": {
+      "vi": "mặt khác…; trong khi…",
+      "en": "while; on the other hand",
+      "zh": "另一方面；一方面…一方面"
+    },
+    "nuance": "(1) Đối chiếu hai mặt trái ngược của một sự việc; (2) song song làm hai việc. Đừng nhầm với 〜一方だ (ngày càng…, gần 〜ばかりだ).",
+    "similar": [
+      "g009",
+      "g045",
+      "g015"
+    ],
+    "examples": [
+      {
+        "ja": "都会は便利な一方で、生活費が高い。",
+        "blank": "都会は便利な＿＿、生活費が高い。",
+        "vi": "Thành phố tiện lợi, nhưng mặt khác chi phí sinh hoạt lại cao.",
+        "en": "Cities are convenient, but on the other hand, living costs are high.",
+        "zh": "城市生活很方便，但另一方面生活费很高。"
+      },
+      {
+        "ja": "彼は会社で働く一方、週末は大学院で勉強している。",
+        "blank": "彼は会社で働く＿＿、週末は大学院で勉強している。",
+        "vi": "Anh ấy vừa làm việc ở công ty, vừa học cao học vào cuối tuần.",
+        "en": "While working at a company, he studies at graduate school on weekends.",
+        "zh": "他一边在公司上班，一边周末在研究生院学习。"
+      },
+      {
+        "ja": "SNSは情報を早く得られる一方で、間違った情報も広がりやすい。",
+        "blank": "SNSは情報を早く得られる＿＿、間違った情報も広がりやすい。",
+        "vi": "Mạng xã hội giúp nắm thông tin nhanh, nhưng mặt khác thông tin sai cũng dễ lan truyền.",
+        "en": "Social media lets you get information quickly, but on the other hand, false information spreads easily.",
+        "zh": "社交媒体能让人迅速获取信息，但另一方面错误信息也容易扩散。"
+      }
+    ],
+    "order": [
+      {
+        "before": "この町は",
+        "pieces": [
+          "観光客が",
+          "増えている",
+          "一方で、",
+          "住民の数は"
+        ],
+        "after": "減り続けている。",
+        "star": 2,
+        "vi": "Ở thị trấn này, khách du lịch đang tăng, trong khi số cư dân lại liên tục giảm.",
+        "en": "In this town, while tourists are increasing, the number of residents keeps declining.",
+        "zh": "这个小镇游客在增加，而居民人数却在持续减少。"
+      }
+    ]
+  },
+  {
+    "id": "g028",
+    "lesson": 103,
+    "pattern": "〜につき",
+    "connection": "N + につき",
+    "meaning": {
+      "vi": "vì…; mỗi…",
+      "en": "due to; per",
+      "zh": "由于…；每…"
+    },
+    "nuance": "Văn viết, hay dùng trong thông báo, biển báo: (1) lý do (工事中につき、定休日につき); (2) đơn vị \"mỗi\" (一人につき). Đừng nhầm với 〜について (về…).",
+    "similar": [
+      "g061",
+      "g049"
+    ],
+    "examples": [
+      {
+        "ja": "工事中につき、この道は通行できません。",
+        "blank": "工事中＿＿、この道は通行できません。",
+        "vi": "Đang thi công nên con đường này không thể đi qua.",
+        "en": "This road is closed due to construction.",
+        "zh": "因施工中，此路禁止通行。"
+      },
+      {
+        "ja": "参加費は一人につき二千円です。",
+        "blank": "参加費は一人＿＿二千円です。",
+        "vi": "Phí tham gia là 2.000 yên mỗi người.",
+        "en": "The participation fee is 2,000 yen per person.",
+        "zh": "参加费每人两千日元。"
+      },
+      {
+        "ja": "本日は定休日につき、お休みさせていただきます。",
+        "blank": "本日は定休日＿＿、お休みさせていただきます。",
+        "vi": "Hôm nay là ngày nghỉ định kỳ nên cửa hàng xin phép đóng cửa.",
+        "en": "We are closed today, as it is our regular holiday.",
+        "zh": "本日为固定休息日，暂停营业。"
+      }
+    ],
+    "order": [
+      {
+        "before": "セール品は",
+        "pieces": [
+          "お一人様",
+          "につき",
+          "一点",
+          "限りと"
+        ],
+        "after": "させていただきます。",
+        "star": 1,
+        "vi": "Hàng giảm giá xin được giới hạn mỗi khách một sản phẩm.",
+        "en": "Sale items are limited to one per customer.",
+        "zh": "特价商品每位顾客限购一件。"
+      }
+    ]
+  },
+  {
+    "id": "g029",
+    "lesson": 103,
+    "pattern": "〜やら…やら",
+    "connection": "N／V辞書形／Aい + やら + N／V辞書形／Aい + やら",
+    "meaning": {
+      "vi": "nào là… nào là…",
+      "en": "what with ~ and ~",
+      "zh": "又…又…；…啦…啦"
+    },
+    "nuance": "Liệt kê vài ví dụ, ngụ ý còn nhiều thứ khác; thường kèm cảm giác bận rộn, vất vả hoặc cảm xúc lẫn lộn (うれしいやら恥ずかしいやら). Khác 〜だの…だの (thiên về phàn nàn lời nói) và 〜とか (trung tính).",
+    "similar": [
+      "g031",
+      "g021",
+      "g104"
+    ],
+    "examples": [
+      {
+        "ja": "引っ越しの準備で、荷造りやら手続きやらで毎日忙しい。",
+        "blank": "引っ越しの準備で、荷造り＿＿手続きやらで毎日忙しい。",
+        "vi": "Chuẩn bị chuyển nhà, nào là đóng gói, nào là làm thủ tục, ngày nào cũng bận.",
+        "en": "Getting ready to move, what with packing and paperwork, I'm busy every day.",
+        "zh": "为了搬家，又是打包又是办手续，每天都很忙。"
+      },
+      {
+        "ja": "大勢の前でほめられて、うれしいやら恥ずかしいやらで顔が赤くなった。",
+        "blank": "大勢の前でほめられて、うれしい＿＿恥ずかしいやらで顔が赤くなった。",
+        "vi": "Được khen trước đông người, vừa vui vừa ngượng nên mặt tôi đỏ bừng.",
+        "en": "Being praised in front of so many people, I felt both happy and embarrassed, and my face turned red.",
+        "zh": "在众人面前被表扬，又高兴又害羞，脸都红了。"
+      },
+      {
+        "ja": "旅行先で、財布をなくすやら電車に乗り遅れるやら、散々だった。",
+        "blank": "旅行先で、財布をなくす＿＿電車に乗り遅れるやら、散々だった。",
+        "vi": "Ở nơi du lịch, nào là mất ví, nào là lỡ tàu, thật là tệ hại.",
+        "en": "On the trip, what with losing my wallet and missing my train, it was a disaster.",
+        "zh": "旅行时又是丢钱包又是误了电车，真是倒霉透了。"
+      }
+    ],
+    "order": [
+      {
+        "before": "週末は",
+        "pieces": [
+          "洗濯やら",
+          "買い物",
+          "やらで",
+          "ちっとも"
+        ],
+        "after": "休めなかった。",
+        "star": 2,
+        "vi": "Cuối tuần nào là giặt giũ, nào là mua sắm nên tôi chẳng nghỉ ngơi được chút nào.",
+        "en": "What with laundry and shopping, I couldn't rest at all over the weekend.",
+        "zh": "周末又是洗衣服又是购物，一点都没休息成。"
+      }
+    ]
+  },
+  {
+    "id": "g030",
+    "lesson": 103,
+    "pattern": "〜のやら／ものやら",
+    "connection": "疑問詞 + 普通形（Aな-な／N-な）+ のやら／ものやら",
+    "meaning": {
+      "vi": "không biết… (nữa)",
+      "en": "I wonder ~; who knows ~",
+      "zh": "不知道…（呢）"
+    },
+    "nuance": "Đi với từ để hỏi (何、どこ、いつ、どう), diễn tả sự không rõ, thắc mắc kèm lo lắng hoặc bực bội; thường theo sau là わからない hoặc bỏ lửng. ものやら hơi văn vẻ hơn のやら.",
+    "similar": [
+      "g007",
+      "g093"
+    ],
+    "examples": [
+      {
+        "ja": "息子は毎晩遅くまで、どこで何をしているのやら。",
+        "blank": "息子は毎晩遅くまで、どこで何をしている＿＿。",
+        "vi": "Thằng con tối nào cũng về khuya, chẳng biết nó ở đâu làm gì nữa.",
+        "en": "My son is out late every night—who knows where he is or what he's doing.",
+        "zh": "儿子每天晚上都很晚，不知道在哪儿干什么呢。"
+      },
+      {
+        "ja": "このプリンター、どこが故障しているものやら、さっぱりわからない。",
+        "blank": "このプリンター、どこが故障している＿＿、さっぱりわからない。",
+        "vi": "Cái máy in này hỏng chỗ nào, tôi hoàn toàn không biết nữa.",
+        "en": "I have no idea what's wrong with this printer.",
+        "zh": "这台打印机到底哪里坏了，我完全搞不懂。"
+      },
+      {
+        "ja": "部屋がこんなに散らかっていては、どこから片付けたらいいのやら。",
+        "blank": "部屋がこんなに散らかっていては、どこから片付けたらいい＿＿。",
+        "vi": "Phòng bừa bộn thế này thì chẳng biết nên dọn từ đâu nữa.",
+        "en": "With the room this messy, I don't even know where to start cleaning.",
+        "zh": "房间乱成这样，真不知道该从哪儿收拾起。"
+      }
+    ],
+    "order": [
+      {
+        "before": "あんなに",
+        "pieces": [
+          "怒らせて",
+          "しまって、",
+          "どう謝れば",
+          "いいのやら"
+        ],
+        "after": "わからない。",
+        "star": 2,
+        "vi": "Tôi đã làm cô ấy giận đến thế, không biết phải xin lỗi thế nào nữa.",
+        "en": "I made her so angry—I have no idea how I should apologize.",
+        "zh": "把她惹得那么生气，真不知道该怎么道歉才好。"
+      }
+    ]
+  },
+  {
+    "id": "g031",
+    "lesson": 103,
+    "pattern": "〜だの…だの",
+    "connection": "N／普通形 + だの + N／普通形 + だの",
+    "meaning": {
+      "vi": "nào là… nào là… (phàn nàn)",
+      "en": "~ and ~ and so on (complaining)",
+      "zh": "什么…啦…啦"
+    },
+    "nuance": "Văn nói; liệt kê thường mang ý chê bai, khó chịu, nhất là khi thuật lại lời phàn nàn, đòi hỏi của người khác. Khác 〜やら…やら (cảm giác bận rộn, cảm xúc lẫn lộn) và 〜といった (trung tính).",
+    "similar": [
+      "g029",
+      "g021",
+      "g104"
+    ],
+    "examples": [
+      {
+        "ja": "弟は、暑いだの疲れただの、文句ばかり言っている。",
+        "blank": "弟は、暑い＿＿疲れただの、文句ばかり言っている。",
+        "vi": "Em trai tôi suốt ngày cằn nhằn nào là nóng, nào là mệt.",
+        "en": "My little brother is always complaining—it's too hot, he's tired, and so on.",
+        "zh": "弟弟总是抱怨，什么太热啦、太累啦。"
+      },
+      {
+        "ja": "母は、野菜を食べろだの早く寝ろだの、口うるさい。",
+        "blank": "母は、野菜を食べろ＿＿早く寝ろだの、口うるさい。",
+        "vi": "Mẹ tôi cứ cằn nhằn, nào là ăn rau đi, nào là ngủ sớm đi.",
+        "en": "My mom keeps nagging me—eat your vegetables, go to bed early, and so on.",
+        "zh": "妈妈总是唠叨，什么要吃蔬菜啦、早点睡啦。"
+      },
+      {
+        "ja": "彼女は、バッグだの靴だの、ブランド品にばかりお金を使っている。",
+        "blank": "彼女は、バッグ＿＿靴だの、ブランド品にばかりお金を使っている。",
+        "vi": "Cô ấy toàn tiêu tiền vào đồ hiệu, nào là túi, nào là giày.",
+        "en": "She spends all her money on brand-name goods—bags, shoes, you name it.",
+        "zh": "她把钱全花在名牌上，什么包啦鞋啦。"
+      }
+    ],
+    "order": [
+      {
+        "before": "上司は、",
+        "pieces": [
+          "字が汚いだの",
+          "説明が",
+          "長いだのと",
+          "細かいことばかり"
+        ],
+        "after": "言う。",
+        "star": 1,
+        "vi": "Sếp toàn bắt bẻ những chuyện vụn vặt, nào là chữ xấu, nào là giải thích dài dòng.",
+        "en": "My boss only nitpicks—my handwriting's messy, my explanations are too long, and so on.",
+        "zh": "上司总是挑些小毛病，什么字写得难看啦、解释太长啦。"
+      }
+    ]
+  },
+  {
+    "id": "g032",
+    "lesson": 103,
+    "pattern": "〜にこたえ（て）",
+    "connection": "N + にこたえ（て）／にこたえる N（応えて）",
+    "meaning": {
+      "vi": "đáp lại, đáp ứng",
+      "en": "in response to; to meet",
+      "zh": "响应…；满足…；不辜负…"
+    },
+    "nuance": "Đáp lại kỳ vọng, yêu cầu, sự ủng hộ của người khác (期待、要望、声援); hơi trang trọng, kanji là 応える. Khác 〜に応じて (thay đổi tùy theo tình huống).",
+    "similar": [
+      "g018"
+    ],
+    "examples": [
+      {
+        "ja": "観客の声援にこたえて、選手たちは手を振った。",
+        "blank": "観客の声援＿＿、選手たちは手を振った。",
+        "vi": "Đáp lại sự cổ vũ của khán giả, các cầu thủ vẫy tay chào.",
+        "en": "In response to the crowd's cheers, the players waved.",
+        "zh": "为了回应观众的声援，选手们挥手致意。"
+      },
+      {
+        "ja": "利用者の要望にこたえ、図書館の開館時間が延長された。",
+        "blank": "利用者の要望＿＿、図書館の開館時間が延長された。",
+        "vi": "Đáp ứng nguyện vọng của người dùng, giờ mở cửa thư viện đã được kéo dài.",
+        "en": "In response to users' requests, the library extended its opening hours.",
+        "zh": "应读者的要求，图书馆延长了开放时间。"
+      },
+      {
+        "ja": "両親の期待にこたえられるように、精一杯がんばりたい。",
+        "blank": "両親の期待＿＿られるように、精一杯がんばりたい。",
+        "vi": "Tôi muốn cố gắng hết sức để đáp lại kỳ vọng của bố mẹ.",
+        "en": "I want to do my very best so that I can live up to my parents' expectations.",
+        "zh": "为了不辜负父母的期望，我想尽全力努力。"
+      }
+    ],
+    "order": [
+      {
+        "before": "ファンの",
+        "pieces": [
+          "リクエストに",
+          "こたえて",
+          "アンコールで",
+          "新曲を"
+        ],
+        "after": "披露した。",
+        "star": 1,
+        "vi": "Đáp lại yêu cầu của người hâm mộ, họ đã trình diễn ca khúc mới trong phần encore.",
+        "en": "In response to fans' requests, they performed a new song in the encore.",
+        "zh": "应歌迷的要求，他们在安可环节演唱了新歌。"
+      }
+    ]
+  },
+  {
+    "id": "g033",
+    "lesson": 103,
+    "pattern": "〜にしては",
+    "connection": "N／普通形 + にしては",
+    "meaning": {
+      "vi": "so với… thì (lại)…",
+      "en": "for (a ~); considering",
+      "zh": "作为…来说（却）"
+    },
+    "nuance": "Kết quả, đánh giá trái với điều thường được dự đoán từ N. Khác 〜だけあって (đúng như dự đoán) và 〜にしたら (đứng ở lập trường của ai đó).",
+    "similar": [
+      "g070",
+      "g081",
+      "g069"
+    ],
+    "examples": [
+      {
+        "ja": "初めて作ったにしては、このケーキはよくできている。",
+        "blank": "初めて作った＿＿、このケーキはよくできている。",
+        "vi": "Lần đầu làm mà cái bánh này thế là ngon rồi.",
+        "en": "For a first attempt, this cake turned out really well.",
+        "zh": "作为第一次做的蛋糕来说，做得很不错了。"
+      },
+      {
+        "ja": "十二月にしては、今日はずいぶん暖かい。",
+        "blank": "十二月＿＿、今日はずいぶん暖かい。",
+        "vi": "So với tháng Mười Hai thì hôm nay ấm lạ thường.",
+        "en": "It's very warm today for December.",
+        "zh": "就十二月来说，今天相当暖和。"
+      },
+      {
+        "ja": "日本に来て半年にしては、彼の日本語はとても自然だ。",
+        "blank": "日本に来て半年＿＿、彼の日本語はとても自然だ。",
+        "vi": "Mới sang Nhật nửa năm mà tiếng Nhật của anh ấy đã rất tự nhiên.",
+        "en": "For someone who's only been in Japan for six months, his Japanese is very natural.",
+        "zh": "来日本才半年，他的日语算是非常自然了。"
+      }
+    ],
+    "order": [
+      {
+        "before": "この料理は、",
+        "pieces": [
+          "プロが",
+          "作った",
+          "にしては",
+          "味が"
+        ],
+        "after": "ちょっと物足りない。",
+        "star": 2,
+        "vi": "Món này là đầu bếp chuyên nghiệp làm mà vị hơi kém hấp dẫn.",
+        "en": "For a dish made by a professional, this tastes a bit underwhelming.",
+        "zh": "作为专业厨师做的菜，这道菜味道有点欠缺。"
+      }
+    ]
+  },
+  {
+    "id": "g034",
+    "lesson": 103,
+    "pattern": "〜のもとで／もとに",
+    "connection": "N + のもとで／のもとに",
+    "meaning": {
+      "vi": "dưới (sự)…; với (sự)…",
+      "en": "under; with",
+      "zh": "在…之下"
+    },
+    "nuance": "のもとで: dưới sự chỉ đạo, bảo hộ, ảnh hưởng của ai/điều gì (先生の指導のもとで). のもとに: dưới điều kiện, danh nghĩa, sự đồng ý (了解のもとに、〜の名のもとに). Đừng nhầm với 〜をもとに (dựa trên tư liệu).",
+    "similar": [
+      "g017",
+      "g019",
+      "g107"
+    ],
+    "examples": [
+      {
+        "ja": "有名な監督のもとで、選手たちは厳しい練習を続けた。",
+        "blank": "有名な監督＿＿、選手たちは厳しい練習を続けた。",
+        "vi": "Dưới sự dẫn dắt của huấn luyện viên nổi tiếng, các cầu thủ tiếp tục tập luyện nghiêm khắc.",
+        "en": "Under a famous coach, the players kept up rigorous training.",
+        "zh": "在著名教练的指导下，选手们坚持进行严格的训练。"
+      },
+      {
+        "ja": "両親の了解のもとに、彼は一年間海外でボランティアをすることになった。",
+        "blank": "両親の了解＿＿、彼は一年間海外でボランティアをすることになった。",
+        "vi": "Với sự đồng ý của bố mẹ, anh ấy sẽ đi làm tình nguyện ở nước ngoài một năm.",
+        "en": "With his parents' consent, he is going to volunteer abroad for a year.",
+        "zh": "在父母的同意下，他决定去海外做一年志愿者。"
+      },
+      {
+        "ja": "青い空のもとで、子どもたちが元気に走り回っている。",
+        "blank": "青い空＿＿、子どもたちが元気に走り回っている。",
+        "vi": "Dưới bầu trời xanh, bọn trẻ đang chạy nhảy tung tăng.",
+        "en": "Under the blue sky, children are running around energetically.",
+        "zh": "在蓝天下，孩子们欢快地奔跑着。"
+      }
+    ],
+    "order": [
+      {
+        "before": "彼女は",
+        "pieces": [
+          "田中教授の",
+          "指導の",
+          "もとで",
+          "研究を"
+        ],
+        "after": "続けている。",
+        "star": 2,
+        "vi": "Cô ấy đang tiếp tục nghiên cứu dưới sự hướng dẫn của giáo sư Tanaka.",
+        "en": "She is continuing her research under Professor Tanaka's guidance.",
+        "zh": "她在田中教授的指导下继续进行研究。"
+      }
+    ]
+  },
+  {
+    "id": "g035",
+    "lesson": 103,
+    "pattern": "〜は／ならともかく（として）",
+    "connection": "N + はともかく（として）／ならともかく",
+    "meaning": {
+      "vi": "… thì không bàn, nhưng…",
+      "en": "~ aside; ~ is one thing, but",
+      "zh": "…姑且不论；…还好说，但…"
+    },
+    "nuance": "Tạm gác vấn đề A (chưa bàn hoặc còn chấp nhận được) để tập trung vào B quan trọng hơn. ならともかく thường mang ý \"nếu là A thì còn được, đằng này lại là B\". Khác 〜を抜きにして (loại bỏ hẳn).",
+    "similar": [
+      "g023",
+      "g091",
+      "g064"
+    ],
+    "examples": [
+      {
+        "ja": "値段はともかく、このレストランは雰囲気がいい。",
+        "blank": "値段＿＿、このレストランは雰囲気がいい。",
+        "vi": "Giá cả thì không bàn, nhưng nhà hàng này có không khí dễ chịu.",
+        "en": "Price aside, this restaurant has a nice atmosphere.",
+        "zh": "价格姑且不论，这家餐厅的氛围很好。"
+      },
+      {
+        "ja": "子どもならともかく、大人がそんなことで泣くなんて。",
+        "blank": "子ども＿＿、大人がそんなことで泣くなんて。",
+        "vi": "Trẻ con thì còn được, đằng này người lớn mà lại khóc vì chuyện như thế.",
+        "en": "It'd be one thing for a child, but an adult crying over something like that?",
+        "zh": "小孩子也就算了，大人竟然为那种事哭。"
+      },
+      {
+        "ja": "見た目はともかくとして、味は最高だ。",
+        "blank": "見た目＿＿、味は最高だ。",
+        "vi": "Hình thức thì chưa nói, nhưng vị thì tuyệt.",
+        "en": "Looks aside, the taste is excellent.",
+        "zh": "外观姑且不论，味道是一流的。"
+      }
+    ],
+    "order": [
+      {
+        "before": "旅行に行くか",
+        "pieces": [
+          "どうか",
+          "はともかく、",
+          "パスポートだけは",
+          "作っておこう"
+        ],
+        "after": "。",
+        "star": 1,
+        "vi": "Chưa nói đến chuyện có đi du lịch hay không, cứ làm hộ chiếu trước đã.",
+        "en": "Whether or not we actually travel, let's at least get our passports made.",
+        "zh": "去不去旅行先不管，护照还是先办好吧。"
+      }
+    ]
+  },
+  {
+    "id": "g036",
+    "lesson": 103,
+    "pattern": "〜も…ば／なら〜も",
+    "connection": "N1も + Vば／Aければ／Aななら／Nなら、N2も…",
+    "meaning": {
+      "vi": "vừa… vừa…; …cũng… mà…cũng…",
+      "en": "both ~ and ~",
+      "zh": "既…又…；也…也…"
+    },
+    "nuance": "Liệt kê hai sự việc cùng chiều (cùng tốt hoặc cùng xấu), hai vế đều có も; dạng cố định: 〜もあれば〜もある (có… cũng có…). Trang trọng hơn 〜し〜し; khác 〜やら…やら (kèm cảm giác vất vả).",
+    "similar": [
+      "g029",
+      "g008",
+      "g010"
+    ],
+    "examples": [
+      {
+        "ja": "この町は交通も便利なら、自然も豊かだ。",
+        "blank": "この町は交通も便利＿＿、自然も豊かだ。",
+        "vi": "Thị trấn này vừa giao thông thuận tiện, vừa có thiên nhiên phong phú.",
+        "en": "This town has both convenient transportation and plenty of nature.",
+        "zh": "这个小镇交通便利，自然环境也很丰富。"
+      },
+      {
+        "ja": "彼女は英語も話せれば、中国語も話せる。",
+        "blank": "彼女は英語も話せれ＿＿、中国語も話せる。",
+        "vi": "Cô ấy vừa nói được tiếng Anh, vừa nói được tiếng Trung.",
+        "en": "She can speak both English and Chinese.",
+        "zh": "她既会说英语，也会说中文。"
+      },
+      {
+        "ja": "人生には、いい時もあれば悪い時もある。",
+        "blank": "人生には、いい時もあれ＿＿悪い時もある。",
+        "vi": "Đời người có lúc tốt thì cũng có lúc xấu.",
+        "en": "In life, there are good times and bad times.",
+        "zh": "人生有顺境也有逆境。"
+      }
+    ],
+    "order": [
+      {
+        "before": "今月は",
+        "pieces": [
+          "仕事も",
+          "忙しければ、",
+          "引っ越しの",
+          "準備も"
+        ],
+        "after": "あって大変だ。",
+        "star": 1,
+        "vi": "Tháng này vừa bận công việc lại vừa phải chuẩn bị chuyển nhà, thật vất vả.",
+        "en": "This month I'm busy with work and also have to prepare for a move—it's tough.",
+        "zh": "这个月工作又忙，还要准备搬家，真够呛。"
+      }
+    ]
+  }
+]

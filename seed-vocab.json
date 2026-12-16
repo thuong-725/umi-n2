@@ -1,0 +1,3284 @@
+{
+ "lessons": [
+  {
+   "id": 1,
+   "title": "Con người, sinh hoạt, thủ tục",
+   "range": [
+    11,
+    79
+   ],
+   "defaultDone": true
+  },
+  {
+   "id": 2,
+   "title": "Tiền bạc, cảm xúc, động từ hành động",
+   "range": [
+    80,
+    160
+   ],
+   "defaultDone": false
+  }
+ ],
+ "confusables": [
+  [
+   "才能",
+   "能力"
+  ],
+  [
+   "長所",
+   "個性"
+  ],
+  [
+   "日程",
+   "時期"
+  ],
+  [
+   "日中",
+   "平日"
+  ],
+  [
+   "意志",
+   "感情"
+  ],
+  [
+   "尊敬",
+   "期待"
+  ],
+  [
+   "名簿",
+   "表"
+  ],
+  [
+   "他人",
+   "敵"
+  ],
+  [
+   "日程",
+   "日付"
+  ],
+  [
+   "収入",
+   "利益"
+  ],
+  [
+   "費用",
+   "経費"
+  ],
+  [
+   "費用",
+   "予算"
+  ],
+  [
+   "経費",
+   "予算"
+  ],
+  [
+   "支出",
+   "費用"
+  ],
+  [
+   "支払う",
+   "払い込む"
+  ],
+  [
+   "転ぶ",
+   "つまずく"
+  ],
+  [
+   "どく",
+   "どける"
+  ],
+  [
+   "がっかりする",
+   "落ち込む"
+  ],
+  [
+   "悲しむ",
+   "苦しむ"
+  ],
+  [
+   "怒鳴る",
+   "暴れる"
+  ],
+  [
+   "売れる",
+   "売り切れる"
+  ],
+  [
+   "引き出す",
+   "払い戻す"
+  ],
+  [
+   "稼ぐ",
+   "もうける"
+  ],
+  [
+   "もうかる",
+   "もうける"
+  ],
+  [
+   "好む",
+   "願う"
+  ],
+  [
+   "威張る",
+   "暴れる"
+  ],
+  [
+   "立ち止まる",
+   "しゃがむ"
+  ]
+ ],
+ "words": [
+  {
+   "id": "w0011",
+   "lesson": 1,
+   "no": 11,
+   "word": "他人",
+   "reading": "たにん",
+   "hanViet": "THA NHÂN",
+   "meaning": {
+    "vi": "người dưng, người lạ",
+    "en": "",
+    "zh": ""
+   },
+   "group": "con-nguoi",
+   "example": {
+    "ja": "他人の物を勝手に使ってはいけません。",
+    "blank": "＿＿の物を勝手に使ってはいけません。",
+    "vi": "Không được tự ý dùng đồ của người khác.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0012",
+   "lesson": 1,
+   "no": 12,
+   "word": "敵",
+   "reading": "てき",
+   "hanViet": "ĐỊCH",
+   "meaning": {
+    "vi": "kẻ thù",
+    "en": "",
+    "zh": ""
+   },
+   "group": "con-nguoi",
+   "example": {
+    "ja": "昨日の敵は今日の友。",
+    "blank": "昨日の＿＿は今日の友。",
+    "vi": "Kẻ thù hôm qua là bạn hôm nay.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0013",
+   "lesson": 1,
+   "no": 13,
+   "word": "味方",
+   "reading": "みかた",
+   "hanViet": "VỊ PHƯƠNG",
+   "meaning": {
+    "vi": "bạn bè, đồng minh",
+    "en": "",
+    "zh": ""
+   },
+   "group": "con-nguoi",
+   "example": {
+    "ja": "何があっても、私はあなたの味方だよ。",
+    "blank": "何があっても、私はあなたの＿＿だよ。",
+    "vi": "Dù có chuyện gì, mình vẫn đứng về phía bạn.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0014",
+   "lesson": 1,
+   "no": 14,
+   "word": "筆者",
+   "reading": "ひっしゃ",
+   "hanViet": "BÚT GIẢ",
+   "meaning": {
+    "vi": "tác giả, người viết",
+    "en": "",
+    "zh": ""
+   },
+   "group": "con-nguoi",
+   "example": {
+    "ja": "この文章で筆者が一番言いたいことは何ですか。",
+    "blank": "この文章で＿＿が一番言いたいことは何ですか。",
+    "vi": "Trong đoạn văn này, điều tác giả muốn nói nhất là gì?",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0015",
+   "lesson": 1,
+   "no": 15,
+   "word": "寿命",
+   "reading": "じゅみょう",
+   "hanViet": "THỌ MỆNH",
+   "meaning": {
+    "vi": "tuổi thọ",
+    "en": "",
+    "zh": ""
+   },
+   "group": "con-nguoi",
+   "example": {
+    "ja": "日本人の平均寿命は世界でもトップクラスだ。",
+    "blank": "日本人の平均＿＿は世界でもトップクラスだ。",
+    "vi": "Tuổi thọ trung bình của người Nhật thuộc hàng cao nhất thế giới.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0016",
+   "lesson": 1,
+   "no": 16,
+   "word": "将来",
+   "reading": "しょうらい",
+   "hanViet": "TƯƠNG LAI",
+   "meaning": {
+    "vi": "tương lai",
+    "en": "",
+    "zh": ""
+   },
+   "group": "con-nguoi",
+   "example": {
+    "ja": "子どものころの将来の夢は先生になることでした。",
+    "blank": "子どものころの＿＿の夢は先生になることでした。",
+    "vi": "Hồi nhỏ, ước mơ tương lai của tôi là trở thành giáo viên.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0017",
+   "lesson": 1,
+   "no": 17,
+   "word": "才能",
+   "reading": "さいのう",
+   "hanViet": "TÀI NĂNG",
+   "meaning": {
+    "vi": "tài năng",
+    "en": "",
+    "zh": ""
+   },
+   "group": "con-nguoi",
+   "example": {
+    "ja": "彼は絵の才能があって、子どものころから賞をもらっていた。",
+    "blank": "彼は絵の＿＿があって、子どものころから賞をもらっていた。",
+    "vi": "Cậu ấy có tài vẽ, từ nhỏ đã được nhận giải.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0018",
+   "lesson": 1,
+   "no": 18,
+   "word": "能力",
+   "reading": "のうりょく",
+   "hanViet": "NĂNG LỰC",
+   "meaning": {
+    "vi": "năng lực",
+    "en": "",
+    "zh": ""
+   },
+   "group": "con-nguoi",
+   "example": {
+    "ja": "日本語能力試験のN3に合格した。",
+    "blank": "日本語＿＿試験のN3に合格した。",
+    "vi": "Tôi đã đỗ N3 kỳ thi Năng lực tiếng Nhật.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0019",
+   "lesson": 1,
+   "no": 19,
+   "word": "長所",
+   "reading": "ちょうしょ",
+   "hanViet": "TRƯỜNG SỞ",
+   "meaning": {
+    "vi": "sở trường, điểm mạnh",
+    "en": "",
+    "zh": ""
+   },
+   "group": "con-nguoi",
+   "example": {
+    "ja": "私の長所は、最後まであきらめないところです。",
+    "blank": "私の＿＿は、最後まであきらめないところです。",
+    "vi": "Điểm mạnh của tôi là không bỏ cuộc đến cùng.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0020",
+   "lesson": 1,
+   "no": 20,
+   "word": "個性",
+   "reading": "こせい",
+   "hanViet": "CÁ TÍNH",
+   "meaning": {
+    "vi": "cá tính, tính cách",
+    "en": "",
+    "zh": ""
+   },
+   "group": "con-nguoi",
+   "example": {
+    "ja": "この学校は生徒一人一人の個性を大切にしている。",
+    "blank": "この学校は生徒一人一人の＿＿を大切にしている。",
+    "vi": "Trường này coi trọng cá tính của từng học sinh.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0021",
+   "lesson": 1,
+   "no": 21,
+   "word": "遺伝",
+   "reading": "いでん",
+   "hanViet": "DI TRUYỀN",
+   "meaning": {
+    "vi": "di truyền",
+    "en": "",
+    "zh": ""
+   },
+   "group": "con-nguoi",
+   "example": {
+    "ja": "背が高いのは父からの遺伝だと思う。",
+    "blank": "背が高いのは父からの＿＿だと思う。",
+    "vi": "Tôi nghĩ mình cao là do di truyền từ bố.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0022",
+   "lesson": 1,
+   "no": 22,
+   "word": "動作",
+   "reading": "どうさ",
+   "hanViet": "ĐỘNG TÁC",
+   "meaning": {
+    "vi": "động tác, hành vi, thao tác",
+    "en": "",
+    "zh": ""
+   },
+   "group": "con-nguoi",
+   "example": {
+    "ja": "年を取ると、動作がゆっくりになる。",
+    "blank": "年を取ると、＿＿がゆっくりになる。",
+    "vi": "Về già thì động tác trở nên chậm chạp.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0023",
+   "lesson": 1,
+   "no": 23,
+   "word": "真似",
+   "reading": "まね",
+   "hanViet": "CHÂN TỰ",
+   "meaning": {
+    "vi": "bắt chước, copy",
+    "en": "",
+    "zh": ""
+   },
+   "group": "con-nguoi",
+   "example": {
+    "ja": "子どもは親の真似をして言葉を覚える。",
+    "blank": "子どもは親の＿＿をして言葉を覚える。",
+    "vi": "Trẻ con bắt chước bố mẹ để học nói.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0024",
+   "lesson": 1,
+   "no": 24,
+   "word": "睡眠",
+   "reading": "すいみん",
+   "hanViet": "THỤY MIÊN",
+   "meaning": {
+    "vi": "ngủ, giấc ngủ",
+    "en": "",
+    "zh": ""
+   },
+   "group": "sinh-hoat",
+   "example": {
+    "ja": "毎日7時間以上の睡眠をとるようにしている。",
+    "blank": "毎日7時間以上の＿＿をとるようにしている。",
+    "vi": "Tôi cố gắng ngủ hơn 7 tiếng mỗi ngày.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0025",
+   "lesson": 1,
+   "no": 25,
+   "word": "食欲",
+   "reading": "しょくよく",
+   "hanViet": "THỰC DỤC",
+   "meaning": {
+    "vi": "thèm ăn, cảm giác muốn ăn",
+    "en": "",
+    "zh": ""
+   },
+   "group": "sinh-hoat",
+   "example": {
+    "ja": "風邪をひいて、食欲がまったくない。",
+    "blank": "風邪をひいて、＿＿がまったくない。",
+    "vi": "Bị cảm nên chẳng muốn ăn gì cả.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0026",
+   "lesson": 1,
+   "no": 26,
+   "word": "外食",
+   "reading": "がいしょく",
+   "hanViet": "NGOẠI THỰC",
+   "meaning": {
+    "vi": "ăn ngoài",
+    "en": "",
+    "zh": ""
+   },
+   "group": "sinh-hoat",
+   "example": {
+    "ja": "忙しくて料理する時間がないので、最近は外食が多い。",
+    "blank": "忙しくて料理する時間がないので、最近は＿＿が多い。",
+    "vi": "Bận không có thời gian nấu nên dạo này hay ăn ngoài.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0027",
+   "lesson": 1,
+   "no": 27,
+   "word": "家事",
+   "reading": "かじ",
+   "hanViet": "GIA SỰ",
+   "meaning": {
+    "vi": "việc nhà, nội trợ",
+    "en": "",
+    "zh": ""
+   },
+   "group": "sinh-hoat",
+   "example": {
+    "ja": "料理や掃除などの家事を夫婦で分担している。",
+    "blank": "料理や掃除などの＿＿を夫婦で分担している。",
+    "vi": "Hai vợ chồng chia nhau việc nhà như nấu ăn, dọn dẹp.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0028",
+   "lesson": 1,
+   "no": 28,
+   "word": "出産",
+   "reading": "しゅっさん",
+   "hanViet": "XUẤT SẢN",
+   "meaning": {
+    "vi": "sinh đẻ",
+    "en": "",
+    "zh": ""
+   },
+   "group": "sinh-hoat",
+   "example": {
+    "ja": "姉は来月出産の予定で、今は会社を休んでいる。",
+    "blank": "姉は来月＿＿の予定で、今は会社を休んでいる。",
+    "vi": "Chị tôi dự sinh tháng sau, hiện đang nghỉ làm.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0029",
+   "lesson": 1,
+   "no": 29,
+   "word": "介護",
+   "reading": "かいご",
+   "hanViet": "GIỚI HỘ",
+   "meaning": {
+    "vi": "điều dưỡng, chăm sóc (người già, người bệnh)",
+    "en": "",
+    "zh": ""
+   },
+   "group": "sinh-hoat",
+   "example": {
+    "ja": "年を取った親の介護のために、仕事を辞める人もいる。",
+    "blank": "年を取った親の＿＿のために、仕事を辞める人もいる。",
+    "vi": "Có người nghỉ việc để chăm sóc bố mẹ già.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0030",
+   "lesson": 1,
+   "no": 30,
+   "word": "共働き",
+   "reading": "ともばたらき",
+   "hanViet": "CỘNG ĐỘNG",
+   "meaning": {
+    "vi": "2 vợ chồng cùng đi làm",
+    "en": "",
+    "zh": ""
+   },
+   "group": "sinh-hoat",
+   "example": {
+    "ja": "うちは共働きなので、子どもは保育園に通っている。",
+    "blank": "うちは＿＿なので、子どもは保育園に通っている。",
+    "vi": "Nhà tôi cả hai vợ chồng đều đi làm nên con đi nhà trẻ.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0031",
+   "lesson": 1,
+   "no": 31,
+   "word": "出勤",
+   "reading": "しゅっきん",
+   "hanViet": "XUẤT CẦN",
+   "meaning": {
+    "vi": "đi làm",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cong-viec",
+   "example": {
+    "ja": "毎朝8時に会社に出勤する。",
+    "blank": "毎朝8時に会社に＿＿する。",
+    "vi": "Sáng nào tôi cũng đến công ty lúc 8 giờ.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0032",
+   "lesson": 1,
+   "no": 32,
+   "word": "出世",
+   "reading": "しゅっせ",
+   "hanViet": "XUẤT THẾ",
+   "meaning": {
+    "vi": "thành đạt, thăng tiến",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cong-viec",
+   "example": {
+    "ja": "彼は若いのに部長まで出世した。",
+    "blank": "彼は若いのに部長まで＿＿した。",
+    "vi": "Anh ấy còn trẻ mà đã thăng tiến lên trưởng phòng.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0033",
+   "lesson": 1,
+   "no": 33,
+   "word": "地位",
+   "reading": "ちい",
+   "hanViet": "ĐỊA VỊ",
+   "meaning": {
+    "vi": "địa vị, chức vị",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cong-viec",
+   "example": {
+    "ja": "社会的な地位が高い人ほど、責任も重い。",
+    "blank": "社会的な＿＿が高い人ほど、責任も重い。",
+    "vi": "Người có địa vị xã hội càng cao thì trách nhiệm càng nặng.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0034",
+   "lesson": 1,
+   "no": 34,
+   "word": "受験",
+   "reading": "じゅけん",
+   "hanViet": "THỤ NGHIỆM",
+   "meaning": {
+    "vi": "dự thi, tham gia kỳ thi",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cong-viec",
+   "example": {
+    "ja": "来年、東京の大学を受験するつもりだ。",
+    "blank": "来年、東京の大学を＿＿するつもりだ。",
+    "vi": "Năm sau tôi định thi vào một trường đại học ở Tokyo.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0035",
+   "lesson": 1,
+   "no": 35,
+   "word": "専攻",
+   "reading": "せんこう",
+   "hanViet": "CHUYÊN CÔNG",
+   "meaning": {
+    "vi": "chuyên ngành",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cong-viec",
+   "example": {
+    "ja": "大学での専攻は何ですか。― ソフトウェア科学です。",
+    "blank": "大学での＿＿は何ですか。― ソフトウェア科学です。",
+    "vi": "Chuyên ngành đại học của bạn là gì? – Khoa học phần mềm.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0036",
+   "lesson": 1,
+   "no": 36,
+   "word": "支度",
+   "reading": "したく",
+   "hanViet": "CHI ĐỘ",
+   "meaning": {
+    "vi": "chuẩn bị, sửa soạn",
+    "en": "",
+    "zh": ""
+   },
+   "group": "sinh-hoat",
+   "example": {
+    "ja": "もうすぐ出かけるよ。支度はできた？",
+    "blank": "もうすぐ出かけるよ。＿＿はできた？",
+    "vi": "Sắp đi rồi đấy. Chuẩn bị xong chưa?",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0037",
+   "lesson": 1,
+   "no": 37,
+   "word": "全身",
+   "reading": "ぜんしん",
+   "hanViet": "TOÀN THÂN",
+   "meaning": {
+    "vi": "toàn thân",
+    "en": "",
+    "zh": ""
+   },
+   "group": "sinh-hoat",
+   "example": {
+    "ja": "昨日走りすぎて、今日は全身が痛い。",
+    "blank": "昨日走りすぎて、今日は＿＿が痛い。",
+    "vi": "Hôm qua chạy nhiều quá nên hôm nay đau cả người.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0038",
+   "lesson": 1,
+   "no": 38,
+   "word": "しわ",
+   "reading": "しわ",
+   "hanViet": null,
+   "meaning": {
+    "vi": "nếp nhăn",
+    "en": "",
+    "zh": ""
+   },
+   "group": "sinh-hoat",
+   "example": {
+    "ja": "シャツにしわがあるから、アイロンをかけよう。",
+    "blank": "シャツに＿＿があるから、アイロンをかけよう。",
+    "vi": "Áo sơ mi bị nhăn, là đi thôi.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0039",
+   "lesson": 1,
+   "no": 39,
+   "word": "服装",
+   "reading": "ふくそう",
+   "hanViet": "PHỤC TRANG",
+   "meaning": {
+    "vi": "quần áo, trang phục",
+    "en": "",
+    "zh": ""
+   },
+   "group": "sinh-hoat",
+   "example": {
+    "ja": "面接にはきちんとした服装で行きましょう。",
+    "blank": "面接にはきちんとした＿＿で行きましょう。",
+    "vi": "Hãy mặc trang phục chỉnh tề khi đi phỏng vấn.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0040",
+   "lesson": 1,
+   "no": 40,
+   "word": "礼",
+   "reading": "れい",
+   "hanViet": "LỄ",
+   "meaning": {
+    "vi": "lễ nghi, cảm ơn, cúi chào",
+    "en": "",
+    "zh": ""
+   },
+   "group": "giao-tiep-tinh-cam",
+   "example": {
+    "ja": "助けてくれた人にお礼を言った。",
+    "blank": "助けてくれた人にお＿＿を言った。",
+    "vi": "Tôi đã nói lời cảm ơn người đã giúp mình.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0041",
+   "lesson": 1,
+   "no": 41,
+   "word": "世辞",
+   "reading": "せじ",
+   "hanViet": "THẾ TỪ",
+   "meaning": {
+    "vi": "nịnh, khen, tâng bốc",
+    "en": "",
+    "zh": ""
+   },
+   "group": "giao-tiep-tinh-cam",
+   "example": {
+    "ja": "「日本語、上手ですね」「いえいえ、お世辞でしょう」",
+    "blank": "「日本語、上手ですね」「いえいえ、お＿＿でしょう」",
+    "vi": "“Tiếng Nhật giỏi quá nhỉ.” – “Không đâu, anh khen quá rồi.”",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0042",
+   "lesson": 1,
+   "no": 42,
+   "word": "言い訳",
+   "reading": "いいわけ",
+   "hanViet": "NGÔN DỊCH",
+   "meaning": {
+    "vi": "giải thích, biện minh",
+    "en": "",
+    "zh": ""
+   },
+   "group": "giao-tiep-tinh-cam",
+   "example": {
+    "ja": "遅刻したのに、彼は言い訳ばかりしている。",
+    "blank": "遅刻したのに、彼は＿＿ばかりしている。",
+    "vi": "Đến muộn mà cậu ta toàn biện minh.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0043",
+   "lesson": 1,
+   "no": 43,
+   "word": "話題",
+   "reading": "わだい",
+   "hanViet": "THOẠI ĐỀ",
+   "meaning": {
+    "vi": "chủ đề, đề tài",
+    "en": "",
+    "zh": ""
+   },
+   "group": "giao-tiep-tinh-cam",
+   "example": {
+    "ja": "最近、AIがよくニュースの話題になっている。",
+    "blank": "最近、AIがよくニュースの＿＿になっている。",
+    "vi": "Dạo này AI hay trở thành chủ đề trên tin tức.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0044",
+   "lesson": 1,
+   "no": 44,
+   "word": "秘密",
+   "reading": "ひみつ",
+   "hanViet": "BÍ MẬT",
+   "meaning": {
+    "vi": "bí mật",
+    "en": "",
+    "zh": ""
+   },
+   "group": "giao-tiep-tinh-cam",
+   "example": {
+    "ja": "これは二人だけの秘密だよ。誰にも言わないでね。",
+    "blank": "これは二人だけの＿＿だよ。誰にも言わないでね。",
+    "vi": "Đây là bí mật của hai đứa mình thôi. Đừng nói với ai nhé.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0045",
+   "lesson": 1,
+   "no": 45,
+   "word": "尊敬",
+   "reading": "そんけい",
+   "hanViet": "TÔN KÍNH",
+   "meaning": {
+    "vi": "tôn kính",
+    "en": "",
+    "zh": ""
+   },
+   "group": "giao-tiep-tinh-cam",
+   "example": {
+    "ja": "いつも努力している先輩を尊敬している。",
+    "blank": "いつも努力している先輩を＿＿している。",
+    "vi": "Tôi kính trọng anh khóa trên luôn nỗ lực.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0046",
+   "lesson": 1,
+   "no": 46,
+   "word": "謙そん",
+   "reading": "けんそん",
+   "hanViet": "KHIÊM",
+   "meaning": {
+    "vi": "khiêm tốn",
+    "en": "",
+    "zh": ""
+   },
+   "group": "giao-tiep-tinh-cam",
+   "example": {
+    "ja": "ほめられたとき、日本人はよく謙そんして「まだまだです」と言う。",
+    "blank": "ほめられたとき、日本人はよく＿＿して「まだまだです」と言う。",
+    "vi": "Khi được khen, người Nhật hay khiêm tốn nói “vẫn còn kém lắm”.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0047",
+   "lesson": 1,
+   "no": 47,
+   "word": "期待",
+   "reading": "きたい",
+   "hanViet": "KÌ ĐÃI",
+   "meaning": {
+    "vi": "mong chờ, kỳ vọng",
+    "en": "",
+    "zh": ""
+   },
+   "group": "giao-tiep-tinh-cam",
+   "example": {
+    "ja": "両親の期待にこたえるために、一生懸命勉強した。",
+    "blank": "両親の＿＿にこたえるために、一生懸命勉強した。",
+    "vi": "Tôi học hành chăm chỉ để đáp lại kỳ vọng của bố mẹ.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0048",
+   "lesson": 1,
+   "no": 48,
+   "word": "苦労",
+   "reading": "くろう",
+   "hanViet": "KHỔ LAO",
+   "meaning": {
+    "vi": "gian khổ, vất vả",
+    "en": "",
+    "zh": ""
+   },
+   "group": "giao-tiep-tinh-cam",
+   "example": {
+    "ja": "若いときの苦労は、きっと将来役に立つ。",
+    "blank": "若いときの＿＿は、きっと将来役に立つ。",
+    "vi": "Vất vả lúc trẻ chắc chắn sẽ có ích về sau.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0049",
+   "lesson": 1,
+   "no": 49,
+   "word": "意志",
+   "reading": "いし",
+   "hanViet": "Ý CHÍ",
+   "meaning": {
+    "vi": "ý chí",
+    "en": "",
+    "zh": ""
+   },
+   "group": "giao-tiep-tinh-cam",
+   "example": {
+    "ja": "彼は意志が強いので、一度決めたことは最後までやる。",
+    "blank": "彼は＿＿が強いので、一度決めたことは最後までやる。",
+    "vi": "Anh ấy có ý chí mạnh, đã quyết là làm đến cùng.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0050",
+   "lesson": 1,
+   "no": 50,
+   "word": "感情",
+   "reading": "かんじょう",
+   "hanViet": "CẢM TÌNH",
+   "meaning": {
+    "vi": "cảm xúc, cảm tính",
+    "en": "",
+    "zh": ""
+   },
+   "group": "giao-tiep-tinh-cam",
+   "example": {
+    "ja": "仕事中は感情を顔に出さないようにしている。",
+    "blank": "仕事中は＿＿を顔に出さないようにしている。",
+    "vi": "Trong giờ làm tôi cố không để lộ cảm xúc ra mặt.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0051",
+   "lesson": 1,
+   "no": 51,
+   "word": "材料",
+   "reading": "ざいりょう",
+   "hanViet": "TÀI LIỆU",
+   "meaning": {
+    "vi": "nguyên liệu, vật liệu",
+    "en": "",
+    "zh": ""
+   },
+   "group": "do-vat",
+   "example": {
+    "ja": "カレーの材料を買いにスーパーへ行く。",
+    "blank": "カレーの＿＿を買いにスーパーへ行く。",
+    "vi": "Đi siêu thị mua nguyên liệu nấu cà ri.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0052",
+   "lesson": 1,
+   "no": 52,
+   "word": "石",
+   "reading": "いし",
+   "hanViet": "THẠCH",
+   "meaning": {
+    "vi": "đá",
+    "en": "",
+    "zh": ""
+   },
+   "group": "do-vat",
+   "example": {
+    "ja": "道の石につまずいて転んでしまった。",
+    "blank": "道の＿＿につまずいて転んでしまった。",
+    "vi": "Tôi vấp phải hòn đá trên đường và bị ngã.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0053",
+   "lesson": 1,
+   "no": 53,
+   "word": "ひも",
+   "reading": "ひも",
+   "hanViet": null,
+   "meaning": {
+    "vi": "dây",
+    "en": "",
+    "zh": ""
+   },
+   "group": "do-vat",
+   "example": {
+    "ja": "靴のひもがほどけているよ。",
+    "blank": "靴の＿＿がほどけているよ。",
+    "vi": "Dây giày bạn bị tuột kìa.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0054",
+   "lesson": 1,
+   "no": 54,
+   "word": "券",
+   "reading": "けん",
+   "hanViet": "KHOÁN",
+   "meaning": {
+    "vi": "vé",
+    "en": "",
+    "zh": ""
+   },
+   "group": "do-vat",
+   "example": {
+    "ja": "コンサートの券を2枚買った。",
+    "blank": "コンサートの＿＿を2枚買った。",
+    "vi": "Tôi đã mua 2 vé buổi hòa nhạc.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0055",
+   "lesson": 1,
+   "no": 55,
+   "word": "名簿",
+   "reading": "めいぼ",
+   "hanViet": "DANH BỘ",
+   "meaning": {
+    "vi": "danh bạ, danh sách",
+    "en": "",
+    "zh": ""
+   },
+   "group": "do-vat",
+   "example": {
+    "ja": "参加者の名簿に名前と電話番号を書いてください。",
+    "blank": "参加者の＿＿に名前と電話番号を書いてください。",
+    "vi": "Hãy ghi tên và số điện thoại vào danh sách người tham gia.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0056",
+   "lesson": 1,
+   "no": 56,
+   "word": "表",
+   "reading": "ひょう",
+   "hanViet": "BIỂU",
+   "meaning": {
+    "vi": "bảng biểu, mặt trước",
+    "en": "",
+    "zh": ""
+   },
+   "group": "do-vat",
+   "example": {
+    "ja": "テストの結果を表にまとめて、上司に送った。",
+    "blank": "テストの結果を＿＿にまとめて、上司に送った。",
+    "vi": "Tôi tổng hợp kết quả test thành bảng rồi gửi cho cấp trên.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0057",
+   "lesson": 1,
+   "no": 57,
+   "word": "針",
+   "reading": "はり",
+   "hanViet": "CHÂM",
+   "meaning": {
+    "vi": "kim",
+    "en": "",
+    "zh": ""
+   },
+   "group": "do-vat",
+   "example": {
+    "ja": "針と糸で取れたボタンをつけた。",
+    "blank": "＿＿と糸で取れたボタンをつけた。",
+    "vi": "Tôi dùng kim chỉ đính lại cái cúc bị bung.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0058",
+   "lesson": 1,
+   "no": 58,
+   "word": "栓",
+   "reading": "せん",
+   "hanViet": "XUYÊN",
+   "meaning": {
+    "vi": "nút, nắp (chai…)",
+    "en": "",
+    "zh": ""
+   },
+   "group": "do-vat",
+   "example": {
+    "ja": "ワインの栓がかたくて開けられない。",
+    "blank": "ワインの＿＿がかたくて開けられない。",
+    "vi": "Nút chai rượu vang chặt quá, không mở được.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0059",
+   "lesson": 1,
+   "no": 59,
+   "word": "湯気",
+   "reading": "ゆげ",
+   "hanViet": "THANG KHÍ",
+   "meaning": {
+    "vi": "hơi nước, khí",
+    "en": "",
+    "zh": ""
+   },
+   "group": "do-vat",
+   "example": {
+    "ja": "できたてのラーメンから湯気が出ている。",
+    "blank": "できたてのラーメンから＿＿が出ている。",
+    "vi": "Hơi nóng bốc lên từ bát ramen vừa nấu xong.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0060",
+   "lesson": 1,
+   "no": 60,
+   "word": "日当たり",
+   "reading": "ひあたり",
+   "hanViet": "NHẬT ĐƯƠNG",
+   "meaning": {
+    "vi": "nơi có ánh sáng chiếu vào",
+    "en": "",
+    "zh": ""
+   },
+   "group": "do-vat",
+   "example": {
+    "ja": "この部屋は南向きなので日当たりがいい。",
+    "blank": "この部屋は南向きなので＿＿がいい。",
+    "vi": "Phòng này hướng nam nên nhiều nắng.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0061",
+   "lesson": 1,
+   "no": 61,
+   "word": "空",
+   "reading": "から",
+   "hanViet": "KHÔNG",
+   "meaning": {
+    "vi": "trống rỗng",
+    "en": "",
+    "zh": ""
+   },
+   "group": "do-vat",
+   "example": {
+    "ja": "箱を開けてみたら、中は空だった。",
+    "blank": "箱を開けてみたら、中は＿＿だった。",
+    "vi": "Mở hộp ra thì bên trong trống rỗng.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0062",
+   "lesson": 1,
+   "no": 62,
+   "word": "斜め",
+   "reading": "ななめ",
+   "hanViet": "TÀ",
+   "meaning": {
+    "vi": "nghiêng, chéo",
+    "en": "",
+    "zh": ""
+   },
+   "group": "do-vat",
+   "example": {
+    "ja": "壁の絵が斜めになっているから、まっすぐにして。",
+    "blank": "壁の絵が＿＿になっているから、まっすぐにして。",
+    "vi": "Bức tranh trên tường bị nghiêng, chỉnh thẳng lại đi.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0063",
+   "lesson": 1,
+   "no": 63,
+   "word": "履歴",
+   "reading": "りれき",
+   "hanViet": "LÍ LỊCH",
+   "meaning": {
+    "vi": "lý lịch, lịch sử",
+    "en": "",
+    "zh": ""
+   },
+   "group": "thu-tuc-thoi-gian",
+   "example": {
+    "ja": "履歴書を書いて、会社に送った。",
+    "blank": "＿＿書を書いて、会社に送った。",
+    "vi": "Tôi viết sơ yếu lý lịch rồi gửi cho công ty.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0064",
+   "lesson": 1,
+   "no": 64,
+   "word": "娯楽",
+   "reading": "ごらく",
+   "hanViet": "NGU LẠC",
+   "meaning": {
+    "vi": "thú vui, giải trí",
+    "en": "",
+    "zh": ""
+   },
+   "group": "thu-tuc-thoi-gian",
+   "example": {
+    "ja": "この町には映画館などの娯楽施設が少ない。",
+    "blank": "この町には映画館などの＿＿施設が少ない。",
+    "vi": "Thị trấn này ít cơ sở giải trí như rạp chiếu phim.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0065",
+   "lesson": 1,
+   "no": 65,
+   "word": "司会",
+   "reading": "しかい",
+   "hanViet": "TI HỘI",
+   "meaning": {
+    "vi": "chủ trì buổi tiệc, MC",
+    "en": "",
+    "zh": ""
+   },
+   "group": "thu-tuc-thoi-gian",
+   "example": {
+    "ja": "友だちの結婚式で司会をすることになった。",
+    "blank": "友だちの結婚式で＿＿をすることになった。",
+    "vi": "Tôi sẽ làm MC ở đám cưới của bạn.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0066",
+   "lesson": 1,
+   "no": 66,
+   "word": "歓迎",
+   "reading": "かんげい",
+   "hanViet": "HOAN NGHÊNH",
+   "meaning": {
+    "vi": "hoan nghênh, chào đón",
+    "en": "",
+    "zh": ""
+   },
+   "group": "thu-tuc-thoi-gian",
+   "example": {
+    "ja": "来週、新入社員の歓迎会を開きます。",
+    "blank": "来週、新入社員の＿＿会を開きます。",
+    "vi": "Tuần sau sẽ tổ chức tiệc chào mừng nhân viên mới.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0067",
+   "lesson": 1,
+   "no": 67,
+   "word": "窓口",
+   "reading": "まどぐち",
+   "hanViet": "SONG KHẨU",
+   "meaning": {
+    "vi": "quầy giao dịch, quầy tiếp khách",
+    "en": "",
+    "zh": ""
+   },
+   "group": "thu-tuc-thoi-gian",
+   "example": {
+    "ja": "番号を呼ばれたら、3番の窓口へお越しください。",
+    "blank": "番号を呼ばれたら、3番の＿＿へお越しください。",
+    "vi": "Khi được gọi số, xin mời đến quầy số 3.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0068",
+   "lesson": 1,
+   "no": 68,
+   "word": "手続き",
+   "reading": "てつづき",
+   "hanViet": "THỦ TỤC",
+   "meaning": {
+    "vi": "thủ tục, quy trình",
+    "en": "",
+    "zh": ""
+   },
+   "group": "thu-tuc-thoi-gian",
+   "example": {
+    "ja": "銀行で口座を開く手続きをした。",
+    "blank": "銀行で口座を開く＿＿をした。",
+    "vi": "Tôi đã làm thủ tục mở tài khoản ở ngân hàng.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0069",
+   "lesson": 1,
+   "no": 69,
+   "word": "徒歩",
+   "reading": "とほ",
+   "hanViet": "ĐỒ BỘ",
+   "meaning": {
+    "vi": "đi bộ",
+    "en": "",
+    "zh": ""
+   },
+   "group": "thu-tuc-thoi-gian",
+   "example": {
+    "ja": "会社は駅から徒歩5分のところにあります。",
+    "blank": "会社は駅から＿＿5分のところにあります。",
+    "vi": "Công ty cách ga 5 phút đi bộ.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0070",
+   "lesson": 1,
+   "no": 70,
+   "word": "駐車",
+   "reading": "ちゅうしゃ",
+   "hanViet": "TRÚ XA",
+   "meaning": {
+    "vi": "đỗ xe",
+    "en": "",
+    "zh": ""
+   },
+   "group": "thu-tuc-thoi-gian",
+   "example": {
+    "ja": "ここは店の前なので、駐車しないでください。",
+    "blank": "ここは店の前なので、＿＿しないでください。",
+    "vi": "Đây là trước cửa hàng, vui lòng không đỗ xe.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0071",
+   "lesson": 1,
+   "no": 71,
+   "word": "違反",
+   "reading": "いはん",
+   "hanViet": "VI PHẠN",
+   "meaning": {
+    "vi": "vi phạm",
+    "en": "",
+    "zh": ""
+   },
+   "group": "thu-tuc-thoi-gian",
+   "example": {
+    "ja": "交通ルールに違反すると、罰金を払わなければならない。",
+    "blank": "交通ルールに＿＿すると、罰金を払わなければならない。",
+    "vi": "Vi phạm luật giao thông thì phải nộp phạt.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0072",
+   "lesson": 1,
+   "no": 72,
+   "word": "平日",
+   "reading": "へいじつ",
+   "hanViet": "BÌNH NHẬT",
+   "meaning": {
+    "vi": "ngày thường",
+    "en": "",
+    "zh": ""
+   },
+   "group": "thu-tuc-thoi-gian",
+   "example": {
+    "ja": "平日は仕事で忙しいので、週末に会いましょう。",
+    "blank": "＿＿は仕事で忙しいので、週末に会いましょう。",
+    "vi": "Ngày thường bận làm việc, nên hẹn cuối tuần nhé.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0073",
+   "lesson": 1,
+   "no": 73,
+   "word": "日付",
+   "reading": "ひづけ",
+   "hanViet": "NHẬT PHÓ",
+   "meaning": {
+    "vi": "ngày tháng",
+    "en": "",
+    "zh": ""
+   },
+   "group": "thu-tuc-thoi-gian",
+   "example": {
+    "ja": "書類の右上に今日の日付を書いてください。",
+    "blank": "書類の右上に今日の＿＿を書いてください。",
+    "vi": "Hãy ghi ngày hôm nay ở góc trên bên phải giấy tờ.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0074",
+   "lesson": 1,
+   "no": 74,
+   "word": "日中",
+   "reading": "にっちゅう",
+   "hanViet": "NHẬT TRUNG",
+   "meaning": {
+    "vi": "trong ngày, ban ngày",
+    "en": "",
+    "zh": ""
+   },
+   "group": "thu-tuc-thoi-gian",
+   "example": {
+    "ja": "日中は暑いが、夜になると涼しくなる。",
+    "blank": "＿＿は暑いが、夜になると涼しくなる。",
+    "vi": "Ban ngày nóng nhưng tối thì mát.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0075",
+   "lesson": 1,
+   "no": 75,
+   "word": "日程",
+   "reading": "にってい",
+   "hanViet": "NHẬT TRÌNH",
+   "meaning": {
+    "vi": "lịch trình, hành trình",
+    "en": "",
+    "zh": ""
+   },
+   "group": "thu-tuc-thoi-gian",
+   "example": {
+    "ja": "出張の日程表を見て、毎日の予定を確認した。",
+    "blank": "出張の＿＿表を見て、毎日の予定を確認した。",
+    "vi": "Tôi xem bảng lịch trình công tác để kiểm tra kế hoạch từng ngày.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0076",
+   "lesson": 1,
+   "no": 76,
+   "word": "日帰り",
+   "reading": "ひがえり",
+   "hanViet": "NHẬT QUY",
+   "meaning": {
+    "vi": "đi về trong ngày",
+    "en": "",
+    "zh": ""
+   },
+   "group": "thu-tuc-thoi-gian",
+   "example": {
+    "ja": "泊まらないで、日帰りで温泉に行ってきた。",
+    "blank": "泊まらないで、＿＿で温泉に行ってきた。",
+    "vi": "Không ngủ lại, tôi đi suối nước nóng về trong ngày.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0077",
+   "lesson": 1,
+   "no": 77,
+   "word": "順序",
+   "reading": "じゅんじょ",
+   "hanViet": "THUẬN TỰ",
+   "meaning": {
+    "vi": "thứ tự",
+    "en": "",
+    "zh": ""
+   },
+   "group": "thu-tuc-thoi-gian",
+   "example": {
+    "ja": "作業の順序を間違えると、エラーが出ます。",
+    "blank": "作業の＿＿を間違えると、エラーが出ます。",
+    "vi": "Làm sai thứ tự thao tác thì sẽ báo lỗi.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0078",
+   "lesson": 1,
+   "no": 78,
+   "word": "時期",
+   "reading": "じき",
+   "hanViet": "THÌ KÌ",
+   "meaning": {
+    "vi": "thời kỳ, thời điểm",
+    "en": "",
+    "zh": ""
+   },
+   "group": "thu-tuc-thoi-gian",
+   "example": {
+    "ja": "桜が咲く時期は、観光客がとても多い。",
+    "blank": "桜が咲く＿＿は、観光客がとても多い。",
+    "vi": "Mùa hoa anh đào nở có rất nhiều khách du lịch.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0079",
+   "lesson": 1,
+   "no": 79,
+   "word": "現在",
+   "reading": "げんざい",
+   "hanViet": "HIỆN TẠI",
+   "meaning": {
+    "vi": "hiện tại",
+    "en": "",
+    "zh": ""
+   },
+   "group": "thu-tuc-thoi-gian",
+   "example": {
+    "ja": "現在の時刻は午後3時です。",
+    "blank": "＿＿の時刻は午後3時です。",
+    "vi": "Bây giờ là 3 giờ chiều.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0080",
+   "lesson": 2,
+   "no": 80,
+   "word": "臨時",
+   "reading": "りんじ",
+   "hanViet": "LÂM THÌ",
+   "meaning": {
+    "vi": "tạm thời",
+    "en": "",
+    "zh": ""
+   },
+   "group": "tien-bac",
+   "example": {
+    "ja": "台風のため、今日は臨時休業します。",
+    "blank": "台風のため、今日は＿＿休業します。",
+    "vi": "Vì bão nên hôm nay cửa hàng tạm nghỉ.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0081",
+   "lesson": 2,
+   "no": 81,
+   "word": "費用",
+   "reading": "ひよう",
+   "hanViet": "PHÍ DỤNG",
+   "meaning": {
+    "vi": "chi phí, lệ phí",
+    "en": "",
+    "zh": ""
+   },
+   "group": "tien-bac",
+   "example": {
+    "ja": "留学の費用はどのくらいかかりますか。",
+    "blank": "留学の＿＿はどのくらいかかりますか。",
+    "vi": "Chi phí du học khoảng bao nhiêu?",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0082",
+   "lesson": 2,
+   "no": 82,
+   "word": "定価",
+   "reading": "ていか",
+   "hanViet": "ĐỊNH GIÁ",
+   "meaning": {
+    "vi": "giá niêm yết",
+    "en": "",
+    "zh": ""
+   },
+   "group": "tien-bac",
+   "example": {
+    "ja": "このシャツは定価の半額で買えた。",
+    "blank": "このシャツは＿＿の半額で買えた。",
+    "vi": "Cái áo này mua được với nửa giá niêm yết.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0083",
+   "lesson": 2,
+   "no": 83,
+   "word": "割引",
+   "reading": "わりびき",
+   "hanViet": "CÁT DẪN",
+   "meaning": {
+    "vi": "giảm giá",
+    "en": "",
+    "zh": ""
+   },
+   "group": "tien-bac",
+   "example": {
+    "ja": "学生証を見せると、10％の割引があります。",
+    "blank": "学生証を見せると、10％の＿＿があります。",
+    "vi": "Xuất trình thẻ sinh viên sẽ được giảm 10%.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0084",
+   "lesson": 2,
+   "no": 84,
+   "word": "おまけ",
+   "reading": "おまけ",
+   "hanViet": null,
+   "meaning": {
+    "vi": "quà khuyến mại, quà kèm theo",
+    "en": "",
+    "zh": ""
+   },
+   "group": "tien-bac",
+   "example": {
+    "ja": "雑誌を買ったら、小さなバッグがおまけでついてきた。",
+    "blank": "雑誌を買ったら、小さなバッグが＿＿でついてきた。",
+    "vi": "Mua tạp chí thì được tặng kèm một cái túi nhỏ.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0085",
+   "lesson": 2,
+   "no": 85,
+   "word": "無料",
+   "reading": "むりょう",
+   "hanViet": "VÔ LIÊU",
+   "meaning": {
+    "vi": "miễn phí",
+    "en": "",
+    "zh": ""
+   },
+   "group": "tien-bac",
+   "example": {
+    "ja": "6歳以下の子どもは入場無料です。",
+    "blank": "6歳以下の子どもは入場＿＿です。",
+    "vi": "Trẻ em từ 6 tuổi trở xuống được vào cửa miễn phí.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0086",
+   "lesson": 2,
+   "no": 86,
+   "word": "現金",
+   "reading": "げんきん",
+   "hanViet": "HIỆN KIM",
+   "meaning": {
+    "vi": "tiền mặt",
+    "en": "",
+    "zh": ""
+   },
+   "group": "tien-bac",
+   "example": {
+    "ja": "この店はカードが使えないので、現金で払ってください。",
+    "blank": "この店はカードが使えないので、＿＿で払ってください。",
+    "vi": "Quán này không dùng được thẻ, vui lòng trả tiền mặt.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0087",
+   "lesson": 2,
+   "no": 87,
+   "word": "合計",
+   "reading": "ごうけい",
+   "hanViet": "HỢP KẾ",
+   "meaning": {
+    "vi": "tổng cộng",
+    "en": "",
+    "zh": ""
+   },
+   "group": "tien-bac",
+   "example": {
+    "ja": "合計で3,500円になります。",
+    "blank": "＿＿で3,500円になります。",
+    "vi": "Tổng cộng là 3.500 yên.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0088",
+   "lesson": 2,
+   "no": 88,
+   "word": "収入",
+   "reading": "しゅうにゅう",
+   "hanViet": "THU NHẬP",
+   "meaning": {
+    "vi": "thu nhập",
+    "en": "",
+    "zh": ""
+   },
+   "group": "tien-bac",
+   "example": {
+    "ja": "転職して、毎月の収入が前より増えた。",
+    "blank": "転職して、毎月の＿＿が前より増えた。",
+    "vi": "Chuyển việc xong, thu nhập hàng tháng tăng hơn trước.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0089",
+   "lesson": 2,
+   "no": 89,
+   "word": "支出",
+   "reading": "ししゅつ",
+   "hanViet": "CHI XUẤT",
+   "meaning": {
+    "vi": "chi tiêu",
+    "en": "",
+    "zh": ""
+   },
+   "group": "tien-bac",
+   "example": {
+    "ja": "毎月の支出を家計簿につけている。",
+    "blank": "毎月の＿＿を家計簿につけている。",
+    "vi": "Tôi ghi chi tiêu hàng tháng vào sổ thu chi.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0090",
+   "lesson": 2,
+   "no": 90,
+   "word": "予算",
+   "reading": "よさん",
+   "hanViet": "DƯ TOÁN",
+   "meaning": {
+    "vi": "ngân sách",
+    "en": "",
+    "zh": ""
+   },
+   "group": "tien-bac",
+   "example": {
+    "ja": "旅行の予算は一人5万円ぐらいです。",
+    "blank": "旅行の＿＿は一人5万円ぐらいです。",
+    "vi": "Ngân sách chuyến đi khoảng 5 vạn yên một người.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0091",
+   "lesson": 2,
+   "no": 91,
+   "word": "利益",
+   "reading": "りえき",
+   "hanViet": "LỢI ÍCH",
+   "meaning": {
+    "vi": "lợi nhuận, lợi ích",
+    "en": "",
+    "zh": ""
+   },
+   "group": "tien-bac",
+   "example": {
+    "ja": "新商品がよく売れて、会社の利益が上がった。",
+    "blank": "新商品がよく売れて、会社の＿＿が上がった。",
+    "vi": "Sản phẩm mới bán chạy nên lợi nhuận công ty tăng.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0092",
+   "lesson": 2,
+   "no": 92,
+   "word": "赤字",
+   "reading": "あかじ",
+   "hanViet": "XÍCH TỰ",
+   "meaning": {
+    "vi": "lỗ, thâm hụt",
+    "en": "",
+    "zh": ""
+   },
+   "group": "tien-bac",
+   "example": {
+    "ja": "今月は使いすぎて、家計が赤字になってしまった。",
+    "blank": "今月は使いすぎて、家計が＿＿になってしまった。",
+    "vi": "Tháng này tiêu quá tay nên chi tiêu gia đình bị thâm hụt.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0093",
+   "lesson": 2,
+   "no": 93,
+   "word": "経費",
+   "reading": "けいひ",
+   "hanViet": "KINH PHÍ",
+   "meaning": {
+    "vi": "kinh phí",
+    "en": "",
+    "zh": ""
+   },
+   "group": "tien-bac",
+   "example": {
+    "ja": "出張の交通費は会社の経費で払える。",
+    "blank": "出張の交通費は会社の＿＿で払える。",
+    "vi": "Tiền đi lại khi công tác được trả bằng kinh phí công ty.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0094",
+   "lesson": 2,
+   "no": 94,
+   "word": "勘定",
+   "reading": "かんじょう",
+   "hanViet": "KHÁM ĐỊNH",
+   "meaning": {
+    "vi": "thanh toán, tính tiền",
+    "en": "",
+    "zh": ""
+   },
+   "group": "tien-bac",
+   "example": {
+    "ja": "すみません、お勘定をお願いします。",
+    "blank": "すみません、お＿＿をお願いします。",
+    "vi": "Xin lỗi, cho tôi tính tiền.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0095",
+   "lesson": 2,
+   "no": 95,
+   "word": "弁償",
+   "reading": "べんしょう",
+   "hanViet": "BIỆN THƯỜNG",
+   "meaning": {
+    "vi": "bồi thường",
+    "en": "",
+    "zh": ""
+   },
+   "group": "tien-bac",
+   "example": {
+    "ja": "借りた本を汚してしまったので、弁償した。",
+    "blank": "借りた本を汚してしまったので、＿＿した。",
+    "vi": "Làm bẩn sách mượn nên tôi đã đền.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0096",
+   "lesson": 2,
+   "no": 96,
+   "word": "請求",
+   "reading": "せいきゅう",
+   "hanViet": "THỈNH CẦU",
+   "meaning": {
+    "vi": "yêu cầu (thanh toán)",
+    "en": "",
+    "zh": ""
+   },
+   "group": "tien-bac",
+   "example": {
+    "ja": "今月の電話代の請求書が届いた。",
+    "blank": "今月の電話代の＿＿書が届いた。",
+    "vi": "Hóa đơn tiền điện thoại tháng này đã đến.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0097",
+   "lesson": 2,
+   "no": 97,
+   "word": "景気",
+   "reading": "けいき",
+   "hanViet": "CẢNH KHÍ",
+   "meaning": {
+    "vi": "tình hình (thường nói về kinh tế)",
+    "en": "",
+    "zh": ""
+   },
+   "group": "tien-bac",
+   "example": {
+    "ja": "景気が悪くて、なかなか仕事が見つからない。",
+    "blank": "＿＿が悪くて、なかなか仕事が見つからない。",
+    "vi": "Kinh tế khó khăn nên mãi không tìm được việc.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0098",
+   "lesson": 2,
+   "no": 98,
+   "word": "募金",
+   "reading": "ぼきん",
+   "hanViet": "MỘ KIM",
+   "meaning": {
+    "vi": "quyên góp, gây quỹ",
+    "en": "",
+    "zh": ""
+   },
+   "group": "tien-bac",
+   "example": {
+    "ja": "災害にあった人たちのために募金をした。",
+    "blank": "災害にあった人たちのために＿＿をした。",
+    "vi": "Tôi đã quyên góp cho những người gặp thiên tai.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0099",
+   "lesson": 2,
+   "no": 99,
+   "word": "募集",
+   "reading": "ぼしゅう",
+   "hanViet": "MỘ TẬP",
+   "meaning": {
+    "vi": "tuyển dụng",
+    "en": "",
+    "zh": ""
+   },
+   "group": "tien-bac",
+   "example": {
+    "ja": "アルバイト募集のポスターを見て、応募した。",
+    "blank": "アルバイト＿＿のポスターを見て、応募した。",
+    "vi": "Thấy tờ tuyển làm thêm nên tôi đã ứng tuyển.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0100",
+   "lesson": 2,
+   "no": 100,
+   "word": "価値",
+   "reading": "かち",
+   "hanViet": "GIÁ TRỊ",
+   "meaning": {
+    "vi": "giá trị",
+    "en": "",
+    "zh": ""
+   },
+   "group": "tien-bac",
+   "example": {
+    "ja": "この古い時計には100万円の価値がある。",
+    "blank": "この古い時計には100万円の＿＿がある。",
+    "vi": "Chiếc đồng hồ cổ này có giá trị 1 triệu yên.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0101",
+   "lesson": 2,
+   "no": 101,
+   "word": "好む",
+   "reading": "このむ",
+   "hanViet": "HẢO",
+   "meaning": {
+    "vi": "thích",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cam-xuc",
+   "example": {
+    "ja": "若い人は甘い飲み物を好む傾向がある。",
+    "blank": "若い人は甘い飲み物を＿＿傾向がある。",
+    "vi": "Người trẻ có xu hướng thích đồ uống ngọt.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0102",
+   "lesson": 2,
+   "no": 102,
+   "word": "嫌う",
+   "reading": "きらう",
+   "hanViet": "HIỀM",
+   "meaning": {
+    "vi": "ghét",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cam-xuc",
+   "example": {
+    "ja": "うちの猫は水をとても嫌う。",
+    "blank": "うちの猫は水をとても＿＿。",
+    "vi": "Con mèo nhà tôi rất ghét nước.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0103",
+   "lesson": 2,
+   "no": 103,
+   "word": "願う",
+   "reading": "ねがう",
+   "hanViet": "NGUYỆN",
+   "meaning": {
+    "vi": "ước, mong, yêu cầu",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cam-xuc",
+   "example": {
+    "ja": "お正月に、家族の幸せを願う。",
+    "blank": "お正月に、家族の幸せを＿＿。",
+    "vi": "Ngày Tết, tôi cầu mong gia đình hạnh phúc.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0104",
+   "lesson": 2,
+   "no": 104,
+   "word": "甘える",
+   "reading": "あまえる",
+   "hanViet": "CAM",
+   "meaning": {
+    "vi": "nũng nịu",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cam-xuc",
+   "example": {
+    "ja": "末っ子は、いつも母親に甘える。",
+    "blank": "末っ子は、いつも母親に＿＿。",
+    "vi": "Đứa út lúc nào cũng làm nũng mẹ.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0105",
+   "lesson": 2,
+   "no": 105,
+   "word": "かわいがる",
+   "reading": "かわいがる",
+   "hanViet": null,
+   "meaning": {
+    "vi": "yêu chiều, cưng chiều",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cam-xuc",
+   "example": {
+    "ja": "祖母は孫をとてもかわいがる。",
+    "blank": "祖母は孫をとても＿＿。",
+    "vi": "Bà rất cưng chiều cháu.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0106",
+   "lesson": 2,
+   "no": 106,
+   "word": "気付く",
+   "reading": "きづく",
+   "hanViet": "KHÍ PHÓ",
+   "meaning": {
+    "vi": "nhận ra, chú ý đến",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cam-xuc",
+   "example": {
+    "ja": "自分の間違いに気付くのが遅すぎた。",
+    "blank": "自分の間違いに＿＿のが遅すぎた。",
+    "vi": "Tôi nhận ra lỗi của mình quá muộn.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0107",
+   "lesson": 2,
+   "no": 107,
+   "word": "疑う",
+   "reading": "うたがう",
+   "hanViet": "NGHI",
+   "meaning": {
+    "vi": "nghi ngờ",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cam-xuc",
+   "example": {
+    "ja": "証拠もないのに、人を疑うのはよくない。",
+    "blank": "証拠もないのに、人を＿＿のはよくない。",
+    "vi": "Không có bằng chứng mà nghi ngờ người khác là không tốt.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0108",
+   "lesson": 2,
+   "no": 108,
+   "word": "苦しむ",
+   "reading": "くるしむ",
+   "hanViet": "KHỔ",
+   "meaning": {
+    "vi": "khổ sở",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cam-xuc",
+   "example": {
+    "ja": "毎年この季節は、多くの人が花粉症に苦しむ。",
+    "blank": "毎年この季節は、多くの人が花粉症に＿＿。",
+    "vi": "Mùa này năm nào cũng nhiều người khổ sở vì dị ứng phấn hoa.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0109",
+   "lesson": 2,
+   "no": 109,
+   "word": "悲しむ",
+   "reading": "かなしむ",
+   "hanViet": "BI",
+   "meaning": {
+    "vi": "buồn",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cam-xuc",
+   "example": {
+    "ja": "ペットが死んで悲しむのは当然のことだ。",
+    "blank": "ペットが死んで＿＿のは当然のことだ。",
+    "vi": "Thú cưng chết thì buồn là chuyện đương nhiên.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0110",
+   "lesson": 2,
+   "no": 110,
+   "word": "がっかりする",
+   "reading": "がっかりする",
+   "hanViet": null,
+   "meaning": {
+    "vi": "thất vọng, chán nản",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cam-xuc",
+   "example": {
+    "ja": "一回失敗したぐらいで、そんなにがっかりするな。",
+    "blank": "一回失敗したぐらいで、そんなに＿＿な。",
+    "vi": "Mới thất bại một lần thôi, đừng thất vọng thế.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0111",
+   "lesson": 2,
+   "no": 111,
+   "word": "励ます",
+   "reading": "はげます",
+   "hanViet": "LỆ",
+   "meaning": {
+    "vi": "động viên, khích lệ",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cam-xuc",
+   "example": {
+    "ja": "試験に落ちた友だちを励ますために、手紙を書いた。",
+    "blank": "試験に落ちた友だちを＿＿ために、手紙を書いた。",
+    "vi": "Tôi viết thư để động viên người bạn thi trượt.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0112",
+   "lesson": 2,
+   "no": 112,
+   "word": "うなずく",
+   "reading": "うなずく",
+   "hanViet": null,
+   "meaning": {
+    "vi": "gật đầu, đồng ý",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cam-xuc",
+   "example": {
+    "ja": "「わかった？」と聞くと、子どもは黙ってうなずく。",
+    "blank": "「わかった？」と聞くと、子どもは黙って＿＿。",
+    "vi": "Hỏi “hiểu chưa?” thì đứa bé im lặng gật đầu.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0113",
+   "lesson": 2,
+   "no": 113,
+   "word": "張り切る",
+   "reading": "はりきる",
+   "hanViet": "TRƯƠNG THIẾT",
+   "meaning": {
+    "vi": "hăng hái, cố gắng",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cam-xuc",
+   "example": {
+    "ja": "今日から新しいプロジェクトだ。よし、張り切るぞ！",
+    "blank": "今日から新しいプロジェクトだ。よし、＿＿ぞ！",
+    "vi": "Hôm nay bắt đầu dự án mới. Được, hăng hái lên nào!",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0114",
+   "lesson": 2,
+   "no": 114,
+   "word": "威張る",
+   "reading": "いばる",
+   "hanViet": "UY TRƯƠNG",
+   "meaning": {
+    "vi": "kiêu ngạo, ba hoa khoác lác",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cam-xuc",
+   "example": {
+    "ja": "部長になったからといって、部下に威張るのはよくない。",
+    "blank": "部長になったからといって、部下に＿＿のはよくない。",
+    "vi": "Lên trưởng phòng rồi cũng không nên lên mặt với cấp dưới.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0115",
+   "lesson": 2,
+   "no": 115,
+   "word": "怒鳴る",
+   "reading": "どなる",
+   "hanViet": "NỘ MINH",
+   "meaning": {
+    "vi": "quát mắng, phát cáu",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cam-xuc",
+   "example": {
+    "ja": "電車の中で大声で怒鳴る人がいて、怖かった。",
+    "blank": "電車の中で大声で＿＿人がいて、怖かった。",
+    "vi": "Trên tàu có người quát ầm lên, sợ thật.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0116",
+   "lesson": 2,
+   "no": 116,
+   "word": "暴れる",
+   "reading": "あばれる",
+   "hanViet": "BẠO",
+   "meaning": {
+    "vi": "nổi giận, quậy phá, làm ầm ĩ",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cam-xuc",
+   "example": {
+    "ja": "酔った客が店の中で暴れるので、警察を呼んだ。",
+    "blank": "酔った客が店の中で＿＿ので、警察を呼んだ。",
+    "vi": "Khách say quậy phá trong quán nên phải gọi cảnh sát.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0117",
+   "lesson": 2,
+   "no": 117,
+   "word": "しゃがむ",
+   "reading": "しゃがむ",
+   "hanViet": null,
+   "meaning": {
+    "vi": "ngồi xổm",
+    "en": "",
+    "zh": ""
+   },
+   "group": "hanh-dong",
+   "example": {
+    "ja": "足が疲れたので、道の端にしゃがむ。",
+    "blank": "足が疲れたので、道の端に＿＿。",
+    "vi": "Mỏi chân quá nên tôi ngồi xổm bên lề đường.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0118",
+   "lesson": 2,
+   "no": 118,
+   "word": "どく",
+   "reading": "どく",
+   "hanViet": null,
+   "meaning": {
+    "vi": "tránh ra",
+    "en": "",
+    "zh": ""
+   },
+   "group": "hanh-dong",
+   "example": {
+    "ja": "車が来たので、急いで道の真ん中からどく。",
+    "blank": "車が来たので、急いで道の真ん中から＿＿。",
+    "vi": "Xe tới nên tôi vội tránh khỏi giữa đường.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0119",
+   "lesson": 2,
+   "no": 119,
+   "word": "どける",
+   "reading": "どける",
+   "hanViet": null,
+   "meaning": {
+    "vi": "dịch chuyển, dẹp ra",
+    "en": "",
+    "zh": ""
+   },
+   "group": "hanh-dong",
+   "example": {
+    "ja": "机の上の本をどけると、下から鍵が出てきた。",
+    "blank": "机の上の本を＿＿と、下から鍵が出てきた。",
+    "vi": "Dẹp chồng sách trên bàn ra thì thấy chìa khóa bên dưới.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0120",
+   "lesson": 2,
+   "no": 120,
+   "word": "かぶる",
+   "reading": "かぶる",
+   "hanViet": null,
+   "meaning": {
+    "vi": "đội (mũ…)",
+    "en": "",
+    "zh": ""
+   },
+   "group": "hanh-dong",
+   "example": {
+    "ja": "日差しが強いから、帽子をかぶるほうがいいよ。",
+    "blank": "日差しが強いから、帽子を＿＿ほうがいいよ。",
+    "vi": "Nắng gắt lắm, nên đội mũ vào.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0121",
+   "lesson": 2,
+   "no": 121,
+   "word": "かぶせる",
+   "reading": "かぶせる",
+   "hanViet": null,
+   "meaning": {
+    "vi": "phủ lên, trùm lên, đậy",
+    "en": "",
+    "zh": ""
+   },
+   "group": "hanh-dong",
+   "example": {
+    "ja": "寝ている子どもに毛布をかぶせる。",
+    "blank": "寝ている子どもに毛布を＿＿。",
+    "vi": "Đắp chăn lên cho đứa trẻ đang ngủ.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0122",
+   "lesson": 2,
+   "no": 122,
+   "word": "かじる",
+   "reading": "かじる",
+   "hanViet": null,
+   "meaning": {
+    "vi": "gặm, cắn",
+    "en": "",
+    "zh": ""
+   },
+   "group": "hanh-dong",
+   "example": {
+    "ja": "うちの犬は靴をかじるので困っている。",
+    "blank": "うちの犬は靴を＿＿ので困っている。",
+    "vi": "Con chó nhà tôi hay gặm giày, phiền ghê.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0123",
+   "lesson": 2,
+   "no": 123,
+   "word": "撃つ",
+   "reading": "うつ",
+   "hanViet": "KÍCH",
+   "meaning": {
+    "vi": "bắn",
+    "en": "",
+    "zh": ""
+   },
+   "group": "hanh-dong",
+   "example": {
+    "ja": "映画の最後に、主人公が銃を撃つシーンがある。",
+    "blank": "映画の最後に、主人公が銃を＿＿シーンがある。",
+    "vi": "Cuối phim có cảnh nhân vật chính bắn súng.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0124",
+   "lesson": 2,
+   "no": 124,
+   "word": "漕ぐ",
+   "reading": "こぐ",
+   "hanViet": "TÀO",
+   "meaning": {
+    "vi": "đạp (xe), chèo",
+    "en": "",
+    "zh": ""
+   },
+   "group": "hanh-dong",
+   "example": {
+    "ja": "自転車を漕ぐのは、いい運動になる。",
+    "blank": "自転車を＿＿のは、いい運動になる。",
+    "vi": "Đạp xe là một cách vận động tốt.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0125",
+   "lesson": 2,
+   "no": 125,
+   "word": "敷く",
+   "reading": "しく",
+   "hanViet": "PHU",
+   "meaning": {
+    "vi": "trải (thảm), lát",
+    "en": "",
+    "zh": ""
+   },
+   "group": "hanh-dong",
+   "example": {
+    "ja": "床にカーペットを敷くと、部屋が暖かくなる。",
+    "blank": "床にカーペットを＿＿と、部屋が暖かくなる。",
+    "vi": "Trải thảm xuống sàn thì phòng ấm hơn.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0126",
+   "lesson": 2,
+   "no": 126,
+   "word": "つぐ",
+   "reading": "つぐ",
+   "hanViet": null,
+   "meaning": {
+    "vi": "rót",
+    "en": "",
+    "zh": ""
+   },
+   "group": "hanh-dong",
+   "example": {
+    "ja": "お客さんのグラスにビールをつぐ。",
+    "blank": "お客さんのグラスにビールを＿＿。",
+    "vi": "Rót bia vào ly cho khách.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0127",
+   "lesson": 2,
+   "no": 127,
+   "word": "配る",
+   "reading": "くばる",
+   "hanViet": "PHỐI",
+   "meaning": {
+    "vi": "phân phát",
+    "en": "",
+    "zh": ""
+   },
+   "group": "hanh-dong",
+   "example": {
+    "ja": "駅前でティッシュを配るアルバイトをした。",
+    "blank": "駅前でティッシュを＿＿アルバイトをした。",
+    "vi": "Tôi làm thêm phát khăn giấy trước ga.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0128",
+   "lesson": 2,
+   "no": 128,
+   "word": "放る",
+   "reading": "ほうる",
+   "hanViet": "PHÓNG",
+   "meaning": {
+    "vi": "ném, bỏ mặc",
+    "en": "",
+    "zh": ""
+   },
+   "group": "hanh-dong",
+   "example": {
+    "ja": "脱いだ服をそのへんに放るな。",
+    "blank": "脱いだ服をそのへんに＿＿な。",
+    "vi": "Đừng có quăng quần áo cởi ra lung tung.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0129",
+   "lesson": 2,
+   "no": 129,
+   "word": "掘る",
+   "reading": "ほる",
+   "hanViet": "QUẬT",
+   "meaning": {
+    "vi": "đào, khai quật",
+    "en": "",
+    "zh": ""
+   },
+   "group": "hanh-dong",
+   "example": {
+    "ja": "うちの犬は庭に穴を掘るのが好きだ。",
+    "blank": "うちの犬は庭に穴を＿＿のが好きだ。",
+    "vi": "Con chó nhà tôi thích đào lỗ ngoài vườn.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0130",
+   "lesson": 2,
+   "no": 130,
+   "word": "まく",
+   "reading": "まく",
+   "hanViet": null,
+   "meaning": {
+    "vi": "rắc, rải, gieo",
+    "en": "",
+    "zh": ""
+   },
+   "group": "hanh-dong",
+   "example": {
+    "ja": "春になったら、庭に花の種をまく。",
+    "blank": "春になったら、庭に花の種を＿＿。",
+    "vi": "Sang xuân, tôi gieo hạt hoa ngoài vườn.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0131",
+   "lesson": 2,
+   "no": 131,
+   "word": "計る",
+   "reading": "はかる",
+   "hanViet": "KẾ",
+   "meaning": {
+    "vi": "đo (thời gian), đếm",
+    "en": "",
+    "zh": ""
+   },
+   "group": "hanh-dong",
+   "example": {
+    "ja": "ストップウォッチで100メートル走の時間を計る。",
+    "blank": "ストップウォッチで100メートル走の時間を＿＿。",
+    "vi": "Bấm giờ chạy 100 mét bằng đồng hồ bấm giây.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0132",
+   "lesson": 2,
+   "no": 132,
+   "word": "占う",
+   "reading": "うらなう",
+   "hanViet": "CHIÊM",
+   "meaning": {
+    "vi": "bói, dự đoán",
+    "en": "",
+    "zh": ""
+   },
+   "group": "hanh-dong",
+   "example": {
+    "ja": "カードで今日の運勢を占うのが趣味だ。",
+    "blank": "カードで今日の運勢を＿＿のが趣味だ。",
+    "vi": "Sở thích của tôi là bói vận may hôm nay bằng bài.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0133",
+   "lesson": 2,
+   "no": 133,
+   "word": "引っ張る",
+   "reading": "ひっぱる",
+   "hanViet": "DẪN TRƯƠNG",
+   "meaning": {
+    "vi": "kéo, lôi kéo",
+    "en": "",
+    "zh": ""
+   },
+   "group": "hanh-dong",
+   "example": {
+    "ja": "子どもが「早く！」と母親の手を引っ張る。",
+    "blank": "子どもが「早く！」と母親の手を＿＿。",
+    "vi": "Đứa bé kéo tay mẹ: “Nhanh lên!”",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0134",
+   "lesson": 2,
+   "no": 134,
+   "word": "突く",
+   "reading": "つく",
+   "hanViet": "ĐỘT",
+   "meaning": {
+    "vi": "chọc, chống (cằm, tay…)",
+    "en": "",
+    "zh": ""
+   },
+   "group": "di-chuyen-co-the",
+   "example": {
+    "ja": "食事中にテーブルにひじを突くのは、マナーが悪い。",
+    "blank": "食事中にテーブルにひじを＿＿のは、マナーが悪い。",
+    "vi": "Chống khuỷu tay lên bàn khi ăn là bất lịch sự.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0135",
+   "lesson": 2,
+   "no": 135,
+   "word": "突き当たる",
+   "reading": "つきあたる",
+   "hanViet": "ĐỘT ĐƯƠNG",
+   "meaning": {
+    "vi": "đi đến cuối đường, đối mặt với",
+    "en": "",
+    "zh": ""
+   },
+   "group": "di-chuyen-co-the",
+   "example": {
+    "ja": "この道をまっすぐ行くと、大きな公園に突き当たる。",
+    "blank": "この道をまっすぐ行くと、大きな公園に＿＿。",
+    "vi": "Đi thẳng đường này sẽ tới cuối là một công viên lớn.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0136",
+   "lesson": 2,
+   "no": 136,
+   "word": "立ち止まる",
+   "reading": "たちどまる",
+   "hanViet": "LẬP CHỈ",
+   "meaning": {
+    "vi": "dừng lại",
+    "en": "",
+    "zh": ""
+   },
+   "group": "di-chuyen-co-the",
+   "example": {
+    "ja": "きれいな桜を見て、思わず立ち止まる人が多い。",
+    "blank": "きれいな桜を見て、思わず＿＿人が多い。",
+    "vi": "Thấy hoa anh đào đẹp, nhiều người bất giác dừng chân.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0137",
+   "lesson": 2,
+   "no": 137,
+   "word": "近寄る",
+   "reading": "ちかよる",
+   "hanViet": "CẬN KÍ",
+   "meaning": {
+    "vi": "tiếp cận, tới gần",
+    "en": "",
+    "zh": ""
+   },
+   "group": "di-chuyen-co-the",
+   "example": {
+    "ja": "危ないから、工事現場に近寄るな。",
+    "blank": "危ないから、工事現場に＿＿な。",
+    "vi": "Nguy hiểm, đừng lại gần công trường.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0138",
+   "lesson": 2,
+   "no": 138,
+   "word": "横切る",
+   "reading": "よこぎる",
+   "hanViet": "HOÀNH THIẾT",
+   "meaning": {
+    "vi": "băng ngang qua",
+    "en": "",
+    "zh": ""
+   },
+   "group": "di-chuyen-co-the",
+   "example": {
+    "ja": "黒い猫が目の前で道を横切るのを見た。",
+    "blank": "黒い猫が目の前で道を＿＿のを見た。",
+    "vi": "Tôi thấy con mèo đen băng ngang đường trước mặt.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0139",
+   "lesson": 2,
+   "no": 139,
+   "word": "転ぶ",
+   "reading": "ころぶ",
+   "hanViet": "CHUYỂN",
+   "meaning": {
+    "vi": "ngã",
+    "en": "",
+    "zh": ""
+   },
+   "group": "di-chuyen-co-the",
+   "example": {
+    "ja": "雪の日は道が滑りやすくて、転ぶ人が多い。",
+    "blank": "雪の日は道が滑りやすくて、＿＿人が多い。",
+    "vi": "Ngày tuyết rơi đường trơn nên nhiều người bị ngã.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0140",
+   "lesson": 2,
+   "no": 140,
+   "word": "つまずく",
+   "reading": "つまずく",
+   "hanViet": null,
+   "meaning": {
+    "vi": "vấp, vướng",
+    "en": "",
+    "zh": ""
+   },
+   "group": "di-chuyen-co-the",
+   "example": {
+    "ja": "暗い階段で段差につまずくと危ない。",
+    "blank": "暗い階段で段差に＿＿と危ない。",
+    "vi": "Vấp bậc trên cầu thang tối là nguy hiểm.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0141",
+   "lesson": 2,
+   "no": 141,
+   "word": "ひく",
+   "reading": "ひく",
+   "hanViet": null,
+   "meaning": {
+    "vi": "chèn, cán qua, tông phải",
+    "en": "",
+    "zh": ""
+   },
+   "group": "di-chuyen-co-the",
+   "example": {
+    "ja": "雨の夜は、車が歩行者をひく事故が多い。",
+    "blank": "雨の夜は、車が歩行者を＿＿事故が多い。",
+    "vi": "Đêm mưa hay có tai nạn xe tông phải người đi bộ.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0142",
+   "lesson": 2,
+   "no": 142,
+   "word": "おぼれる",
+   "reading": "おぼれる",
+   "hanViet": null,
+   "meaning": {
+    "vi": "chìm, đuối nước",
+    "en": "",
+    "zh": ""
+   },
+   "group": "di-chuyen-co-the",
+   "example": {
+    "ja": "夏になると、子どもが川でおぼれる事故が増える。",
+    "blank": "夏になると、子どもが川で＿＿事故が増える。",
+    "vi": "Vào hè, tai nạn trẻ em đuối nước ở sông tăng lên.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0143",
+   "lesson": 2,
+   "no": 143,
+   "word": "痛む",
+   "reading": "いたむ",
+   "hanViet": "THỐNG",
+   "meaning": {
+    "vi": "đau",
+    "en": "",
+    "zh": ""
+   },
+   "group": "di-chuyen-co-the",
+   "example": {
+    "ja": "雨の日になると、昔けがをした膝が痛む。",
+    "blank": "雨の日になると、昔けがをした膝が＿＿。",
+    "vi": "Cứ trời mưa là đầu gối từng bị thương lại đau.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0144",
+   "lesson": 2,
+   "no": 144,
+   "word": "かかる",
+   "reading": "かかる",
+   "hanViet": null,
+   "meaning": {
+    "vi": "mắc bệnh, lây bệnh",
+    "en": "",
+    "zh": ""
+   },
+   "group": "di-chuyen-co-the",
+   "example": {
+    "ja": "冬はインフルエンザにかかる人が多い。",
+    "blank": "冬はインフルエンザに＿＿人が多い。",
+    "vi": "Mùa đông nhiều người mắc cúm.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0145",
+   "lesson": 2,
+   "no": 145,
+   "word": "酔う",
+   "reading": "よう",
+   "hanViet": "TÚY",
+   "meaning": {
+    "vi": "say",
+    "en": "",
+    "zh": ""
+   },
+   "group": "di-chuyen-co-the",
+   "example": {
+    "ja": "お酒に弱いので、ビール一杯ですぐ酔う。",
+    "blank": "お酒に弱いので、ビール一杯ですぐ＿＿。",
+    "vi": "Tôi uống kém nên một cốc bia là say ngay.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0146",
+   "lesson": 2,
+   "no": 146,
+   "word": "吐く",
+   "reading": "はく",
+   "hanViet": "THỔ",
+   "meaning": {
+    "vi": "nôn, ói",
+    "en": "",
+    "zh": ""
+   },
+   "group": "di-chuyen-co-the",
+   "example": {
+    "ja": "船に酔って、気分が悪くなり、吐く人もいた。",
+    "blank": "船に酔って、気分が悪くなり、＿＿人もいた。",
+    "vi": "Có người say sóng, khó chịu đến mức nôn ra.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0147",
+   "lesson": 2,
+   "no": 147,
+   "word": "診る",
+   "reading": "みる",
+   "hanViet": "CHẨN",
+   "meaning": {
+    "vi": "chẩn đoán, khám",
+    "en": "",
+    "zh": ""
+   },
+   "group": "di-chuyen-co-the",
+   "example": {
+    "ja": "この病院では、夜でも医者が患者を診る。",
+    "blank": "この病院では、夜でも医者が患者を＿＿。",
+    "vi": "Ở bệnh viện này, tối bác sĩ vẫn khám cho bệnh nhân.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0148",
+   "lesson": 2,
+   "no": 148,
+   "word": "見舞う",
+   "reading": "みまう",
+   "hanViet": "KIẾN VŨ",
+   "meaning": {
+    "vi": "đi thăm bệnh, ập đến",
+    "en": "",
+    "zh": ""
+   },
+   "group": "di-chuyen-co-the",
+   "example": {
+    "ja": "入院している友だちを見舞うために、花を買った。",
+    "blank": "入院している友だちを＿＿ために、花を買った。",
+    "vi": "Tôi mua hoa để đi thăm bạn đang nằm viện.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0149",
+   "lesson": 2,
+   "no": 149,
+   "word": "勤める",
+   "reading": "つとめる",
+   "hanViet": "CẦN",
+   "meaning": {
+    "vi": "làm việc (cho công ty…)",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cong-viec-tien",
+   "example": {
+    "ja": "卒業したら、日本の会社に勤めるつもりだ。",
+    "blank": "卒業したら、日本の会社に＿＿つもりだ。",
+    "vi": "Ra trường tôi định làm việc cho một công ty Nhật.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0150",
+   "lesson": 2,
+   "no": 150,
+   "word": "稼ぐ",
+   "reading": "かせぐ",
+   "hanViet": "GIÁ",
+   "meaning": {
+    "vi": "kiếm tiền",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cong-viec-tien",
+   "example": {
+    "ja": "学費を稼ぐために、毎晩アルバイトをしている。",
+    "blank": "学費を＿＿ために、毎晩アルバイトをしている。",
+    "vi": "Tối nào tôi cũng làm thêm để kiếm tiền học phí.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0151",
+   "lesson": 2,
+   "no": 151,
+   "word": "支払う",
+   "reading": "しはらう",
+   "hanViet": "CHI PHẤT",
+   "meaning": {
+    "vi": "trả tiền, thanh toán",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cong-viec-tien",
+   "example": {
+    "ja": "電気代はコンビニで支払うことができます。",
+    "blank": "電気代はコンビニで＿＿ことができます。",
+    "vi": "Tiền điện có thể thanh toán ở cửa hàng tiện lợi.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0152",
+   "lesson": 2,
+   "no": 152,
+   "word": "受け取る",
+   "reading": "うけとる",
+   "hanViet": "THỤ THỦ",
+   "meaning": {
+    "vi": "nhận",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cong-viec-tien",
+   "example": {
+    "ja": "荷物を受け取るときは、サインが必要です。",
+    "blank": "荷物を＿＿ときは、サインが必要です。",
+    "vi": "Khi nhận hàng cần ký tên.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0153",
+   "lesson": 2,
+   "no": 153,
+   "word": "払い込む",
+   "reading": "はらいこむ",
+   "hanViet": "PHẤT NHẬP",
+   "meaning": {
+    "vi": "đóng, nộp (tiền vào tài khoản)",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cong-viec-tien",
+   "example": {
+    "ja": "授業料を銀行に払い込むのを忘れていた。",
+    "blank": "授業料を銀行に＿＿のを忘れていた。",
+    "vi": "Tôi quên nộp học phí vào ngân hàng.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0154",
+   "lesson": 2,
+   "no": 154,
+   "word": "払い戻す",
+   "reading": "はらいもどす",
+   "hanViet": "PHẤT LỆ",
+   "meaning": {
+    "vi": "trả lại, hoàn tiền",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cong-viec-tien",
+   "example": {
+    "ja": "イベントが中止になったので、チケット代を払い戻すそうだ。",
+    "blank": "イベントが中止になったので、チケット代を＿＿そうだ。",
+    "vi": "Sự kiện bị hủy nên nghe nói sẽ hoàn tiền vé.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0155",
+   "lesson": 2,
+   "no": 155,
+   "word": "引き出す",
+   "reading": "ひきだす",
+   "hanViet": "DẪN XUẤT",
+   "meaning": {
+    "vi": "rút ra (tiền…), khơi gợi",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cong-viec-tien",
+   "example": {
+    "ja": "コンビニのATMでお金を引き出す。",
+    "blank": "コンビニのATMでお金を＿＿。",
+    "vi": "Rút tiền ở cây ATM trong cửa hàng tiện lợi.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0156",
+   "lesson": 2,
+   "no": 156,
+   "word": "もうかる",
+   "reading": "もうかる",
+   "hanViet": null,
+   "meaning": {
+    "vi": "có lợi nhuận, sinh lời",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cong-viec-tien",
+   "example": {
+    "ja": "この商売は思ったよりもうかる。",
+    "blank": "この商売は思ったより＿＿。",
+    "vi": "Việc buôn bán này lãi hơn tôi nghĩ.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0157",
+   "lesson": 2,
+   "no": 157,
+   "word": "もうける",
+   "reading": "もうける",
+   "hanViet": null,
+   "meaning": {
+    "vi": "kiếm lợi, có con",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cong-viec-tien",
+   "example": {
+    "ja": "株で大金をもうける人もいれば、損をする人もいる。",
+    "blank": "株で大金を＿＿人もいれば、損をする人もいる。",
+    "vi": "Có người kiếm bộn tiền nhờ cổ phiếu, cũng có người lỗ.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0158",
+   "lesson": 2,
+   "no": 158,
+   "word": "落ち込む",
+   "reading": "おちこむ",
+   "hanViet": "LẠC XƯỚC",
+   "meaning": {
+    "vi": "thất vọng, suy sụp",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cam-xuc",
+   "example": {
+    "ja": "失敗しても、そんなに落ち込むことはないよ。",
+    "blank": "失敗しても、そんなに＿＿ことはないよ。",
+    "vi": "Thất bại cũng không cần suy sụp đến thế đâu.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0159",
+   "lesson": 2,
+   "no": 159,
+   "word": "売れる",
+   "reading": "うれる",
+   "hanViet": "MẠI",
+   "meaning": {
+    "vi": "bán chạy",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cong-viec-tien",
+   "example": {
+    "ja": "この漫画は若い人によく売れる。",
+    "blank": "この漫画は若い人によく＿＿。",
+    "vi": "Bộ truyện này bán chạy trong giới trẻ.",
+    "en": "",
+    "zh": ""
+   }
+  },
+  {
+   "id": "w0160",
+   "lesson": 2,
+   "no": 160,
+   "word": "売り切れる",
+   "reading": "うりきれる",
+   "hanViet": "MẠI THIẾT",
+   "meaning": {
+    "vi": "bán hết sạch",
+    "en": "",
+    "zh": ""
+   },
+   "group": "cong-viec-tien",
+   "example": {
+    "ja": "人気のパンは、いつも開店から1時間で売り切れる。",
+    "blank": "人気のパンは、いつも開店から1時間で＿＿。",
+    "vi": "Bánh mì nổi tiếng lúc nào cũng hết sạch sau 1 tiếng mở cửa.",
+    "en": "",
+    "zh": ""
+   }
+  }
+ ]
+}

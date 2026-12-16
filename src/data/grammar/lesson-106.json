@@ -1,0 +1,660 @@
+[
+ {
+  "id": "g061",
+  "lesson": 106,
+  "pattern": "〜ことから",
+  "connection": "普通形（Aな + な／である、N + である）+ ことから",
+  "meaning": {
+   "vi": "vì…, từ việc… (nên)",
+   "en": "because, from the fact that",
+   "zh": "因为…，由于…"
+  },
+  "nuance": "Hơi văn viết. Nêu căn cứ để phán đoán hoặc nguồn gốc của tên gọi (〜と呼ばれている, 〜と名付けられた). Không dùng khi vế sau là ý chí, nhờ vả của người nói.",
+  "similar": [
+   "g002",
+   "g103"
+  ],
+  "examples": [
+   {
+    "ja": "この橋は形が虹に似ていることから、「虹の橋」と呼ばれている。",
+    "blank": "この橋は形が虹に似ている＿＿、「虹の橋」と呼ばれている。",
+    "vi": "Cây cầu này có hình dáng giống cầu vồng nên được gọi là \"Cầu Cầu Vồng\".",
+    "en": "This bridge is called the \"Rainbow Bridge\" because its shape resembles a rainbow.",
+    "zh": "这座桥因为形状像彩虹，所以被称为“彩虹桥”。"
+   },
+   {
+    "ja": "道路がぬれていることから、夜のうちに雨が降ったとわかった。",
+    "blank": "道路がぬれている＿＿、夜のうちに雨が降ったとわかった。",
+    "vi": "Từ việc mặt đường ướt, tôi biết là trong đêm trời đã mưa.",
+    "en": "From the wet road, I could tell it had rained during the night.",
+    "zh": "从路面湿了这一点，可以知道夜里下过雨。"
+   },
+   {
+    "ja": "駅から近く家賃も安いことから、この地域は若い人に人気がある。",
+    "blank": "駅から近く家賃も安い＿＿、この地域は若い人に人気がある。",
+    "vi": "Vì gần ga và tiền thuê nhà lại rẻ nên khu vực này được giới trẻ ưa chuộng.",
+    "en": "Because it's close to the station and rent is cheap, this area is popular with young people.",
+    "zh": "由于离车站近、房租也便宜，这个地区很受年轻人欢迎。"
+   }
+  ],
+  "order": [
+   {
+    "before": "この山は",
+    "pieces": [
+     "形が",
+     "富士山に",
+     "似ている",
+     "ことから"
+    ],
+    "after": "「小富士」と呼ばれている。",
+    "star": 2,
+    "vi": "Ngọn núi này có hình dáng giống núi Phú Sĩ nên được gọi là \"Tiểu Phú Sĩ\".",
+    "en": "This mountain is called \"Little Fuji\" because its shape resembles Mt. Fuji.",
+    "zh": "这座山因为形状像富士山，所以被称为“小富士”。"
+   }
+  ]
+ },
+ {
+  "id": "g062",
+  "lesson": 106,
+  "pattern": "〜ことにする",
+  "connection": "Vた形 / Vない形 / 普通形 + ことにする",
+  "meaning": {
+   "vi": "coi như là…, xem như…",
+   "en": "treat it as if ~; pretend that ~",
+   "zh": "就当作…"
+  },
+  "nuance": "Văn nói. Coi một việc như là đã xảy ra/không xảy ra dù thực tế không phải vậy (聞かなかったことにする). Phân biệt với V辞書形 + ことにする (quyết định làm gì); nghĩa này thường đi với Vた形/Vなかった.",
+  "similar": [
+   "g086"
+  ],
+  "examples": [
+   {
+    "ja": "今の話は聞かなかったことにするから、安心して。",
+    "blank": "今の話は聞かなかった＿＿から、安心して。",
+    "vi": "Chuyện vừa rồi tôi sẽ coi như chưa nghe thấy, cứ yên tâm.",
+    "en": "I'll pretend I didn't hear what you just said, so don't worry.",
+    "zh": "刚才的话我就当没听见，你放心吧。"
+   },
+   {
+    "ja": "弟は宿題を済ませたことにして、友だちと遊びに出かけてしまった。",
+    "blank": "弟は宿題を済ませた＿＿、友だちと遊びに出かけてしまった。",
+    "vi": "Em trai tôi coi như đã làm xong bài tập rồi đi chơi với bạn mất.",
+    "en": "My little brother acted as if he'd finished his homework and went out to play with his friends.",
+    "zh": "弟弟假装已经做完作业，和朋友出去玩了。"
+   },
+   {
+    "ja": "冷蔵庫のケーキを食べたのは、猫だったことにしておこう。",
+    "blank": "冷蔵庫のケーキを食べたのは、猫だった＿＿おこう。",
+    "vi": "Thôi cứ coi như người ăn bánh trong tủ lạnh là con mèo đi.",
+    "en": "Let's just say it was the cat that ate the cake in the fridge.",
+    "zh": "就当冰箱里的蛋糕是猫吃的吧。"
+   }
+  ],
+  "order": [
+   {
+    "before": "さっきの",
+    "pieces": [
+     "失敗は",
+     "見なかった",
+     "ことにして",
+     "あげる"
+    ],
+    "after": "よ。",
+    "star": 2,
+    "vi": "Thất bại lúc nãy tôi sẽ coi như không thấy cho bạn.",
+    "en": "I'll pretend I didn't see that mistake earlier.",
+    "zh": "刚才的失误我就当没看见吧。"
+   }
+  ]
+ },
+ {
+  "id": "g063",
+  "lesson": 106,
+  "pattern": "〜ことか／ことだろう",
+  "connection": "疑問詞（どんなに・何度・なんと…）+ 普通形（Aな + な／である）+ ことか／ことだろう",
+  "meaning": {
+   "vi": "biết bao, … đến nhường nào",
+   "en": "how (very) ~!",
+   "zh": "多么…啊"
+  },
+  "nuance": "Cảm thán mạnh về mức độ, thường đi kèm từ để hỏi (どんなに, 何度, どれほど, なんと). ことだろう mềm hơn ことか. Không phải câu hỏi thật.",
+  "similar": [
+   "g006",
+   "g093"
+  ],
+  "examples": [
+   {
+    "ja": "試験に合格したと聞いて、母はどんなに喜んだことか。",
+    "blank": "試験に合格したと聞いて、母はどんなに喜んだ＿＿。",
+    "vi": "Nghe tin tôi thi đỗ, mẹ tôi đã vui mừng biết bao.",
+    "en": "How happy my mother was when she heard I'd passed the exam!",
+    "zh": "听说我考上了，妈妈是多么高兴啊。"
+   },
+   {
+    "ja": "一人暮らしを始めてから、何度家族に会いたいと思ったことだろう。",
+    "blank": "一人暮らしを始めてから、何度家族に会いたいと思った＿＿。",
+    "vi": "Từ khi bắt đầu sống một mình, không biết bao lần tôi đã muốn gặp gia đình.",
+    "en": "Since I started living alone, I can't count how many times I've wanted to see my family.",
+    "zh": "自从开始一个人生活，我不知多少次想见家人。"
+   },
+   {
+    "ja": "山の上から見た星空は、なんと美しかったことか。",
+    "blank": "山の上から見た星空は、なんと美しかった＿＿。",
+    "vi": "Bầu trời sao nhìn từ trên núi đẹp biết bao.",
+    "en": "How beautiful the starry sky looked from the top of the mountain!",
+    "zh": "从山顶看到的星空是多么美丽啊。"
+   }
+  ],
+  "order": [
+   {
+    "before": "この日を",
+    "pieces": [
+     "どれほど",
+     "待ち望んで",
+     "いた",
+     "ことか"
+    ],
+    "after": "。",
+    "star": 2,
+    "vi": "Tôi đã mong chờ ngày này biết bao.",
+    "en": "How long I have been waiting for this day!",
+    "zh": "我是多么盼望这一天啊。"
+   }
+  ]
+ },
+ {
+  "id": "g064",
+  "lesson": 106,
+  "pattern": "〜ないことには",
+  "connection": "Vない形 + ないことには",
+  "meaning": {
+   "vi": "nếu không… thì không thể…",
+   "en": "unless ~, can't…",
+   "zh": "如果不…就无法…"
+  },
+  "nuance": "Nhấn mạnh điều kiện tiên quyết: phải làm việc đó trước thì mới có thể có kết quả. Vế sau luôn mang nghĩa phủ định/không thể (〜ない, わからない, 始まらない).",
+  "similar": [
+   "g016",
+   "g011"
+  ],
+  "examples": [
+   {
+    "ja": "実際に使ってみないことには、このパソコンがいいかどうかわからない。",
+    "blank": "実際に使ってみ＿＿、このパソコンがいいかどうかわからない。",
+    "vi": "Không dùng thử thực tế thì không biết chiếc máy tính này có tốt hay không.",
+    "en": "Unless I actually try it, I can't tell whether this computer is any good.",
+    "zh": "不实际用一下，就不知道这台电脑好不好。"
+   },
+   {
+    "ja": "本人に会わないことには、詳しい事情は聞けない。",
+    "blank": "本人に会わ＿＿、詳しい事情は聞けない。",
+    "vi": "Nếu không gặp chính người đó thì không thể hỏi được chi tiết sự tình.",
+    "en": "Unless I meet the person himself, I can't hear the details.",
+    "zh": "不见到本人，就没法了解详细情况。"
+   },
+   {
+    "ja": "もう少しお金がたまらないことには、留学は難しい。",
+    "blank": "もう少しお金がたまら＿＿、留学は難しい。",
+    "vi": "Nếu không tiết kiệm thêm được chút tiền thì khó mà đi du học.",
+    "en": "Unless I save up a bit more money, studying abroad will be difficult.",
+    "zh": "如果不再多攒点钱，就很难去留学。"
+   }
+  ],
+  "order": [
+   {
+    "before": "部長の",
+    "pieces": [
+     "許可を",
+     "もらわない",
+     "ことには",
+     "この企画は"
+    ],
+    "after": "進められない。",
+    "star": 2,
+    "vi": "Nếu không được trưởng phòng cho phép thì không thể tiến hành dự án này.",
+    "en": "Unless we get the manager's approval, we can't move forward with this project.",
+    "zh": "如果得不到部长的许可，这个企划就无法推进。"
+   }
+  ]
+ },
+ {
+  "id": "g065",
+  "lesson": 106,
+  "pattern": "〜というものだ／というものではない",
+  "connection": "普通形（Aな・N は だ が省略されることが多い）+ というものだ／というものではない",
+  "meaning": {
+   "vi": "đó chính là…; không phải cứ… là…",
+   "en": "that's what ~ is; it's not (necessarily) the case that",
+   "zh": "这才叫…；并不是…就…"
+  },
+  "nuance": "というものだ: người nói khẳng định ý kiến như một chân lý (〜こそ友情というものだ). というものではない: phủ định một phần, \"không hẳn cứ… là được\", hay đi với 〜ば／〜たら〜いい.",
+  "similar": [
+   "g006",
+   "g097"
+  ],
+  "examples": [
+   {
+    "ja": "困っている友だちを助けるのが、本当の友情というものだ。",
+    "blank": "困っている友だちを助けるのが、本当の友情＿＿。",
+    "vi": "Giúp đỡ bạn bè khi họ gặp khó khăn, đó mới chính là tình bạn thật sự.",
+    "en": "Helping a friend in trouble is what true friendship is all about.",
+    "zh": "帮助有困难的朋友，这才叫真正的友情。"
+   },
+   {
+    "ja": "お金さえあれば幸せになれるというものではない。",
+    "blank": "お金さえあれば幸せになれる＿＿。",
+    "vi": "Không phải cứ có tiền là sẽ hạnh phúc.",
+    "en": "It's not as if having money alone will make you happy.",
+    "zh": "并不是只要有钱就能幸福。"
+   },
+   {
+    "ja": "せっかく合格したのに、一回失敗したくらいで辞めるのは、もったいないというものだ。",
+    "blank": "せっかく合格したのに、一回失敗したくらいで辞めるのは、もったいない＿＿。",
+    "vi": "Khó khăn lắm mới đỗ mà chỉ vì thất bại một lần đã bỏ thì đúng là phí.",
+    "en": "After working so hard to get in, quitting over a single failure would really be a waste.",
+    "zh": "好不容易考上了，只失败一次就放弃，那实在太可惜了。"
+   }
+  ],
+  "order": [
+   {
+    "before": "練習は",
+    "pieces": [
+     "長く",
+     "やれば",
+     "いい",
+     "というものではない"
+    ],
+    "after": "。",
+    "star": 2,
+    "vi": "Luyện tập không phải cứ tập lâu là được.",
+    "en": "With practice, it's not just a matter of doing it for a long time.",
+    "zh": "练习并不是练得越久越好。"
+   }
+  ]
+ },
+ {
+  "id": "g066",
+  "lesson": 106,
+  "pattern": "〜ものなら",
+  "connection": "V可能形（辞書形）+ ものなら / V意向形 + ものなら",
+  "meaning": {
+   "vi": "nếu có thể… thì; nếu lỡ… thì (hậu quả)",
+   "en": "if (only) I could; if one dares to",
+   "zh": "如果能…的话；要是敢…的话"
+  },
+  "nuance": "Nghĩa 1: V可能形 + ものなら = nếu có thể (dù khó thực hiện) thì muốn… (〜たい, 〜てみろ). Nghĩa 2: V意向形 + ものなら = nếu lỡ làm vậy thì sẽ có hậu quả nghiêm trọng (văn nói, phóng đại).",
+  "similar": [
+   "g016"
+  ],
+  "examples": [
+   {
+    "ja": "できるものなら、もう一度学生時代に戻りたい。",
+    "blank": "できる＿＿、もう一度学生時代に戻りたい。",
+    "vi": "Nếu có thể, tôi muốn quay lại thời sinh viên một lần nữa.",
+    "en": "If only I could, I'd like to go back to my student days once more.",
+    "zh": "如果可以的话，真想再回到学生时代。"
+   },
+   {
+    "ja": "行けるものなら、今すぐにでも故郷に帰りたい。",
+    "blank": "行ける＿＿、今すぐにでも故郷に帰りたい。",
+    "vi": "Nếu đi được thì tôi muốn về quê ngay bây giờ.",
+    "en": "If I could, I'd go back to my hometown right now.",
+    "zh": "要是能去的话，我现在就想回老家。"
+   },
+   {
+    "ja": "母の料理に文句を言おうものなら、一週間は口をきいてもらえない。",
+    "blank": "母の料理に文句を言おう＿＿、一週間は口をきいてもらえない。",
+    "vi": "Mà lỡ chê đồ ăn mẹ nấu thì cả tuần mẹ không thèm nói chuyện.",
+    "en": "If you dare complain about Mom's cooking, she won't speak to you for a week.",
+    "zh": "要是敢抱怨妈妈做的菜，她一个星期都不会理你。"
+   }
+  ],
+  "order": [
+   {
+    "before": "部長は厳しいので、会議に",
+    "pieces": [
+     "一分でも",
+     "遅れよう",
+     "ものなら",
+     "大変な"
+    ],
+    "after": "ことになる。",
+    "star": 1,
+    "vi": "Trưởng phòng rất nghiêm nên nếu lỡ trễ họp dù chỉ một phút là to chuyện.",
+    "en": "The manager is strict, so if you're even one minute late to a meeting, there'll be trouble.",
+    "zh": "部长很严格，开会要是敢迟到一分钟，那可就麻烦了。"
+   }
+  ]
+ },
+ {
+  "id": "g067",
+  "lesson": 106,
+  "pattern": "〜どころか",
+  "connection": "N / 普通形（Aな・N は な が省略されることが多い）+ どころか",
+  "meaning": {
+   "vi": "chẳng những không… mà còn; nói gì đến…",
+   "en": "far from ~; let alone",
+   "zh": "别说…反而…；哪里…"
+  },
+  "nuance": "Nghĩa 1: thực tế trái ngược hoàn toàn với dự đoán (下がるどころか上がった). Nghĩa 2: chưa nói đến A, ngay cả B (mức thấp hơn/cao hơn) cũng… Khác 〜ばかりか (cùng chiều, thêm vào).",
+  "similar": [
+   "g008",
+   "g068"
+  ],
+  "examples": [
+   {
+    "ja": "薬を飲んだのに、熱は下がるどころか、ますます上がってしまった。",
+    "blank": "薬を飲んだのに、熱は下がる＿＿、ますます上がってしまった。",
+    "vi": "Đã uống thuốc rồi mà sốt chẳng những không hạ còn tăng thêm.",
+    "en": "I took medicine, but far from going down, my fever went up even more.",
+    "zh": "吃了药，烧不但没退，反而越来越高了。"
+   },
+   {
+    "ja": "忙しくて、旅行どころか、近所を散歩する時間もない。",
+    "blank": "忙しくて、旅行＿＿、近所を散歩する時間もない。",
+    "vi": "Bận quá, nói gì đến đi du lịch, ngay cả thời gian đi dạo quanh nhà cũng không có.",
+    "en": "I'm so busy I don't even have time for a walk around the neighborhood, let alone a trip.",
+    "zh": "太忙了，别说旅行，连在附近散步的时间都没有。"
+   },
+   {
+    "ja": "彼女は英語どころか、フランス語もスペイン語も話せる。",
+    "blank": "彼女は英語＿＿、フランス語もスペイン語も話せる。",
+    "vi": "Cô ấy không chỉ tiếng Anh mà cả tiếng Pháp lẫn tiếng Tây Ban Nha cũng nói được.",
+    "en": "Never mind English—she can speak French and Spanish too.",
+    "zh": "她别说英语了，连法语和西班牙语都会说。"
+   }
+  ],
+  "order": [
+   {
+    "before": "週末は",
+    "pieces": [
+     "休める",
+     "どころか",
+     "いつもより",
+     "忙しかった"
+    ],
+    "after": "。",
+    "star": 1,
+    "vi": "Cuối tuần chẳng những không được nghỉ mà còn bận hơn mọi khi.",
+    "en": "Far from getting to rest, I was busier than usual on the weekend.",
+    "zh": "周末别说休息了，反而比平时还忙。"
+   }
+  ]
+ },
+ {
+  "id": "g068",
+  "lesson": 106,
+  "pattern": "〜どころではない",
+  "connection": "N / V辞書形 + どころではない",
+  "meaning": {
+   "vi": "không phải lúc để…, đâu còn tâm trí…",
+   "en": "this is no time for ~; out of the question",
+   "zh": "哪有心思…，根本顾不上…"
+  },
+  "nuance": "Văn nói. Vì có việc khác quan trọng/gấp hơn nên không ở trạng thái có thể làm việc đó. Khác 〜どころか (so sánh hai mức độ, có vế sau).",
+  "similar": [
+   "g067"
+  ],
+  "examples": [
+   {
+    "ja": "明日は試験なので、映画を見るどころではない。",
+    "blank": "明日は試験なので、映画を見る＿＿。",
+    "vi": "Mai thi rồi nên đâu phải lúc đi xem phim.",
+    "en": "I have an exam tomorrow, so watching a movie is out of the question.",
+    "zh": "明天就考试了，哪有心思看电影。"
+   },
+   {
+    "ja": "年末は仕事が忙しすぎて、忘年会どころではない。",
+    "blank": "年末は仕事が忙しすぎて、忘年会＿＿。",
+    "vi": "Cuối năm công việc bận quá, đâu còn tâm trí mà tiệc tất niên.",
+    "en": "Work is so busy at the end of the year that a year-end party is out of the question.",
+    "zh": "年底工作太忙了，根本顾不上什么忘年会。"
+   },
+   {
+    "ja": "引っ越しの準備に追われて、ゆっくり食事をするどころではなかった。",
+    "blank": "引っ越しの準備に追われて、ゆっくり食事をする＿＿。",
+    "vi": "Bận rộn chuẩn bị chuyển nhà nên chẳng có lúc nào để ăn uống thong thả.",
+    "en": "I was so busy getting ready to move that I had no chance to sit down and enjoy a meal.",
+    "zh": "忙着准备搬家，根本没空好好吃顿饭。"
+   }
+  ],
+  "order": [
+   {
+    "before": "子どもが熱を出して、",
+    "pieces": [
+     "花見",
+     "どころでは",
+     "なくなって",
+     "しまった"
+    ],
+    "after": "。",
+    "star": 1,
+    "vi": "Con bị sốt nên chẳng còn tâm trí nào mà đi ngắm hoa nữa.",
+    "en": "Our child came down with a fever, so cherry-blossom viewing was out of the question.",
+    "zh": "孩子发烧了，根本顾不上赏花了。"
+   }
+  ]
+ },
+ {
+  "id": "g069",
+  "lesson": 106,
+  "pattern": "〜だけに",
+  "connection": "普通形（Aな + な／である、N／Nである）+ だけに",
+  "meaning": {
+   "vi": "chính vì… nên càng…",
+   "en": "precisely because; all the more because",
+   "zh": "正因为…所以更…"
+  },
+  "nuance": "Vì có lý do đặc biệt đó nên kết quả/cảm xúc càng mạnh hơn bình thường; dùng được cho cả kết quả tốt và xấu (期待していただけに、がっかりした). Khác 〜だけあって (chỉ đánh giá tích cực, khen ngợi).",
+  "similar": [
+   "g070",
+   "g058"
+  ],
+  "examples": [
+   {
+    "ja": "一生懸命準備しただけに、試合に負けたときは本当に悔しかった。",
+    "blank": "一生懸命準備した＿＿、試合に負けたときは本当に悔しかった。",
+    "vi": "Chính vì đã chuẩn bị hết sức nên khi thua trận tôi càng tiếc nuối.",
+    "en": "Precisely because I'd prepared so hard, losing the match was really frustrating.",
+    "zh": "正因为拼命准备过，输掉比赛的时候才格外不甘心。"
+   },
+   {
+    "ja": "ここは有名な観光地だけに、ホテル代も食事代も高い。",
+    "blank": "ここは有名な観光地＿＿、ホテル代も食事代も高い。",
+    "vi": "Chính vì đây là điểm du lịch nổi tiếng nên tiền khách sạn lẫn tiền ăn đều đắt.",
+    "en": "Because this is a famous tourist spot, both hotels and meals are expensive.",
+    "zh": "正因为这里是有名的旅游景点，住宿费和餐费都很贵。"
+   },
+   {
+    "ja": "期待していなかっただけに、合格の知らせはとてもうれしかった。",
+    "blank": "期待していなかった＿＿、合格の知らせはとてもうれしかった。",
+    "vi": "Chính vì không hề kỳ vọng nên tin thi đỗ càng làm tôi vui.",
+    "en": "Since I hadn't expected it, the news that I'd passed made me all the happier.",
+    "zh": "正因为没抱期望，收到合格通知时才格外高兴。"
+   }
+  ],
+  "order": [
+   {
+    "before": "彼はアメリカに",
+    "pieces": [
+     "十年",
+     "住んでいた",
+     "だけに",
+     "英語の"
+    ],
+    "after": "発音がとても自然だ。",
+    "star": 2,
+    "vi": "Chính vì đã sống ở Mỹ mười năm nên phát âm tiếng Anh của anh ấy rất tự nhiên.",
+    "en": "Having lived in America for ten years, his English pronunciation is very natural.",
+    "zh": "正因为他在美国住了十年，英语发音非常自然。"
+   }
+  ]
+ },
+ {
+  "id": "g070",
+  "lesson": 106,
+  "pattern": "〜だけあって／だけのことはある",
+  "connection": "普通形（Aな + な、N）+ だけあって／だけのことはある",
+  "meaning": {
+   "vi": "quả không hổ danh là…",
+   "en": "as might be expected of",
+   "zh": "不愧是…"
+  },
+  "nuance": "Đánh giá tích cực, khen ngợi: kết quả xứng đáng với năng lực, danh tiếng, công sức. Hay đi với さすが. だけのことはある đặt ở cuối câu. Khác 〜だけに (có thể dùng cho kết quả xấu).",
+  "similar": [
+   "g069",
+   "g033"
+  ],
+  "examples": [
+   {
+    "ja": "さすがプロの料理人だけあって、どの料理も見た目も味も完璧だ。",
+    "blank": "さすがプロの料理人＿＿、どの料理も見た目も味も完璧だ。",
+    "vi": "Quả không hổ là đầu bếp chuyên nghiệp, món nào cũng hoàn hảo cả về hình thức lẫn hương vị.",
+    "en": "As you'd expect from a professional chef, every dish is perfect in both looks and taste.",
+    "zh": "不愧是专业厨师，每道菜的外观和味道都无可挑剔。"
+   },
+   {
+    "ja": "毎日三時間練習しているだけあって、彼女のピアノは本当に上手だ。",
+    "blank": "毎日三時間練習している＿＿、彼女のピアノは本当に上手だ。",
+    "vi": "Không hổ là ngày nào cũng luyện ba tiếng, cô ấy chơi piano thật sự giỏi.",
+    "en": "She practices three hours a day, and it shows—her piano playing is really good.",
+    "zh": "不愧是每天练三个小时，她的钢琴弹得真好。"
+   },
+   {
+    "ja": "このかばんは高かったが、丈夫で使いやすい。値段だけのことはある。",
+    "blank": "このかばんは高かったが、丈夫で使いやすい。値段＿＿。",
+    "vi": "Cái túi này đắt nhưng bền và dễ dùng. Đúng là đáng đồng tiền.",
+    "en": "This bag was expensive, but it's sturdy and easy to use. It's worth the price.",
+    "zh": "这个包虽然贵，但结实又好用，真是物有所值。"
+   }
+  ],
+  "order": [
+   {
+    "before": "この旅館は",
+    "pieces": [
+     "さすが",
+     "人気が",
+     "ある",
+     "だけあって"
+    ],
+    "after": "、サービスがすばらしい。",
+    "star": 2,
+    "vi": "Nhà trọ này quả không hổ danh được yêu thích, dịch vụ thật tuyệt vời.",
+    "en": "As you'd expect from such a popular inn, the service here is wonderful.",
+    "zh": "这家旅馆不愧是很受欢迎，服务非常好。"
+   }
+  ]
+ },
+ {
+  "id": "g071",
+  "lesson": 106,
+  "pattern": "〜上（じょう）",
+  "connection": "N + 上（じょう）",
+  "meaning": {
+   "vi": "về mặt…, xét về…",
+   "en": "from the standpoint of; -wise",
+   "zh": "在…上，从…方面"
+  },
+  "nuance": "Văn viết, gắn trực tiếp sau danh từ Hán (教育上, 健康上, 立場上, 計算上). Đọc là じょう, không có の. Khác 〜上（うえ）で (đi với の, nghĩa \"trên phương diện\" trong văn nói hơn).",
+  "similar": [
+   "g072",
+   "g012"
+  ],
+  "examples": [
+   {
+    "ja": "小さい子どもにこのような映画を見せるのは、教育上よくない。",
+    "blank": "小さい子どもにこのような映画を見せるのは、教育＿＿よくない。",
+    "vi": "Cho trẻ nhỏ xem loại phim như thế này là không tốt về mặt giáo dục.",
+    "en": "Showing a film like this to young children isn't good from an educational standpoint.",
+    "zh": "给小孩子看这样的电影，在教育上是不好的。"
+   },
+   {
+    "ja": "立場上、その質問にはお答えできません。",
+    "blank": "立場＿＿、その質問にはお答えできません。",
+    "vi": "Xét về vị trí của tôi, tôi không thể trả lời câu hỏi đó.",
+    "en": "Given my position, I'm unable to answer that question.",
+    "zh": "出于我的立场，无法回答那个问题。"
+   },
+   {
+    "ja": "計算上は可能でも、実際にはうまくいかないことが多い。",
+    "blank": "計算＿＿は可能でも、実際にはうまくいかないことが多い。",
+    "vi": "Dù tính toán trên lý thuyết là khả thi, thực tế thường không suôn sẻ.",
+    "en": "Even if something is possible on paper, in reality it often doesn't work out.",
+    "zh": "即使在计算上可行，实际上往往并不顺利。"
+   }
+  ],
+  "order": [
+   {
+    "before": "この建物は",
+    "pieces": [
+     "安全",
+     "上の",
+     "問題が",
+     "あるため"
+    ],
+    "after": "、来月から使えなくなる。",
+    "star": 1,
+    "vi": "Tòa nhà này có vấn đề về mặt an toàn nên từ tháng sau sẽ không dùng được nữa.",
+    "en": "Because this building has safety issues, it can't be used from next month.",
+    "zh": "这栋楼存在安全上的问题，所以从下个月起将无法使用。"
+   }
+  ]
+ },
+ {
+  "id": "g072",
+  "lesson": 106,
+  "pattern": "〜上（うえ）（で）",
+  "connection": "Nの + 上（うえ）で／上では／上の",
+  "meaning": {
+   "vi": "trên phương diện…, xét theo…",
+   "en": "in terms of; as far as ~ goes",
+   "zh": "在…方面，从…上看"
+  },
+  "nuance": "Nói \"xét theo mặt…\" (暦の上では, 数字の上では, 仕事の上で). Thường có の trước 上 và đọc là うえ. Phân biệt với 〜上（じょう） (không có の) và 〜上で (sau khi/khi làm gì).",
+  "similar": [
+   "g071",
+   "g012",
+   "g010"
+  ],
+  "examples": [
+   {
+    "ja": "暦の上ではもう春なのに、まだ毎日寒い。",
+    "blank": "暦の＿＿はもう春なのに、まだ毎日寒い。",
+    "vi": "Theo lịch thì đã sang xuân rồi mà ngày nào vẫn lạnh.",
+    "en": "According to the calendar it's already spring, but it's still cold every day.",
+    "zh": "从日历上看已经是春天了，可每天还是很冷。"
+   },
+   {
+    "ja": "仕事の上での悩みを、先輩に相談した。",
+    "blank": "仕事の＿＿の悩みを、先輩に相談した。",
+    "vi": "Tôi đã hỏi ý kiến đàn anh về những trăn trở trong công việc.",
+    "en": "I talked to a senior colleague about my work-related worries.",
+    "zh": "我把工作上的烦恼跟前辈商量了。"
+   },
+   {
+    "ja": "データの上では売り上げは伸びているが、現場の実感は違うようだ。",
+    "blank": "データの＿＿は売り上げは伸びているが、現場の実感は違うようだ。",
+    "vi": "Xét trên số liệu thì doanh thu đang tăng, nhưng cảm nhận thực tế ở cơ sở có vẻ khác.",
+    "en": "According to the data, sales are growing, but people on the ground seem to feel differently.",
+    "zh": "从数据上看销售额在增长，但一线的实际感受似乎不同。"
+   }
+  ],
+  "order": [
+   {
+    "before": "二人は",
+    "pieces": [
+     "書類の",
+     "上では",
+     "夫婦だが",
+     "もう何年も"
+    ],
+    "after": "別々に暮らしている。",
+    "star": 1,
+    "vi": "Trên giấy tờ thì hai người là vợ chồng nhưng đã sống riêng nhiều năm rồi.",
+    "en": "On paper the two of them are married, but they've been living apart for years.",
+    "zh": "两人在文件上是夫妻，但已经分开生活好多年了。"
+   }
+  ]
+ }
+]

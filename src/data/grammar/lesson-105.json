@@ -1,0 +1,658 @@
+[
+ {
+  "id": "g049",
+  "lesson": 105,
+  "pattern": "〜にあたって／にあたり",
+  "connection": "N / V辞書形 + にあたって／にあたり",
+  "meaning": {
+   "vi": "nhân dịp, khi bắt đầu…",
+   "en": "on the occasion of; when starting",
+   "zh": "在…之际，值此…"
+  },
+  "nuance": "Trang trọng, dùng cho sự kiện quan trọng, đặc biệt; thường nói về sự chuẩn bị, quyết tâm trước khi bắt đầu việc đó. Gần với 〜に際して (nhấn vào thời điểm diễn ra) và 〜に先立って (trước khi).",
+  "similar": [
+   "g050",
+   "g079",
+   "g012"
+  ],
+  "examples": [
+   {
+    "ja": "新しい生活を始めるにあたって、家具をいくつか買いそろえた。",
+    "blank": "新しい生活を始める＿＿、家具をいくつか買いそろえた。",
+    "vi": "Khi bắt đầu cuộc sống mới, tôi đã sắm sửa một vài món đồ nội thất.",
+    "en": "In preparation for starting my new life, I bought several pieces of furniture.",
+    "zh": "在开始新生活之际，我置办了几件家具。"
+   },
+   {
+    "ja": "開店にあたり、スタッフ全員で何度も接客の練習を重ねた。",
+    "blank": "開店＿＿、スタッフ全員で何度も接客の練習を重ねた。",
+    "vi": "Nhân dịp khai trương, toàn bộ nhân viên đã luyện tập tiếp khách nhiều lần.",
+    "en": "Ahead of the store opening, all the staff practiced customer service again and again.",
+    "zh": "值此开业之际，全体员工反复练习了接待顾客。"
+   },
+   {
+    "ja": "留学するにあたって、両親とお金のことをしっかり話し合った。",
+    "blank": "留学する＿＿、両親とお金のことをしっかり話し合った。",
+    "vi": "Khi chuẩn bị đi du học, tôi đã bàn bạc kỹ với bố mẹ về chuyện tiền bạc.",
+    "en": "Before going abroad to study, I had a serious talk with my parents about money.",
+    "zh": "在出国留学之际，我和父母认真商量了钱的问题。"
+   }
+  ],
+  "order": [
+   {
+    "before": "卒業論文を",
+    "pieces": [
+     "書く",
+     "にあたって",
+     "先輩から",
+     "アドバイスを"
+    ],
+    "after": "もらった。",
+    "star": 1,
+    "vi": "Khi viết luận văn tốt nghiệp, tôi đã nhận được lời khuyên từ đàn anh.",
+    "en": "When writing my graduation thesis, I got advice from a senior student.",
+    "zh": "在写毕业论文时，我得到了学长的建议。"
+   }
+  ]
+ },
+ {
+  "id": "g050",
+  "lesson": 105,
+  "pattern": "〜に際して／に際し",
+  "connection": "N / V辞書形 + に際して／に際し",
+  "meaning": {
+   "vi": "khi, vào lúc…",
+   "en": "at the time of, upon",
+   "zh": "在…的时候，…之际"
+  },
+  "nuance": "Rất trang trọng, hay gặp trong thông báo, hướng dẫn, thư từ. Nhấn vào đúng thời điểm việc đó diễn ra (非常時, 退職, 申請). Gần nghĩa 〜にあたって nhưng 〜にあたって thiên về chuẩn bị, quyết tâm trước một việc quan trọng.",
+  "similar": [
+   "g049",
+   "g079"
+  ],
+  "examples": [
+   {
+    "ja": "非常時に際しては、係員の指示に従ってください。",
+    "blank": "非常時＿＿は、係員の指示に従ってください。",
+    "vi": "Khi có tình huống khẩn cấp, xin hãy làm theo hướng dẫn của nhân viên.",
+    "en": "In case of emergency, please follow the instructions of the staff.",
+    "zh": "在紧急情况下，请听从工作人员的指示。"
+   },
+   {
+    "ja": "退職に際し、お世話になった方々にあいさつのメールを送った。",
+    "blank": "退職＿＿、お世話になった方々にあいさつのメールを送った。",
+    "vi": "Khi nghỉ việc, tôi đã gửi email chào hỏi đến những người đã giúp đỡ mình.",
+    "en": "Upon leaving the company, I sent farewell emails to the people who had helped me.",
+    "zh": "在离职之际，我给关照过我的人发了告别邮件。"
+   },
+   {
+    "ja": "パスポートを申請するに際して、写真が一枚必要です。",
+    "blank": "パスポートを申請する＿＿、写真が一枚必要です。",
+    "vi": "Khi xin cấp hộ chiếu, cần một tấm ảnh.",
+    "en": "When applying for a passport, you need one photo.",
+    "zh": "申请护照时需要一张照片。"
+   }
+  ],
+  "order": [
+   {
+    "before": "ホテルの",
+    "pieces": [
+     "チェックイン",
+     "に際して",
+     "身分証明書の",
+     "提示を"
+    ],
+    "after": "お願いしております。",
+    "star": 2,
+    "vi": "Khi nhận phòng khách sạn, chúng tôi xin quý khách xuất trình giấy tờ tùy thân.",
+    "en": "We ask guests to present identification when checking in to the hotel.",
+    "zh": "办理酒店入住时，请出示身份证件。"
+   }
+  ]
+ },
+ {
+  "id": "g051",
+  "lesson": 105,
+  "pattern": "〜末（に）",
+  "connection": "Vた形 / Nの + 末（に）",
+  "meaning": {
+   "vi": "sau khi… (một thời gian dài), cuối cùng",
+   "en": "after (much ~), finally",
+   "zh": "经过…最后"
+  },
+  "nuance": "Hơi văn viết. Sau một quá trình dài, nhiều khó khăn thì cuối cùng có kết quả; kết quả có thể tốt hoặc trung tính. Khác 〜あげく (kết quả xấu, sắc thái than phiền).",
+  "similar": [
+   "g043"
+  ],
+  "examples": [
+   {
+    "ja": "何度も話し合った末に、二人は結婚することに決めた。",
+    "blank": "何度も話し合った＿＿、二人は結婚することに決めた。",
+    "vi": "Sau nhiều lần bàn bạc, cuối cùng hai người quyết định kết hôn.",
+    "en": "After talking it over many times, the two of them decided to get married.",
+    "zh": "经过多次商量，两人最后决定结婚。"
+   },
+   {
+    "ja": "長い交渉の末、ようやく契約がまとまった。",
+    "blank": "長い交渉の＿＿、ようやく契約がまとまった。",
+    "vi": "Sau một thời gian dài đàm phán, cuối cùng hợp đồng cũng được ký kết.",
+    "en": "After long negotiations, the contract was finally agreed upon.",
+    "zh": "经过长时间的谈判，合同终于谈成了。"
+   },
+   {
+    "ja": "一年間悩んだ末、彼女は会社を辞めて留学する道を選んだ。",
+    "blank": "一年間悩んだ＿＿、彼女は会社を辞めて留学する道を選んだ。",
+    "vi": "Sau một năm trăn trở, cô ấy đã chọn nghỉ việc để đi du học.",
+    "en": "After agonizing over it for a year, she chose to quit her job and study abroad.",
+    "zh": "苦恼了一年之后，她最终选择辞职去留学。"
+   }
+  ],
+  "order": [
+   {
+    "before": "三時間も",
+    "pieces": [
+     "道に",
+     "迷った",
+     "末に",
+     "やっと"
+    ],
+    "after": "ホテルにたどり着いた。",
+    "star": 2,
+    "vi": "Sau khi lạc đường suốt ba tiếng, cuối cùng chúng tôi cũng đến được khách sạn.",
+    "en": "After being lost for three whole hours, we finally made it to the hotel.",
+    "zh": "迷路了足足三个小时，最后终于到了酒店。"
+   }
+  ]
+ },
+ {
+  "id": "g052",
+  "lesson": 105,
+  "pattern": "〜を契機に（して）／を契機として",
+  "connection": "N / 普通形 + の + を契機に（して）／を契機として",
+  "meaning": {
+   "vi": "nhân dịp…, lấy… làm bước ngoặt",
+   "en": "taking ~ as an opportunity",
+   "zh": "以…为契机"
+  },
+  "nuance": "Văn viết, trang trọng hơn 〜をきっかけに. Một sự kiện trở thành điểm khởi đầu cho thay đổi lớn (thói quen, xã hội…). Vế sau là sự thay đổi, khởi đầu mới.",
+  "similar": [
+   "g017"
+  ],
+  "examples": [
+   {
+    "ja": "子どもが生まれたのを契機に、夫はたばこをやめた。",
+    "blank": "子どもが生まれたの＿＿、夫はたばこをやめた。",
+    "vi": "Nhân dịp con chào đời, chồng tôi đã bỏ thuốc lá.",
+    "en": "When our child was born, my husband took the opportunity to quit smoking.",
+    "zh": "以孩子出生为契机，丈夫戒了烟。"
+   },
+   {
+    "ja": "入院を契機として、健康的な食生活を心がけるようになった。",
+    "blank": "入院＿＿、健康的な食生活を心がけるようになった。",
+    "vi": "Từ lần nằm viện, tôi bắt đầu chú ý ăn uống lành mạnh.",
+    "en": "Being hospitalized prompted me to start eating more healthily.",
+    "zh": "以住院为契机，我开始注意健康的饮食。"
+   },
+   {
+    "ja": "国際大会の開催を契機に、この町を訪れる外国人観光客が増えた。",
+    "blank": "国際大会の開催＿＿、この町を訪れる外国人観光客が増えた。",
+    "vi": "Nhân dịp tổ chức giải đấu quốc tế, lượng khách du lịch nước ngoài đến thị trấn này đã tăng lên.",
+    "en": "Hosting an international tournament led to an increase in foreign tourists visiting this town.",
+    "zh": "以举办国际大赛为契机，来这个小镇的外国游客增加了。"
+   }
+  ],
+  "order": [
+   {
+    "before": "母は",
+    "pieces": [
+     "定年退職を",
+     "契機に",
+     "趣味の",
+     "絵を"
+    ],
+    "after": "習い始めた。",
+    "star": 2,
+    "vi": "Nhân dịp nghỉ hưu, mẹ tôi bắt đầu học vẽ, một sở thích của bà.",
+    "en": "Taking her retirement as an opportunity, my mother started learning painting as a hobby.",
+    "zh": "以退休为契机，妈妈开始学习画画这个爱好。"
+   }
+  ]
+ },
+ {
+  "id": "g053",
+  "lesson": 105,
+  "pattern": "〜を問わず",
+  "connection": "N + を問わず",
+  "meaning": {
+   "vi": "không phân biệt, bất kể",
+   "en": "regardless of, irrespective of",
+   "zh": "不论，不分"
+  },
+  "nuance": "Hơi văn viết, hay gặp trong quảng cáo tuyển dụng, thông báo. Đi với danh từ như 年齢, 性別, 経験, cặp đối lập (昼夜, 男女). Gần với 〜にかかわらず nhưng đi với trợ từ を.",
+  "similar": [
+   "g046",
+   "g076"
+  ],
+  "examples": [
+   {
+    "ja": "このサークルは年齢や国籍を問わず、だれでも参加できる。",
+    "blank": "このサークルは年齢や国籍＿＿、だれでも参加できる。",
+    "vi": "Câu lạc bộ này không phân biệt tuổi tác hay quốc tịch, ai cũng có thể tham gia.",
+    "en": "Anyone can join this club, regardless of age or nationality.",
+    "zh": "这个社团不论年龄和国籍，谁都可以参加。"
+   },
+   {
+    "ja": "駅前のこのラーメン屋は、昼夜を問わず、いつも行列ができている。",
+    "blank": "駅前のこのラーメン屋は、昼夜＿＿、いつも行列ができている。",
+    "vi": "Quán mì ramen trước ga này bất kể ngày hay đêm lúc nào cũng có hàng người xếp.",
+    "en": "This ramen shop in front of the station always has a line, day or night.",
+    "zh": "车站前的这家拉面店不分昼夜，总是排着长队。"
+   },
+   {
+    "ja": "経験の有無を問わず、やる気のある人を募集しています。",
+    "blank": "経験の有無＿＿、やる気のある人を募集しています。",
+    "vi": "Không phân biệt có kinh nghiệm hay không, chúng tôi tuyển người có nhiệt huyết.",
+    "en": "We're looking for motivated people, with or without experience.",
+    "zh": "不论有无经验，我们招聘有干劲的人。"
+   }
+  ],
+  "order": [
+   {
+    "before": "この公園は",
+    "pieces": [
+     "季節",
+     "を問わず",
+     "多くの",
+     "人で"
+    ],
+    "after": "にぎわっている。",
+    "star": 1,
+    "vi": "Công viên này bất kể mùa nào cũng đông người.",
+    "en": "This park is busy with lots of people regardless of the season.",
+    "zh": "这个公园不分季节，总是有很多人，非常热闹。"
+   }
+  ]
+ },
+ {
+  "id": "g054",
+  "lesson": 105,
+  "pattern": "〜かのようだ",
+  "connection": "普通形（Aな・N は である）+ かのようだ／かのように／かのような",
+  "meaning": {
+   "vi": "cứ như thể là…",
+   "en": "as if, as though",
+   "zh": "仿佛…一样"
+  },
+  "nuance": "Ví von với điều không đúng sự thật, hay đi với まるで. Nhấn mạnh sự thật khác với vẻ bề ngoài hơn 〜ようだ. Chia: かのように＋V, かのような＋N.",
+  "similar": [
+   "g089"
+  ],
+  "examples": [
+   {
+    "ja": "彼はその事件のことを何も知らないかのように振る舞っている。",
+    "blank": "彼はその事件のことを何も知らない＿＿に振る舞っている。",
+    "vi": "Anh ta cư xử cứ như thể không biết gì về vụ việc đó.",
+    "en": "He's acting as if he knows nothing about the incident.",
+    "zh": "他表现得仿佛对那件事一无所知一样。"
+   },
+   {
+    "ja": "三月なのに、今日はまるで真冬に戻ったかのような寒さだ。",
+    "blank": "三月なのに、今日はまるで真冬に戻った＿＿な寒さだ。",
+    "vi": "Đã tháng Ba rồi mà hôm nay lạnh cứ như quay lại giữa mùa đông.",
+    "en": "It's March, but today it's so cold it's as if we've gone back to midwinter.",
+    "zh": "都三月了，今天却冷得仿佛回到了隆冬。"
+   },
+   {
+    "ja": "夕日に照らされた海は、まるで一枚の絵であるかのようだった。",
+    "blank": "夕日に照らされた海は、まるで一枚の絵である＿＿だった。",
+    "vi": "Biển dưới ánh hoàng hôn cứ như một bức tranh.",
+    "en": "Lit by the setting sun, the sea looked just like a painting.",
+    "zh": "被夕阳照耀的大海，仿佛一幅画一样。"
+   }
+  ],
+  "order": [
+   {
+    "before": "彼女はこの町に初めて来たのに、",
+    "pieces": [
+     "まるで",
+     "地元の人である",
+     "かのように",
+     "道に"
+    ],
+    "after": "詳しかった。",
+    "star": 2,
+    "vi": "Cô ấy lần đầu đến thị trấn này mà rành đường cứ như người địa phương.",
+    "en": "Even though it was her first time in this town, she knew the streets as if she were a local.",
+    "zh": "她第一次来这个小镇，却仿佛本地人一样熟悉道路。"
+   }
+  ]
+ },
+ {
+  "id": "g055",
+  "lesson": 105,
+  "pattern": "〜からいうと／からすると／から見ると",
+  "connection": "N + からいうと／からすると／から見ると",
+  "meaning": {
+   "vi": "xét từ…, nhìn từ góc độ…",
+   "en": "judging from; from the viewpoint of",
+   "zh": "从…来看"
+  },
+  "nuance": "Đưa ra nhận định, phán đoán dựa trên một lập trường hay căn cứ. からいうと thường đi với tiêu chí (値段, 経験); không dùng với danh từ chỉ người cụ thể (×私からいうと). からすると/から見ると dùng được với cả lập trường của người.",
+  "similar": [
+   "g103",
+   "g081"
+  ],
+  "examples": [
+   {
+    "ja": "子どもの立場からすると、親の注意はうるさく感じるものだ。",
+    "blank": "子どもの立場＿＿、親の注意はうるさく感じるものだ。",
+    "vi": "Xét từ góc độ của con cái thì lời nhắc nhở của bố mẹ thường thấy phiền.",
+    "en": "From a child's point of view, parents' warnings tend to feel annoying.",
+    "zh": "从孩子的立场来看，父母的提醒总让人觉得烦。"
+   },
+   {
+    "ja": "値段からいうと、こちらの店のほうが安いが、品質はあちらが上だ。",
+    "blank": "値段＿＿、こちらの店のほうが安いが、品質はあちらが上だ。",
+    "vi": "Xét về giá thì cửa hàng này rẻ hơn, nhưng về chất lượng thì bên kia hơn.",
+    "en": "In terms of price, this store is cheaper, but the other one has better quality.",
+    "zh": "从价格来看，这家店便宜，但质量是那家更好。"
+   },
+   {
+    "ja": "専門家から見ると、この計画にはいくつか問題があるそうだ。",
+    "blank": "専門家＿＿、この計画にはいくつか問題があるそうだ。",
+    "vi": "Nghe nói nhìn từ góc độ chuyên gia thì kế hoạch này có vài vấn đề.",
+    "en": "From an expert's point of view, this plan apparently has some problems.",
+    "zh": "据说从专家的角度来看，这个计划存在一些问题。"
+   }
+  ],
+  "order": [
+   {
+    "before": "あの",
+    "pieces": [
+     "話し方",
+     "からすると",
+     "彼は",
+     "関西の"
+    ],
+    "after": "出身だろう。",
+    "star": 2,
+    "vi": "Xét từ cách nói chuyện ấy thì chắc anh ta là người vùng Kansai.",
+    "en": "Judging from the way he talks, he's probably from the Kansai area.",
+    "zh": "从那种说话方式来看，他大概是关西人。"
+   }
+  ]
+ },
+ {
+  "id": "g056",
+  "lesson": 105,
+  "pattern": "〜もかまわず",
+  "connection": "N / 普通形 + の + もかまわず",
+  "meaning": {
+   "vi": "bất chấp, chẳng màng đến…",
+   "en": "without caring about, regardless of",
+   "zh": "不顾…，毫不在乎…"
+  },
+  "nuance": "Làm gì đó mà không để ý đến điều lẽ ra phải bận tâm (人目, 服が汚れる…). Thường mang ý chê trách hoặc nhấn mạnh sự quyết liệt. Khác 〜を問わず (không phân biệt điều kiện).",
+  "similar": [
+   "g053",
+   "g004"
+  ],
+  "examples": [
+   {
+    "ja": "彼女は人目もかまわず、駅のホームで大声で泣いた。",
+    "blank": "彼女は人目＿＿、駅のホームで大声で泣いた。",
+    "vi": "Cô ấy khóc to trên sân ga, chẳng màng ánh mắt mọi người.",
+    "en": "She cried loudly on the station platform without caring who saw.",
+    "zh": "她不顾旁人的目光，在车站站台上放声大哭。"
+   },
+   {
+    "ja": "服がぬれるのもかまわず、子どもたちは雨の中を走り回った。",
+    "blank": "服がぬれるの＿＿、子どもたちは雨の中を走り回った。",
+    "vi": "Bọn trẻ chạy nhảy dưới mưa, chẳng màng quần áo bị ướt.",
+    "en": "The children ran around in the rain, not caring that their clothes were getting wet.",
+    "zh": "孩子们不顾衣服会湿，在雨中跑来跑去。"
+   },
+   {
+    "ja": "夜遅いのもかまわず、隣の人は大きな音で音楽を聴いている。",
+    "blank": "夜遅いの＿＿、隣の人は大きな音で音楽を聴いている。",
+    "vi": "Bất chấp đêm đã khuya, người hàng xóm vẫn nghe nhạc rất to.",
+    "en": "Even though it's late at night, my neighbor is listening to loud music.",
+    "zh": "邻居不顾夜已经深了，还在大声听音乐。"
+   }
+  ],
+  "order": [
+   {
+    "before": "父は",
+    "pieces": [
+     "医者に",
+     "止められている",
+     "のもかまわず",
+     "毎晩"
+    ],
+    "after": "お酒を飲んでいる。",
+    "star": 2,
+    "vi": "Bố tôi bất chấp việc bác sĩ đã cấm, tối nào cũng uống rượu.",
+    "en": "My father drinks every night even though his doctor has told him to stop.",
+    "zh": "爸爸不顾医生的劝阻，每天晚上都喝酒。"
+   }
+  ]
+ },
+ {
+  "id": "g057",
+  "lesson": 105,
+  "pattern": "〜ぬく",
+  "connection": "Vます形 + ぬく",
+  "meaning": {
+   "vi": "làm đến cùng; … triệt để",
+   "en": "do ~ to the end; thoroughly",
+   "zh": "…到底；彻底…"
+  },
+  "nuance": "Nghĩa 1: vượt qua khó khăn, làm đến cùng (やりぬく, 走りぬく, 守りぬく). Nghĩa 2: làm triệt để, đến mức tột cùng (考えぬく, 悩みぬく). Khác 〜きる (chỉ hoàn tất) ở chỗ nhấn mạnh sự kiên trì, gian khổ.",
+  "similar": [
+   "g039"
+  ],
+  "examples": [
+   {
+    "ja": "一度始めたことは、最後までやりぬくつもりだ。",
+    "blank": "一度始めたことは、最後までやり＿＿つもりだ。",
+    "vi": "Việc gì đã bắt đầu thì tôi định làm đến cùng.",
+    "en": "Once I start something, I intend to see it through to the end.",
+    "zh": "一旦开始的事，我打算坚持做到底。"
+   },
+   {
+    "ja": "考えぬいて出した結論なので、後悔はしていない。",
+    "blank": "考え＿＿出した結論なので、後悔はしていない。",
+    "vi": "Đây là kết luận tôi đưa ra sau khi suy nghĩ thấu đáo nên tôi không hối hận.",
+    "en": "It's a conclusion I reached after thinking it through thoroughly, so I have no regrets.",
+    "zh": "这是我深思熟虑后得出的结论，所以并不后悔。"
+   },
+   {
+    "ja": "どんなに苦しくても、この店の味を守りぬく覚悟だ。",
+    "blank": "どんなに苦しくても、この店の味を守り＿＿覚悟だ。",
+    "vi": "Dù khó khăn đến đâu, tôi cũng quyết tâm giữ gìn hương vị của quán này đến cùng.",
+    "en": "No matter how hard it gets, I'm determined to protect this restaurant's flavor to the end.",
+    "zh": "不管多么艰难，我都决心守住这家店的味道。"
+   }
+  ],
+  "order": [
+   {
+    "before": "四十二キロを",
+    "pieces": [
+     "最後",
+     "まで",
+     "走り",
+     "ぬいた"
+    ],
+    "after": "ときの気持ちは忘れられない。",
+    "star": 2,
+    "vi": "Tôi không thể quên cảm giác khi chạy hết 42 cây số đến tận cùng.",
+    "en": "I'll never forget how I felt when I ran all 42 kilometers to the finish.",
+    "zh": "我忘不了跑完四十二公里时的心情。"
+   }
+  ]
+ },
+ {
+  "id": "g058",
+  "lesson": 105,
+  "pattern": "〜ばかりに",
+  "connection": "普通形（Aな + な／である、N + である）+ ばかりに／Vたい + ばかりに",
+  "meaning": {
+   "vi": "chỉ vì… mà (kết quả xấu)",
+   "en": "just because; simply because",
+   "zh": "就因为…（才导致不好结果）"
+  },
+  "nuance": "Chỉ vì một nguyên nhân nhỏ mà dẫn đến kết quả xấu, kèm hối tiếc. Dạng 〜たいばかりに = vì quá muốn… nên đã cố làm việc khó. Vế sau không dùng ý chí, mệnh lệnh.",
+  "similar": [
+   "g048",
+   "g069"
+  ],
+  "examples": [
+   {
+    "ja": "パスワードを忘れたばかりに、大事なデータが見られなくなった。",
+    "blank": "パスワードを忘れた＿＿、大事なデータが見られなくなった。",
+    "vi": "Chỉ vì quên mật khẩu mà tôi không xem được dữ liệu quan trọng nữa.",
+    "en": "Just because I forgot my password, I can no longer access important data.",
+    "zh": "就因为忘了密码，重要的数据都看不了了。"
+   },
+   {
+    "ja": "私が余計なことを言ったばかりに、二人はけんかになってしまった。",
+    "blank": "私が余計なことを言った＿＿、二人はけんかになってしまった。",
+    "vi": "Chỉ vì tôi nói điều không cần thiết mà hai người cãi nhau.",
+    "en": "Just because I said something unnecessary, the two of them ended up fighting.",
+    "zh": "就因为我多嘴说了一句，他们两个吵起来了。"
+   },
+   {
+    "ja": "彼女に一目会いたいばかりに、彼は片道五時間かけて会いに行った。",
+    "blank": "彼女に一目会いたい＿＿、彼は片道五時間かけて会いに行った。",
+    "vi": "Chỉ vì muốn gặp cô ấy một lần, anh ấy đã mất năm tiếng một chiều để đến.",
+    "en": "Just because he wanted to see her, even for a moment, he traveled five hours each way.",
+    "zh": "仅仅为了见她一面，他单程花了五个小时去看她。"
+   }
+  ],
+  "order": [
+   {
+    "before": "目覚まし時計を",
+    "pieces": [
+     "かけ忘れた",
+     "ばかりに",
+     "大事な",
+     "会議に"
+    ],
+    "after": "遅刻してしまった。",
+    "star": 1,
+    "vi": "Chỉ vì quên đặt đồng hồ báo thức mà tôi bị trễ cuộc họp quan trọng.",
+    "en": "Just because I forgot to set my alarm, I was late for an important meeting.",
+    "zh": "就因为忘了定闹钟，重要的会议迟到了。"
+   }
+  ]
+ },
+ {
+  "id": "g059",
+  "lesson": 105,
+  "pattern": "〜ところを",
+  "connection": "普通形 / Aな + な / Nの + ところを",
+  "meaning": {
+   "vi": "đúng lúc đang…; trong lúc… (mà)",
+   "en": "(just) when/while ~",
+   "zh": "正在…的时候"
+  },
+  "nuance": "Nghĩa 1: đúng lúc đang làm gì thì bị người khác nhìn thấy, bắt gặp, giúp đỡ… (動詞: 見る, 見つかる, 助ける). Nghĩa 2: cách nói lịch sự お忙しいところを／お休みのところを… (xin lỗi, cảm ơn vì làm phiền).",
+  "similar": [
+   "g100"
+  ],
+  "examples": [
+   {
+    "ja": "お忙しいところを、わざわざお越しいただき、ありがとうございます。",
+    "blank": "お忙しい＿＿、わざわざお越しいただき、ありがとうございます。",
+    "vi": "Cảm ơn anh chị đã bớt chút thời gian bận rộn để đến đây.",
+    "en": "Thank you for taking the trouble to come despite your busy schedule.",
+    "zh": "百忙之中特意前来，非常感谢。"
+   },
+   {
+    "ja": "授業中に居眠りしているところを、先生に見られてしまった。",
+    "blank": "授業中に居眠りしている＿＿、先生に見られてしまった。",
+    "vi": "Tôi bị thầy nhìn thấy đúng lúc đang ngủ gật trong giờ học.",
+    "en": "My teacher caught me dozing off in class.",
+    "zh": "上课打瞌睡的时候被老师看到了。"
+   },
+   {
+    "ja": "川でおぼれかけているところを、通りかかった人に助けられた。",
+    "blank": "川でおぼれかけている＿＿、通りかかった人に助けられた。",
+    "vi": "Đúng lúc suýt chết đuối dưới sông thì tôi được một người đi ngang qua cứu.",
+    "en": "Just as I was about to drown in the river, a passerby saved me.",
+    "zh": "我在河里快要淹死的时候，被路过的人救了。"
+   }
+  ],
+  "order": [
+   {
+    "before": "弟は、",
+    "pieces": [
+     "こっそり",
+     "お菓子を食べている",
+     "ところを",
+     "母に"
+    ],
+    "after": "見つかった。",
+    "star": 2,
+    "vi": "Em trai tôi bị mẹ bắt gặp đúng lúc đang lén ăn bánh kẹo.",
+    "en": "My little brother got caught by our mother while secretly eating sweets.",
+    "zh": "弟弟偷偷吃零食的时候被妈妈发现了。"
+   }
+  ]
+ },
+ {
+  "id": "g060",
+  "lesson": 105,
+  "pattern": "〜たところで",
+  "connection": "Vた形 + ところで",
+  "meaning": {
+   "vi": "dù có… thì cũng (vô ích)",
+   "en": "even if ~ (it's no use)",
+   "zh": "即使…也（没用）"
+  },
+  "nuance": "Giả định dù có làm thì cũng không có kết quả như mong muốn; vế sau là phán đoán tiêu cực (〜ない, 無駄だ, 〜だろう). Hay đi với いくら, どんなに, 今さら. Không dùng cho sự việc đã xảy ra thực tế.",
+  "similar": [
+   "g091",
+   "g094"
+  ],
+  "examples": [
+   {
+    "ja": "今から急いだところで、もう最終電車には間に合わない。",
+    "blank": "今から急いだ＿＿、もう最終電車には間に合わない。",
+    "vi": "Giờ có vội thì cũng không kịp chuyến tàu cuối nữa.",
+    "en": "Even if we hurry now, we won't make the last train.",
+    "zh": "现在就算赶也赶不上末班车了。"
+   },
+   {
+    "ja": "彼に相談したところで、何も変わらないだろう。",
+    "blank": "彼に相談した＿＿、何も変わらないだろう。",
+    "vi": "Dù có hỏi ý kiến anh ta thì chắc cũng chẳng thay đổi được gì.",
+    "en": "Even if I talk to him about it, nothing will probably change.",
+    "zh": "就算找他商量，大概也什么都改变不了。"
+   },
+   {
+    "ja": "いくら謝ったところで、割れたお皿は元に戻らない。",
+    "blank": "いくら謝った＿＿、割れたお皿は元に戻らない。",
+    "vi": "Dù có xin lỗi bao nhiêu thì cái đĩa vỡ cũng không lành lại được.",
+    "en": "No matter how much you apologize, the broken plate won't go back to how it was.",
+    "zh": "无论怎么道歉，摔碎的盘子也复原不了。"
+   }
+  ],
+  "order": [
+   {
+    "before": "今さら",
+    "pieces": [
+     "後悔した",
+     "ところで",
+     "結果は",
+     "変わらない"
+    ],
+    "after": "。",
+    "star": 1,
+    "vi": "Giờ có hối hận thì kết quả cũng không thay đổi.",
+    "en": "Even if you regret it now, the result won't change.",
+    "zh": "事到如今就算后悔，结果也不会改变。"
+   }
+  ]
+ }
+]

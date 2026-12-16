@@ -1,0 +1,669 @@
+[
+  {
+    "id": "g087",
+    "lesson": 108,
+    "pattern": "〜限り",
+    "connection": "V辞書形／Vている／Vない形／Aい／Aな・N である + 限り（は）；V辞書形・可能形 + 限り",
+    "meaning": {
+      "vi": "chừng nào còn…; theo phạm vi…; hết mức",
+      "en": "as long as; as far as; as much as possible",
+      "zh": "只要…；就…范围而言；尽可能"
+    },
+    "nuance": "Ba nghĩa chính: (1) điều kiện \"chừng nào còn…\" (〜限り(は)); 〜ない限り = \"trừ khi…\"; (2) phạm vi \"theo những gì…\" (私の知る限り); (3) mức tối đa (できる限り、力の限り). Khác 〜に限って (đúng lúc… lại / riêng… thì không).",
+    "similar": [
+      "g088",
+      "g011",
+      "g064"
+    ],
+    "examples": [
+      {
+        "ja": "体が元気な限り、この仕事を続けたいと思っている。",
+        "blank": "体が元気な＿＿、この仕事を続けたいと思っている。",
+        "vi": "Chừng nào sức khỏe còn tốt, tôi muốn tiếp tục công việc này.",
+        "en": "As long as I'm healthy, I want to keep doing this job.",
+        "zh": "只要身体健康，我就想继续做这份工作。"
+      },
+      {
+        "ja": "私の知る限り、彼女は一度も約束を破ったことがない。",
+        "blank": "私の知る＿＿、彼女は一度も約束を破ったことがない。",
+        "vi": "Theo như tôi biết, cô ấy chưa từng thất hứa lần nào.",
+        "en": "As far as I know, she has never once broken a promise.",
+        "zh": "据我所知，她从来没有失约过。"
+      },
+      {
+        "ja": "試験まであと一週間なので、できる限り勉強時間を増やすつもりだ。",
+        "blank": "試験まであと一週間なので、できる＿＿勉強時間を増やすつもりだ。",
+        "vi": "Còn một tuần nữa là thi nên tôi định tăng thời gian học hết mức có thể.",
+        "en": "There's only a week until the exam, so I plan to study as much as I possibly can.",
+        "zh": "离考试只剩一周了，我打算尽可能增加学习时间。"
+      }
+    ],
+    "order": [
+      {
+        "before": "よほどの",
+        "pieces": [
+          "ことが",
+          "ない",
+          "限り",
+          "彼は"
+        ],
+        "after": "会議に遅れたりしない。",
+        "star": 2,
+        "vi": "Trừ khi có chuyện gì nghiêm trọng, anh ấy không bao giờ đến họp muộn.",
+        "en": "Unless something serious happens, he never comes late to meetings.",
+        "zh": "除非有特别重大的事，否则他是不会开会迟到的。"
+      }
+    ]
+  },
+  {
+    "id": "g088",
+    "lesson": 108,
+    "pattern": "〜に限って",
+    "connection": "N + に限って",
+    "meaning": {
+      "vi": "đúng lúc… thì lại…; riêng… thì không",
+      "en": "of all times; X of all people (wouldn't)",
+      "zh": "偏偏…；唯独…（不会）"
+    },
+    "nuance": "(1) Đúng vào lúc đó thì lại xảy ra chuyện không may (急いでいる時に限って); (2) \"riêng người đó thì không đời nào…\", đi với 〜はずがない／〜ない (うちの子に限って); (3) giới hạn đặc biệt \"chỉ riêng\" (本日に限り/に限って). Khác 〜に限る (là nhất).",
+    "similar": [
+      "g087",
+      "g075",
+      "g076"
+    ],
+    "examples": [
+      {
+        "ja": "急いでいる時に限って、電車が遅れる。",
+        "blank": "急いでいる時＿＿、電車が遅れる。",
+        "vi": "Cứ đúng lúc đang vội thì tàu lại trễ.",
+        "en": "The train is always late precisely when I'm in a hurry.",
+        "zh": "偏偏在赶时间的时候电车晚点。"
+      },
+      {
+        "ja": "まじめな彼に限って、無断で仕事を休むはずがない。",
+        "blank": "まじめな彼＿＿、無断で仕事を休むはずがない。",
+        "vi": "Một người nghiêm túc như anh ấy thì không đời nào nghỉ làm mà không báo.",
+        "en": "He's so conscientious; he of all people would never skip work without notice.",
+        "zh": "唯独认真的他，不可能无故旷工。"
+      },
+      {
+        "ja": "今週の土曜日に限って、全商品が半額になります。",
+        "blank": "今週の土曜日＿＿、全商品が半額になります。",
+        "vi": "Chỉ riêng thứ Bảy tuần này, toàn bộ sản phẩm được giảm nửa giá.",
+        "en": "This Saturday only, all items will be half price.",
+        "zh": "仅限本周六，全部商品半价。"
+      }
+    ],
+    "order": [
+      {
+        "before": "傘を",
+        "pieces": [
+          "持って",
+          "いない日",
+          "に限って",
+          "雨が"
+        ],
+        "after": "降り出す。",
+        "star": 2,
+        "vi": "Cứ đúng hôm không mang ô là trời lại đổ mưa.",
+        "en": "It always starts raining on the very days I don't have an umbrella.",
+        "zh": "偏偏在没带伞的日子下起雨来。"
+      }
+    ]
+  },
+  {
+    "id": "g089",
+    "lesson": 108,
+    "pattern": "〜見えて（と見えて／ように見えて）",
+    "connection": "普通形（Aな・N は だ）+ と見えて；名詞修飾形 + ように見えて",
+    "meaning": {
+      "vi": "có vẻ như…(nên); trông thì… nhưng",
+      "en": "apparently ~ (since); seems ~ but",
+      "zh": "看来…；看起来…其实"
+    },
+    "nuance": "と見えて: người nói suy đoán từ điều quan sát được, vế sau chính là căn cứ (\"hình như… vì thấy…\"). ように見えて: \"trông thì có vẻ… nhưng thực tế\", thường đi với 実は. Văn viết, miêu tả. Khác 〜かのようだ (như thể).",
+    "similar": [
+      "g054",
+      "g040"
+    ],
+    "examples": [
+      {
+        "ja": "隣の家族は旅行に出かけていると見えて、ここ数日、夜も電気がついていない。",
+        "blank": "隣の家族は旅行に出かけている＿＿、ここ数日、夜も電気がついていない。",
+        "vi": "Nhà bên có vẻ đi du lịch, mấy hôm nay tối cũng không bật đèn.",
+        "en": "The family next door seem to be away on a trip; their lights haven't been on at night for days.",
+        "zh": "隔壁一家看来是去旅行了，这几天晚上都没开灯。"
+      },
+      {
+        "ja": "子どもたちはよほどおなかがすいていたと見えて、あっという間にお皿を空にした。",
+        "blank": "子どもたちはよほどおなかがすいていた＿＿、あっという間にお皿を空にした。",
+        "vi": "Bọn trẻ chắc là đói lắm, loáng cái đã ăn sạch đĩa.",
+        "en": "The kids must have been really hungry; they cleaned their plates in no time.",
+        "zh": "孩子们看来是饿坏了，转眼就把盘子吃空了。"
+      },
+      {
+        "ja": "この問題は簡単なように見えて、実はかなり難しい。",
+        "blank": "この問題は簡単な＿＿、実はかなり難しい。",
+        "vi": "Bài này trông thì có vẻ dễ nhưng thực ra khá khó.",
+        "en": "This problem looks easy, but it's actually quite hard.",
+        "zh": "这道题看起来简单，其实相当难。"
+      }
+    ],
+    "order": [
+      {
+        "before": "犬はよほど",
+        "pieces": [
+          "散歩に",
+          "行けるのが",
+          "うれしい",
+          "と見えて"
+        ],
+        "after": "、しっぽを振って走り回っている。",
+        "star": 2,
+        "vi": "Con chó có vẻ rất vui vì được đi dạo, cứ vẫy đuôi chạy quanh.",
+        "en": "The dog seems really happy to be going for a walk; it's running around wagging its tail.",
+        "zh": "狗看来因为能去散步特别高兴，摇着尾巴跑来跑去。"
+      }
+    ]
+  },
+  {
+    "id": "g090",
+    "lesson": 108,
+    "pattern": "〜というと／といえば／といったら",
+    "connection": "N + というと／といえば／といったら",
+    "meaning": {
+      "vi": "nói đến… thì…",
+      "en": "speaking of; when it comes to",
+      "zh": "说到…；提起…"
+    },
+    "nuance": "(1) Nêu chủ đề rồi nói điều tiêu biểu liên tưởng đến (日本の夏といえば…); といえば còn dùng khi \"nói mới nhớ\" tiếp lời người khác; というと cũng dùng để hỏi lại xác nhận. (2) 〜といったら nhấn mạnh mức độ cảm xúc \"…thì phải biết, không tả nổi\".",
+    "similar": [
+      "g091",
+      "g021"
+    ],
+    "examples": [
+      {
+        "ja": "日本の夏といえば、やっぱり花火大会だ。",
+        "blank": "日本の夏＿＿、やっぱり花火大会だ。",
+        "vi": "Nói đến mùa hè Nhật Bản thì phải kể đến lễ hội pháo hoa.",
+        "en": "When it comes to summer in Japan, it has to be fireworks festivals.",
+        "zh": "说到日本的夏天，果然还是烟花大会。"
+      },
+      {
+        "ja": "「来月、京都に行くんだ。」「京都というと、ちょうど紅葉がきれいな時期だね。」",
+        "blank": "「来月、京都に行くんだ。」「京都＿＿、ちょうど紅葉がきれいな時期だね。」",
+        "vi": "\"Tháng sau tớ đi Kyoto.\" \"Nói đến Kyoto thì đúng mùa lá đỏ đẹp nhỉ.\"",
+        "en": "\"I'm going to Kyoto next month.\" \"Kyoto, huh? That's right when the autumn leaves are beautiful.\"",
+        "zh": "“下个月我要去京都。”“说到京都，正好是红叶漂亮的时候呢。”"
+      },
+      {
+        "ja": "山頂から見た朝日の美しさといったら、言葉では表せないほどだった。",
+        "blank": "山頂から見た朝日の美しさ＿＿、言葉では表せないほどだった。",
+        "vi": "Vẻ đẹp của bình minh nhìn từ đỉnh núi thì không lời nào tả xiết.",
+        "en": "The beauty of the sunrise seen from the summit was beyond words.",
+        "zh": "从山顶看到的日出之美，简直无法用语言形容。"
+      }
+    ],
+    "order": [
+      {
+        "before": "この町",
+        "pieces": [
+          "の名物",
+          "といえば",
+          "やはり",
+          "港で取れる"
+        ],
+        "after": "新鮮な魚だ。",
+        "star": 1,
+        "vi": "Nói đến đặc sản của thị trấn này thì phải là cá tươi đánh bắt ở cảng.",
+        "en": "When it comes to this town's specialty, it's the fresh fish caught at the port.",
+        "zh": "说到这个小镇的特产，还是港口捕获的新鲜鱼。"
+      }
+    ]
+  },
+  {
+    "id": "g091",
+    "lesson": 108,
+    "pattern": "〜といっても",
+    "connection": "普通形（Aな・N は だ 省略可）+ といっても",
+    "meaning": {
+      "vi": "nói là… nhưng thực ra (không đến mức)",
+      "en": "although I say ~, (it's only)",
+      "zh": "虽说…但（其实）…"
+    },
+    "nuance": "Dùng để điều chỉnh, hạ mức độ mà người nghe có thể hình dung từ lời vừa nói: thực tế không nhiều/không giỏi như vậy. Khác 〜というと (liên tưởng chủ đề) và 〜ものの (dù… nhưng, tổng quát hơn).",
+    "similar": [
+      "g090",
+      "g005",
+      "g045"
+    ],
+    "examples": [
+      {
+        "ja": "料理ができるといっても、簡単なものしか作れません。",
+        "blank": "料理ができる＿＿、簡単なものしか作れません。",
+        "vi": "Nói là biết nấu ăn nhưng tôi chỉ làm được mấy món đơn giản thôi.",
+        "en": "I say I can cook, but I can only make simple things.",
+        "zh": "虽说会做饭，但只会做简单的菜。"
+      },
+      {
+        "ja": "休みといっても、掃除や買い物で一日が終わってしまう。",
+        "blank": "休み＿＿、掃除や買い物で一日が終わってしまう。",
+        "vi": "Nói là ngày nghỉ nhưng dọn dẹp với đi chợ là hết một ngày.",
+        "en": "It's a day off, but it ends up being spent on cleaning and shopping.",
+        "zh": "虽说是休息日，但打扫、购物一天就过去了。"
+      },
+      {
+        "ja": "海外旅行といっても、隣の国に二泊三日で行くだけです。",
+        "blank": "海外旅行＿＿、隣の国に二泊三日で行くだけです。",
+        "vi": "Gọi là du lịch nước ngoài nhưng chỉ là sang nước láng giềng ba ngày hai đêm thôi.",
+        "en": "I call it an overseas trip, but I'm just going to a neighboring country for three days.",
+        "zh": "虽说是出国旅行，也只是去邻国玩三天两夜而已。"
+      }
+    ],
+    "order": [
+      {
+        "before": "庭",
+        "pieces": [
+          "がある",
+          "といっても",
+          "車一台分くらいの",
+          "広さしか"
+        ],
+        "after": "ない。",
+        "star": 2,
+        "vi": "Nói là có vườn nhưng cũng chỉ rộng cỡ chỗ đỗ một chiếc ô tô.",
+        "en": "We do have a garden, but it's only about the size of one parking space.",
+        "zh": "虽说有院子，但也就一辆车那么大。"
+      }
+    ]
+  },
+  {
+    "id": "g092",
+    "lesson": 108,
+    "pattern": "〜にかけては",
+    "connection": "N + にかけては",
+    "meaning": {
+      "vi": "về mặt… thì (không ai bằng)",
+      "en": "when it comes to",
+      "zh": "在…方面；论…"
+    },
+    "nuance": "Nêu lĩnh vực mà người/vật có năng lực vượt trội; vế sau là lời khen, sự tự tin (誰にも負けない、右に出る者はいない). Không dùng cho đánh giá tiêu cực. Khác 〜に関しては (trung tính) và 〜といえば (liên tưởng).",
+    "similar": [
+      "g090",
+      "g055"
+    ],
+    "examples": [
+      {
+        "ja": "足の速さにかけては、クラスで彼にかなう人はいない。",
+        "blank": "足の速さ＿＿、クラスで彼にかなう人はいない。",
+        "vi": "Về tốc độ chạy thì trong lớp không ai bì được với cậu ấy.",
+        "en": "When it comes to running speed, no one in the class can match him.",
+        "zh": "论跑步速度，班上没有人比得上他。"
+      },
+      {
+        "ja": "料理の腕にかけては、母は誰にも負けない。",
+        "blank": "料理の腕＿＿、母は誰にも負けない。",
+        "vi": "Về tay nghề nấu ăn thì mẹ tôi không thua ai.",
+        "en": "When it comes to cooking, my mother is second to none.",
+        "zh": "在厨艺方面，妈妈不输给任何人。"
+      },
+      {
+        "ja": "細かい作業の正確さにかけては、この工場の技術は世界でもトップクラスだ。",
+        "blank": "細かい作業の正確さ＿＿、この工場の技術は世界でもトップクラスだ。",
+        "vi": "Về độ chính xác trong công việc tỉ mỉ, kỹ thuật của nhà máy này thuộc hàng đầu thế giới.",
+        "en": "When it comes to precision in detailed work, this factory's skills are among the best in the world.",
+        "zh": "在精细作业的精准度方面，这家工厂的技术在世界上也是顶尖的。"
+      }
+    ],
+    "order": [
+      {
+        "before": "あの人は口数が少ないが、",
+        "pieces": [
+          "データ",
+          "分析",
+          "にかけては",
+          "右に出る者が"
+        ],
+        "after": "いない。",
+        "star": 2,
+        "vi": "Người đó ít nói nhưng về phân tích dữ liệu thì không ai vượt qua được.",
+        "en": "He doesn't talk much, but when it comes to data analysis, no one can beat him.",
+        "zh": "那个人话不多，但论数据分析，没人能超过他。"
+      }
+    ]
+  },
+  {
+    "id": "g093",
+    "lesson": 108,
+    "pattern": "〜か",
+    "connection": "普通形 + （の）だろうか／ものか／（の）か",
+    "meaning": {
+      "vi": "lẽ nào…? (thực ra là không)",
+      "en": "is it really ~? (surely not)",
+      "zh": "难道…吗？（反问）"
+    },
+    "nuance": "Câu hỏi tu từ: hình thức là câu hỏi nhưng ý là phủ định mạnh (\"làm gì có…\"). Hay đi với 誰が／どこに／そんな; 〜ものか dùng trong văn nói, thể hiện quyết tâm \"không đời nào\". Đọc xuống giọng, không chờ câu trả lời.",
+    "similar": [
+      "g063",
+      "g007"
+    ],
+    "examples": [
+      {
+        "ja": "一度失敗したくらいで、夢をあきらめていいのだろうか。",
+        "blank": "一度失敗したくらいで、夢をあきらめていいの＿＿。",
+        "vi": "Chỉ vì thất bại một lần mà từ bỏ ước mơ thì có được không? (Không nên.)",
+        "en": "Should you really give up on your dream just because you failed once?",
+        "zh": "难道失败了一次，就可以放弃梦想吗？"
+      },
+      {
+        "ja": "あんなに失礼な店員がいる店に、二度と行くものか。",
+        "blank": "あんなに失礼な店員がいる店に、二度と行く＿＿。",
+        "vi": "Cửa hàng có nhân viên vô lễ như thế, đời nào tôi quay lại lần nữa!",
+        "en": "I'll never set foot in a shop with such rude staff again!",
+        "zh": "有那么没礼貌店员的店，我才不会再去呢！"
+      },
+      {
+        "ja": "子どもの笑顔ほど大切なものが、ほかにあるだろうか。",
+        "blank": "子どもの笑顔ほど大切なものが、ほかにある＿＿。",
+        "vi": "Liệu còn gì quý giá hơn nụ cười của con trẻ?",
+        "en": "Is there anything more precious than a child's smile?",
+        "zh": "还有什么比孩子的笑容更珍贵的吗？"
+      }
+    ],
+    "order": [
+      {
+        "before": "こんなにおいしい",
+        "pieces": [
+          "料理を",
+          "残す人なんて",
+          "いる",
+          "だろうか"
+        ],
+        "after": "。",
+        "star": 1,
+        "vi": "Món ngon thế này thì làm gì có ai để thừa?",
+        "en": "Who would ever leave food this delicious uneaten?",
+        "zh": "这么好吃的菜，难道会有人剩下吗？"
+      }
+    ]
+  },
+  {
+    "id": "g094",
+    "lesson": 108,
+    "pattern": "〜にしろ／にせよ／にしても",
+    "connection": "普通形（Aな・N は である 可）+ にしろ／にせよ／にしても；疑問詞 + にしろ",
+    "meaning": {
+      "vi": "dù… thì cũng; dù là A hay B",
+      "en": "even if; whether ~ or ~",
+      "zh": "即使…也；无论…"
+    },
+    "nuance": "(1) Dù chấp nhận X thì vế sau vẫn đúng; (2) AにしろBにしろ = dù A hay B; (3) 疑問詞＋にしろ = dù thế nào. にせよ cứng, văn viết nhất; にしても dùng nhiều trong văn nói. Khác 〜にしても ở g081 (từ lập trường của ai).",
+    "similar": [
+      "g081",
+      "g046",
+      "g060"
+    ],
+    "examples": [
+      {
+        "ja": "冗談だったにしろ、人を傷つけるようなことを言うべきではない。",
+        "blank": "冗談だった＿＿、人を傷つけるようなことを言うべきではない。",
+        "vi": "Dù chỉ là đùa thì cũng không nên nói những điều làm tổn thương người khác.",
+        "en": "Even if it was a joke, you shouldn't say things that hurt people.",
+        "zh": "即使是开玩笑，也不应该说伤人的话。"
+      },
+      {
+        "ja": "電車にせよバスにせよ、この時間帯はどれも混んでいる。",
+        "blank": "電車＿＿バスにせよ、この時間帯はどれも混んでいる。",
+        "vi": "Dù tàu điện hay xe buýt thì giờ này cũng đều đông.",
+        "en": "Whether it's the train or the bus, everything is crowded at this time.",
+        "zh": "无论是电车还是公交，这个时段都很挤。"
+      },
+      {
+        "ja": "どんな仕事を選ぶにしても、最初の数年は苦労するものだ。",
+        "blank": "どんな仕事を選ぶ＿＿、最初の数年は苦労するものだ。",
+        "vi": "Dù chọn công việc nào thì mấy năm đầu cũng vất vả.",
+        "en": "Whatever job you choose, the first few years are always tough.",
+        "zh": "无论选择什么工作，最初几年都会很辛苦。"
+      }
+    ],
+    "order": [
+      {
+        "before": "たとえ",
+        "pieces": [
+          "忙しい",
+          "にしても",
+          "連絡ぐらいは",
+          "できる"
+        ],
+        "after": "はずだ。",
+        "star": 3,
+        "vi": "Dù có bận đi nữa thì ít ra cũng liên lạc được chứ.",
+        "en": "Even if he's busy, he should at least be able to get in touch.",
+        "zh": "即使再忙，联系一下总是可以的。"
+      }
+    ]
+  },
+  {
+    "id": "g095",
+    "lesson": 108,
+    "pattern": "（ただ）〜のみ",
+    "connection": "N／普通形 + のみ；ただ + V辞書形 + のみだ",
+    "meaning": {
+      "vi": "chỉ…",
+      "en": "only; solely",
+      "zh": "只；仅"
+    },
+    "nuance": "Dạng văn viết, trang trọng của だけ; hay gặp trong thông báo, biển hiệu, văn bản. ただ〜のみだ nhấn mạnh \"chỉ còn cách…\". Khác 〜にすぎない (chỉ là… – đánh giá thấp).",
+    "similar": [
+      "g042",
+      "g096",
+      "g039"
+    ],
+    "examples": [
+      {
+        "ja": "このエレベーターは関係者のみ利用できます。",
+        "blank": "このエレベーターは関係者＿＿利用できます。",
+        "vi": "Thang máy này chỉ người có liên quan mới được sử dụng.",
+        "en": "This elevator may be used by authorized personnel only.",
+        "zh": "此电梯仅限相关人员使用。"
+      },
+      {
+        "ja": "できる準備はすべてした。あとはただ結果を待つのみだ。",
+        "blank": "できる準備はすべてした。あとはただ結果を待つ＿＿だ。",
+        "vi": "Đã chuẩn bị mọi thứ có thể. Giờ chỉ còn chờ kết quả.",
+        "en": "I've done everything I can to prepare. All that's left is to wait for the result.",
+        "zh": "能做的准备都做了，剩下的只有等待结果。"
+      },
+      {
+        "ja": "当日券は会場の窓口でのみ販売いたします。",
+        "blank": "当日券は会場の窓口で＿＿販売いたします。",
+        "vi": "Vé trong ngày chỉ được bán tại quầy ở hội trường.",
+        "en": "Same-day tickets are sold only at the venue box office.",
+        "zh": "当日票仅在会场窗口出售。"
+      }
+    ],
+    "order": [
+      {
+        "before": "準備はすべて",
+        "pieces": [
+          "終わった。",
+          "あとは",
+          "本番を",
+          "待つのみだ"
+        ],
+        "after": "。",
+        "star": 2,
+        "vi": "Chuẩn bị đã xong hết, giờ chỉ còn chờ đến buổi diễn chính thức.",
+        "en": "Everything is ready; now all we can do is wait for the real thing.",
+        "zh": "准备都已完成，接下来只需等待正式上场。"
+      }
+    ]
+  },
+  {
+    "id": "g096",
+    "lesson": 108,
+    "pattern": "（ただ）〜のみならず",
+    "connection": "N／普通形（Aな・N である）+ のみならず",
+    "meaning": {
+      "vi": "không chỉ… mà còn…",
+      "en": "not only ~ but also",
+      "zh": "不仅…而且…"
+    },
+    "nuance": "Văn viết, trang trọng tương đương 〜だけでなく; vế sau thường có も／まで. ただ〜のみならず nhấn mạnh hơn. Khác 〜に限らず (không giới hạn ở) và 〜ばかりか (sắc thái ngạc nhiên).",
+    "similar": [
+      "g076",
+      "g008",
+      "g101"
+    ],
+    "examples": [
+      {
+        "ja": "この問題は日本のみならず、世界中の国々が抱えている。",
+        "blank": "この問題は日本＿＿、世界中の国々が抱えている。",
+        "vi": "Vấn đề này không chỉ Nhật Bản mà nhiều nước trên thế giới cũng đang gặp.",
+        "en": "Not only Japan but countries all over the world face this problem.",
+        "zh": "这个问题不仅是日本，世界各国都面临着。"
+      },
+      {
+        "ja": "彼は勉強ができるのみならず、スポーツも得意だ。",
+        "blank": "彼は勉強ができる＿＿、スポーツも得意だ。",
+        "vi": "Cậu ấy không chỉ học giỏi mà còn giỏi thể thao.",
+        "en": "He's not only good at studying but also good at sports.",
+        "zh": "他不仅学习好，还擅长运动。"
+      },
+      {
+        "ja": "環境問題は、ただ政府のみならず、私たち一人一人が考えるべきことだ。",
+        "blank": "環境問題は、ただ政府＿＿、私たち一人一人が考えるべきことだ。",
+        "vi": "Vấn đề môi trường không chỉ chính phủ mà mỗi người chúng ta đều phải suy nghĩ.",
+        "en": "Environmental issues are something not just the government but each of us should think about.",
+        "zh": "环境问题不仅是政府，我们每个人都应该思考。"
+      }
+    ],
+    "order": [
+      {
+        "before": "この祭りは",
+        "pieces": [
+          "地元の人",
+          "のみならず",
+          "海外からの",
+          "観光客にも"
+        ],
+        "after": "人気がある。",
+        "star": 1,
+        "vi": "Lễ hội này không chỉ được người địa phương mà cả du khách nước ngoài yêu thích.",
+        "en": "This festival is popular not only with locals but also with tourists from abroad.",
+        "zh": "这个节日不仅受当地人欢迎，也受到海外游客的喜爱。"
+      }
+    ]
+  },
+  {
+    "id": "g097",
+    "lesson": 108,
+    "pattern": "〜にほかならない",
+    "connection": "N／普通形 + から + にほかならない",
+    "meaning": {
+      "vi": "chính là…, không gì khác ngoài…",
+      "en": "is nothing but; is none other than",
+      "zh": "正是…；无非是…"
+    },
+    "nuance": "Văn viết, khẳng định mạnh mẽ rằng đó chính là (nguyên nhân/bản chất). Mẫu hay gặp: 〜のは〜からにほかならない. Khác 〜にすぎない (chỉ là… – hạ thấp giá trị).",
+    "similar": [
+      "g042",
+      "g024"
+    ],
+    "examples": [
+      {
+        "ja": "今回の成功は、チーム全員の努力の結果にほかならない。",
+        "blank": "今回の成功は、チーム全員の努力の結果＿＿。",
+        "vi": "Thành công lần này chính là kết quả nỗ lực của cả đội.",
+        "en": "This success is nothing other than the result of the whole team's efforts.",
+        "zh": "这次的成功正是团队全体成员努力的结果。"
+      },
+      {
+        "ja": "親が子どもに厳しくするのは、子どもを愛しているからにほかならない。",
+        "blank": "親が子どもに厳しくするのは、子どもを愛しているから＿＿。",
+        "vi": "Bố mẹ nghiêm khắc với con cái không vì gì khác ngoài tình yêu thương con.",
+        "en": "Parents are strict with their children for no other reason than that they love them.",
+        "zh": "父母对孩子严格，无非是因为爱孩子。"
+      },
+      {
+        "ja": "失敗とは、成長するためのチャンスにほかならない。",
+        "blank": "失敗とは、成長するためのチャンス＿＿。",
+        "vi": "Thất bại chính là cơ hội để trưởng thành.",
+        "en": "Failure is nothing but a chance to grow.",
+        "zh": "失败正是成长的机会。"
+      }
+    ],
+    "order": [
+      {
+        "before": "彼が毎日練習を",
+        "pieces": [
+          "続けられる",
+          "のは",
+          "夢がある",
+          "からにほかならない"
+        ],
+        "after": "。",
+        "star": 2,
+        "vi": "Anh ấy có thể ngày nào cũng tập luyện chính là vì anh ấy có ước mơ.",
+        "en": "The reason he can keep practicing every day is none other than that he has a dream.",
+        "zh": "他之所以能每天坚持练习，正是因为他有梦想。"
+      }
+    ]
+  },
+  {
+    "id": "g098",
+    "lesson": 108,
+    "pattern": "〜ざるを得ない",
+    "connection": "Vない形 + ざるを得ない（する→せざるを得ない）",
+    "meaning": {
+      "vi": "đành phải…, buộc phải…",
+      "en": "have no choice but to",
+      "zh": "不得不…"
+    },
+    "nuance": "Bất đắc dĩ phải làm do hoàn cảnh, dù không muốn. Văn viết, cứng hơn 〜しかない. Khác 〜ずにはいられない (không kìm được do cảm xúc) và trái nghĩa với 〜ずにすむ.",
+    "similar": [
+      "g074",
+      "g080",
+      "g044"
+    ],
+    "examples": [
+      {
+        "ja": "台風が近づいているので、旅行は中止せざるを得ない。",
+        "blank": "台風が近づいているので、旅行は中止せ＿＿。",
+        "vi": "Bão đang đến gần nên đành phải hủy chuyến du lịch.",
+        "en": "With a typhoon approaching, we have no choice but to cancel the trip.",
+        "zh": "台风正在逼近，旅行不得不取消。"
+      },
+      {
+        "ja": "上司の指示なので、気が進まなくてもやらざるを得ない。",
+        "blank": "上司の指示なので、気が進まなくてもやら＿＿。",
+        "vi": "Vì là chỉ thị của cấp trên nên dù không muốn cũng phải làm.",
+        "en": "It's my boss's order, so I have to do it even if I don't want to.",
+        "zh": "因为是上司的指示，即使不情愿也不得不做。"
+      },
+      {
+        "ja": "これだけ証拠がそろっていては、彼も自分の間違いを認めざるを得ないだろう。",
+        "blank": "これだけ証拠がそろっていては、彼も自分の間違いを認め＿＿だろう。",
+        "vi": "Bằng chứng đầy đủ thế này thì anh ta cũng buộc phải nhận sai thôi.",
+        "en": "With this much evidence, he'll have no choice but to admit his mistake.",
+        "zh": "证据这么齐全，他也不得不承认自己的错误吧。"
+      }
+    ],
+    "order": [
+      {
+        "before": "予算が",
+        "pieces": [
+          "足りない",
+          "以上",
+          "計画を",
+          "見直さざるを得ない"
+        ],
+        "after": "。",
+        "star": 1,
+        "vi": "Một khi ngân sách không đủ thì buộc phải xem xét lại kế hoạch.",
+        "en": "Since the budget is insufficient, we have no choice but to revise the plan.",
+        "zh": "既然预算不够，就不得不重新审视计划。"
+      }
+    ]
+  }
+]

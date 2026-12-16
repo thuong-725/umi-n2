@@ -1,0 +1,610 @@
+[
+  {
+    "id": "g013",
+    "lesson": 102,
+    "pattern": "〜まで",
+    "connection": "N（＋助詞）+ まで；Vて形 + まで",
+    "meaning": {
+      "vi": "đến cả…; đến mức (phải)…",
+      "en": "even; go so far as to",
+      "zh": "连…都；甚至…"
+    },
+    "nuance": "Nまで: nhấn mạnh phạm vi lan ra quá mức bình thường (gần với さえ). Vてまで: làm đến mức cực đoan, thường kèm ý phê phán (〜てまで…する必要はない／したくない). Khác 〜てでも (ý chí: dù phải… cũng làm).",
+    "similar": [
+      "g014",
+      "g016"
+    ],
+    "examples": [
+      {
+        "ja": "親友にまで秘密にしていたなんて、ちょっとショックだ。",
+        "blank": "親友に＿＿秘密にしていたなんて、ちょっとショックだ。",
+        "vi": "Ngay cả bạn thân mà cậu cũng giấu, tôi hơi sốc đấy.",
+        "en": "You kept it secret even from your best friend? That's a bit of a shock.",
+        "zh": "连好朋友都瞒着，我有点震惊。"
+      },
+      {
+        "ja": "子どもの運動会に、遠くに住む祖父母まで応援に来てくれた。",
+        "blank": "子どもの運動会に、遠くに住む祖父母＿＿応援に来てくれた。",
+        "vi": "Đến cả ông bà sống ở xa cũng đến cổ vũ hội thao của con.",
+        "en": "Even the grandparents who live far away came to cheer at the kids' sports day.",
+        "zh": "孩子的运动会，连住在远方的爷爷奶奶都来加油了。"
+      },
+      {
+        "ja": "借金をしてまで、高いブランド品を買う必要はないと思う。",
+        "blank": "借金をして＿＿、高いブランド品を買う必要はないと思う。",
+        "vi": "Tôi nghĩ không cần phải vay nợ để mua đồ hiệu đắt tiền.",
+        "en": "I don't think there's any need to go as far as borrowing money to buy expensive brand-name goods.",
+        "zh": "我觉得没必要借钱去买昂贵的名牌货。"
+      }
+    ],
+    "order": [
+      {
+        "before": "睡眠時間を",
+        "pieces": [
+          "削って",
+          "まで",
+          "ゲームを",
+          "する"
+        ],
+        "after": "のはよくない。",
+        "star": 1,
+        "vi": "Cắt cả thời gian ngủ để chơi game là không tốt.",
+        "en": "It's not good to cut into your sleep just to play games.",
+        "zh": "牺牲睡眠时间去打游戏是不好的。"
+      }
+    ]
+  },
+  {
+    "id": "g014",
+    "lesson": 102,
+    "pattern": "〜てでも",
+    "connection": "Vて形 + でも",
+    "meaning": {
+      "vi": "dù có phải… cũng (quyết)…",
+      "en": "even if it means ~ing",
+      "zh": "即使…也要"
+    },
+    "nuance": "Thể hiện ý chí mạnh: chấp nhận cả biện pháp cực đoan để đạt mục đích; vế sau là mong muốn/ý chí (〜たい、〜つもりだ). Khác 〜てまで thường mang ý phê phán việc làm quá đà.",
+    "similar": [
+      "g013",
+      "g098"
+    ],
+    "examples": [
+      {
+        "ja": "徹夜してでも、明日までにこのレポートを仕上げたい。",
+        "blank": "徹夜して＿＿、明日までにこのレポートを仕上げたい。",
+        "vi": "Dù phải thức trắng đêm, tôi cũng muốn hoàn thành bản báo cáo này trước ngày mai.",
+        "en": "I want to finish this report by tomorrow, even if I have to stay up all night.",
+        "zh": "就算熬通宵，我也想在明天之前完成这份报告。"
+      },
+      {
+        "ja": "あのバンドのライブには、仕事を休んででも行くつもりだ。",
+        "blank": "あのバンドのライブには、仕事を休んで＿＿行くつもりだ。",
+        "vi": "Buổi live của ban nhạc đó, dù có phải nghỉ làm tôi cũng định đi.",
+        "en": "I plan to go to that band's concert even if I have to take a day off work.",
+        "zh": "那个乐队的演唱会，就算请假我也要去。"
+      },
+      {
+        "ja": "両親は、家を売ってでも私を大学に行かせようとしてくれた。",
+        "blank": "両親は、家を売って＿＿私を大学に行かせようとしてくれた。",
+        "vi": "Bố mẹ tôi đã sẵn sàng cho tôi học đại học, kể cả phải bán nhà.",
+        "en": "My parents were willing to send me to university, even if it meant selling the house.",
+        "zh": "父母当时哪怕卖掉房子也要供我上大学。"
+      }
+    ],
+    "order": [
+      {
+        "before": "この試合だけは、",
+        "pieces": [
+          "どんなに",
+          "無理をして",
+          "でも",
+          "出場したい"
+        ],
+        "after": "。",
+        "star": 2,
+        "vi": "Riêng trận đấu này, dù có phải gắng sức thế nào tôi cũng muốn ra sân.",
+        "en": "This match, at least, I want to play in, no matter how hard I have to push myself.",
+        "zh": "唯独这场比赛，无论多么勉强我也想上场。"
+      }
+    ]
+  },
+  {
+    "id": "g015",
+    "lesson": 102,
+    "pattern": "〜ながら（も）",
+    "connection": "Vます形／Vない形／Aい／Aな／N + ながら（も）",
+    "meaning": {
+      "vi": "tuy… nhưng…",
+      "en": "although, while",
+      "zh": "虽然…但是"
+    },
+    "nuance": "Nghĩa nghịch tiếp, hơi trang trọng; thường đi với trạng thái (知っていながら、狭いながらも、残念ながら). Đừng nhầm với ながら \"vừa… vừa…\" (hai hành động đồng thời).",
+    "similar": [
+      "g005",
+      "g047"
+    ],
+    "examples": [
+      {
+        "ja": "体に悪いと知りながら、ついお菓子を食べてしまう。",
+        "blank": "体に悪いと知り＿＿、ついお菓子を食べてしまう。",
+        "vi": "Dù biết là không tốt cho sức khỏe nhưng tôi vẫn lỡ ăn bánh kẹo.",
+        "en": "Even though I know it's bad for me, I end up eating snacks anyway.",
+        "zh": "虽然知道对身体不好，还是忍不住吃零食。"
+      },
+      {
+        "ja": "この部屋は狭いながらも、日当たりがよくて住みやすい。",
+        "blank": "この部屋は狭い＿＿、日当たりがよくて住みやすい。",
+        "vi": "Phòng này tuy chật nhưng nhiều nắng và dễ sống.",
+        "en": "This room is small, but it gets plenty of sunlight and is comfortable to live in.",
+        "zh": "这个房间虽然小，但采光好，住着很舒服。"
+      },
+      {
+        "ja": "彼は小柄ながら、チームでいちばん力が強い。",
+        "blank": "彼は小柄＿＿、チームでいちばん力が強い。",
+        "vi": "Anh ấy tuy nhỏ người nhưng là người khỏe nhất đội.",
+        "en": "Although he's small, he's the strongest on the team.",
+        "zh": "他虽然个子小，却是队里力气最大的。"
+      }
+    ],
+    "order": [
+      {
+        "before": "初めての",
+        "pieces": [
+          "一人暮らしで",
+          "不安を",
+          "感じ",
+          "ながらも"
+        ],
+        "after": "、毎日楽しく過ごしている。",
+        "star": 2,
+        "vi": "Lần đầu sống một mình, tuy cảm thấy bất an nhưng ngày nào tôi cũng sống vui vẻ.",
+        "en": "Living alone for the first time, I feel anxious, but I'm enjoying every day.",
+        "zh": "第一次一个人生活，虽然感到不安，但每天都过得很开心。"
+      }
+    ]
+  },
+  {
+    "id": "g016",
+    "lesson": 102,
+    "pattern": "〜さえ…ば／たら",
+    "connection": "Nさえ + Vば／Aければ／Aななら；Vます形 + さえすれば；Vて形 + さえいれば",
+    "meaning": {
+      "vi": "chỉ cần… là…",
+      "en": "as long as; if only",
+      "zh": "只要…就"
+    },
+    "nuance": "Nêu điều kiện duy nhất, tối thiểu: chỉ cần thỏa mãn điều đó là đủ. Với động từ dùng dạng Vます＋さえすれば. Khác さえ đứng một mình (\"ngay cả\") và 〜ないことには (nếu không… thì không).",
+    "similar": [
+      "g013",
+      "g064",
+      "g105"
+    ],
+    "examples": [
+      {
+        "ja": "天気さえよければ、山頂から富士山が見えるはずだ。",
+        "blank": "天気＿＿よければ、山頂から富士山が見えるはずだ。",
+        "vi": "Chỉ cần thời tiết đẹp là từ đỉnh núi có thể nhìn thấy núi Phú Sĩ.",
+        "en": "As long as the weather is good, you should be able to see Mt. Fuji from the summit.",
+        "zh": "只要天气好，从山顶应该能看到富士山。"
+      },
+      {
+        "ja": "この薬を飲みさえすれば、すぐに楽になりますよ。",
+        "blank": "この薬を飲み＿＿すれば、すぐに楽になりますよ。",
+        "vi": "Chỉ cần uống thuốc này là sẽ dễ chịu ngay.",
+        "en": "Just take this medicine and you'll feel better right away.",
+        "zh": "只要吃了这个药，马上就会舒服了。"
+      },
+      {
+        "ja": "スマホさえあったら、どこでも仕事ができる。",
+        "blank": "スマホ＿＿あったら、どこでも仕事ができる。",
+        "vi": "Chỉ cần có điện thoại thông minh là có thể làm việc ở bất cứ đâu.",
+        "en": "As long as I have my smartphone, I can work anywhere.",
+        "zh": "只要有智能手机，在哪儿都能工作。"
+      }
+    ],
+    "order": [
+      {
+        "before": "あと",
+        "pieces": [
+          "十分",
+          "さえ",
+          "あれば、",
+          "この問題も"
+        ],
+        "after": "解けたのに。",
+        "star": 1,
+        "vi": "Giá mà có thêm mười phút nữa thôi thì tôi đã giải được cả bài này rồi.",
+        "en": "If only I'd had ten more minutes, I could have solved this problem too.",
+        "zh": "只要再有十分钟，这道题我也能解出来的。"
+      }
+    ]
+  },
+  {
+    "id": "g017",
+    "lesson": 102,
+    "pattern": "〜を…として",
+    "connection": "N1を + N2として（の N）",
+    "meaning": {
+      "vi": "lấy N1 làm N2",
+      "en": "with N1 as N2; taking N1 as N2",
+      "zh": "以…为…；把…作为…"
+    },
+    "nuance": "Đặt cho N1 vai trò, mục đích hay vị trí N2 (〜を目的として、〜をリーダーとして、〜を中心として). Hơi trang trọng, hay dùng trong thông báo, tin tức. Khác 〜として đơn thuần (tư cách của chủ ngữ).",
+    "similar": [
+      "g034",
+      "g052"
+    ],
+    "examples": [
+      {
+        "ja": "このセミナーは、留学生の就職支援を目的として開かれる。",
+        "blank": "このセミナーは、留学生の就職支援を目的＿＿開かれる。",
+        "vi": "Hội thảo này được tổ chức với mục đích hỗ trợ du học sinh tìm việc.",
+        "en": "This seminar is being held with the aim of helping international students find jobs.",
+        "zh": "这个研讨会以帮助留学生就业为目的而举办。"
+      },
+      {
+        "ja": "山田さんをリーダーとして、新しいプロジェクトチームが作られた。",
+        "blank": "山田さんをリーダー＿＿、新しいプロジェクトチームが作られた。",
+        "vi": "Một nhóm dự án mới được thành lập với anh Yamada làm trưởng nhóm.",
+        "en": "A new project team was formed with Mr. Yamada as its leader.",
+        "zh": "以山田先生为负责人，成立了新的项目组。"
+      },
+      {
+        "ja": "駅前を中心として、新しい店が次々にできている。",
+        "blank": "駅前を中心＿＿、新しい店が次々にできている。",
+        "vi": "Các cửa hàng mới lần lượt mọc lên, tập trung quanh khu trước ga.",
+        "en": "New shops are opening one after another, centered around the station area.",
+        "zh": "以车站前为中心，新店接连开张。"
+      }
+    ],
+    "order": [
+      {
+        "before": "この大会は",
+        "pieces": [
+          "地域の",
+          "交流を",
+          "目的",
+          "として"
+        ],
+        "after": "毎年開かれている。",
+        "star": 3,
+        "vi": "Giải đấu này được tổ chức hằng năm với mục đích giao lưu trong khu vực.",
+        "en": "This tournament is held every year for the purpose of community exchange.",
+        "zh": "这个比赛以促进地区交流为目的，每年举办。"
+      }
+    ]
+  },
+  {
+    "id": "g018",
+    "lesson": 102,
+    "pattern": "〜に応じ（て）",
+    "connection": "N + に応じ（て）／に応じた N",
+    "meaning": {
+      "vi": "tùy theo, tương ứng với",
+      "en": "according to; depending on",
+      "zh": "根据…；按照…"
+    },
+    "nuance": "Vế sau thay đổi tương ứng với mức độ, tình trạng của N (年齢、予算、状況、希望). Khác 〜にこたえて (đáp lại kỳ vọng, yêu cầu) và 〜次第で (kết quả phụ thuộc vào).",
+    "similar": [
+      "g032",
+      "g085",
+      "g019"
+    ],
+    "examples": [
+      {
+        "ja": "このジムでは、体力に応じてトレーニングのメニューを変えられる。",
+        "blank": "このジムでは、体力＿＿トレーニングのメニューを変えられる。",
+        "vi": "Ở phòng tập này có thể thay đổi bài tập tùy theo thể lực.",
+        "en": "At this gym, you can adjust your training menu according to your fitness level.",
+        "zh": "在这家健身房，可以根据体力调整训练内容。"
+      },
+      {
+        "ja": "料金は、利用する時間に応じて決まります。",
+        "blank": "料金は、利用する時間＿＿決まります。",
+        "vi": "Phí được tính tùy theo thời gian sử dụng.",
+        "en": "The fee depends on how long you use it.",
+        "zh": "费用根据使用时间而定。"
+      },
+      {
+        "ja": "お客様の予算に応じたプランをご提案します。",
+        "blank": "お客様の予算＿＿プランをご提案します。",
+        "vi": "Chúng tôi sẽ đề xuất gói phù hợp với ngân sách của quý khách.",
+        "en": "We'll propose a plan suited to your budget.",
+        "zh": "我们会根据您的预算提出相应的方案。"
+      }
+    ],
+    "order": [
+      {
+        "before": "アルバイトの時給は",
+        "pieces": [
+          "経験や",
+          "能力に",
+          "応じて",
+          "上がる"
+        ],
+        "after": "仕組みになっている。",
+        "star": 2,
+        "vi": "Lương theo giờ của việc làm thêm được thiết kế để tăng tùy theo kinh nghiệm và năng lực.",
+        "en": "Part-time hourly wages are set up to rise according to experience and ability.",
+        "zh": "兼职的时薪会根据经验和能力而提高。"
+      }
+    ]
+  },
+  {
+    "id": "g019",
+    "lesson": 102,
+    "pattern": "〜に沿って／沿い",
+    "connection": "N + に沿って／に沿い／に沿った N；N + 沿い",
+    "meaning": {
+      "vi": "dọc theo; theo đúng",
+      "en": "along; in line with",
+      "zh": "沿着；按照"
+    },
+    "nuance": "(1) Dọc theo đường, sông… (川に沿って). (2) Theo đúng kế hoạch, phương châm, mong muốn (計画に沿って、希望に沿った). N沿い (川沿い、線路沿い) chỉ vị trí \"ven…\". Khác 〜に応じて (thay đổi theo một biến số).",
+    "similar": [
+      "g018",
+      "g034",
+      "g107"
+    ],
+    "examples": [
+      {
+        "ja": "川に沿って桜の木が並んでいる。",
+        "blank": "川＿＿桜の木が並んでいる。",
+        "vi": "Hàng cây anh đào trải dài dọc bờ sông.",
+        "en": "Cherry trees line the river.",
+        "zh": "沿着河边种着一排樱花树。"
+      },
+      {
+        "ja": "会議は、配られた資料に沿って進められた。",
+        "blank": "会議は、配られた資料＿＿進められた。",
+        "vi": "Cuộc họp được tiến hành theo đúng tài liệu đã phát.",
+        "en": "The meeting proceeded according to the handouts.",
+        "zh": "会议按照发下的资料进行。"
+      },
+      {
+        "ja": "線路沿いの道を歩いていくと、小さなカフェがある。",
+        "blank": "線路＿＿の道を歩いていくと、小さなカフェがある。",
+        "vi": "Đi bộ theo con đường ven đường ray sẽ thấy một quán cà phê nhỏ.",
+        "en": "If you walk along the road beside the railway tracks, you'll find a small café.",
+        "zh": "沿着铁路旁边的路走下去，有一家小咖啡馆。"
+      }
+    ],
+    "order": [
+      {
+        "before": "このマニュアルの",
+        "pieces": [
+          "手順に",
+          "沿って",
+          "作業を",
+          "進めて"
+        ],
+        "after": "ください。",
+        "star": 1,
+        "vi": "Hãy tiến hành công việc theo đúng các bước trong sách hướng dẫn này.",
+        "en": "Please carry out the work following the steps in this manual.",
+        "zh": "请按照本手册的步骤进行操作。"
+      }
+    ]
+  },
+  {
+    "id": "g020",
+    "lesson": 102,
+    "pattern": "〜をめぐって／めぐり",
+    "connection": "N + をめぐって／をめぐり／をめぐる N",
+    "meaning": {
+      "vi": "xoay quanh (vấn đề)…",
+      "en": "over, concerning (a dispute)",
+      "zh": "围绕…"
+    },
+    "nuance": "Văn viết, hay gặp trong tin tức; vế sau thường là tranh luận, đối lập, tranh chấp (議論、対立、争う). Khác 〜について (chỉ chủ đề, trung tính) vì をめぐって ngụ ý có nhiều bên liên quan.",
+    "similar": [
+      "g107",
+      "g017"
+    ],
+    "examples": [
+      {
+        "ja": "新しい駅の建設をめぐって、住民の意見が分かれている。",
+        "blank": "新しい駅の建設＿＿、住民の意見が分かれている。",
+        "vi": "Ý kiến của cư dân đang chia rẽ xung quanh việc xây ga mới.",
+        "en": "Residents are divided over the construction of the new station.",
+        "zh": "围绕新车站的建设，居民们的意见存在分歧。"
+      },
+      {
+        "ja": "祖父の遺産をめぐり、兄弟が争うことになった。",
+        "blank": "祖父の遺産＿＿、兄弟が争うことになった。",
+        "vi": "Anh em đã tranh chấp nhau xoay quanh tài sản thừa kế của ông.",
+        "en": "The siblings ended up fighting over their grandfather's inheritance.",
+        "zh": "围绕祖父的遗产，兄弟之间起了争执。"
+      },
+      {
+        "ja": "試合の判定をめぐる問題が、ネットで話題になっている。",
+        "blank": "試合の判定＿＿問題が、ネットで話題になっている。",
+        "vi": "Vấn đề xoay quanh phán quyết của trận đấu đang gây xôn xao trên mạng.",
+        "en": "The controversy over the match's refereeing decision has become a hot topic online.",
+        "zh": "围绕比赛判罚的问题在网上引起了热议。"
+      }
+    ],
+    "order": [
+      {
+        "before": "会議では",
+        "pieces": [
+          "来年度の",
+          "予算を",
+          "めぐって",
+          "激しい議論が"
+        ],
+        "after": "交わされた。",
+        "star": 2,
+        "vi": "Trong cuộc họp đã diễn ra tranh luận gay gắt xoay quanh ngân sách năm tới.",
+        "en": "At the meeting, there was a heated debate over next year's budget.",
+        "zh": "会上围绕下一年度的预算展开了激烈的讨论。"
+      }
+    ]
+  },
+  {
+    "id": "g021",
+    "lesson": 102,
+    "pattern": "〜といった",
+    "connection": "N1（や）N2 + といった + N",
+    "meaning": {
+      "vi": "như là… (nêu ví dụ)",
+      "en": "such as",
+      "zh": "…等；像…这样的"
+    },
+    "nuance": "Nêu vài ví dụ tiêu biểu rồi gộp lại bằng một danh từ chung phía sau. Khác など ở chỗ といった luôn đứng trước danh từ; khác 〜やら／〜だの (liệt kê kèm cảm xúc).",
+    "similar": [
+      "g029",
+      "g031"
+    ],
+    "examples": [
+      {
+        "ja": "この店では、寿司や天ぷらといった日本料理が手軽に食べられる。",
+        "blank": "この店では、寿司や天ぷら＿＿日本料理が手軽に食べられる。",
+        "vi": "Ở quán này có thể dễ dàng thưởng thức các món Nhật như sushi, tempura.",
+        "en": "At this restaurant, you can easily enjoy Japanese dishes such as sushi and tempura.",
+        "zh": "在这家店可以轻松吃到寿司、天妇罗等日本料理。"
+      },
+      {
+        "ja": "京都や奈良といった古い町には、毎年多くの観光客が訪れる。",
+        "blank": "京都や奈良＿＿古い町には、毎年多くの観光客が訪れる。",
+        "vi": "Những thành phố cổ như Kyoto, Nara mỗi năm đón rất nhiều khách du lịch.",
+        "en": "Old cities such as Kyoto and Nara attract many tourists every year.",
+        "zh": "京都、奈良这样的古城每年都吸引大量游客。"
+      },
+      {
+        "ja": "料理や掃除といった家事は、夫婦で分担している。",
+        "blank": "料理や掃除＿＿家事は、夫婦で分担している。",
+        "vi": "Các việc nhà như nấu ăn, dọn dẹp thì hai vợ chồng chia nhau làm.",
+        "en": "My spouse and I share housework such as cooking and cleaning.",
+        "zh": "做饭、打扫这些家务，我们夫妻俩分担着做。"
+      }
+    ],
+    "order": [
+      {
+        "before": "最近は",
+        "pieces": [
+          "ヨガや",
+          "瞑想",
+          "といった",
+          "心と体を整える"
+        ],
+        "after": "習慣が人気だ。",
+        "star": 2,
+        "vi": "Gần đây những thói quen giúp cân bằng thân tâm như yoga hay thiền đang được ưa chuộng.",
+        "en": "Lately, habits that balance mind and body, such as yoga and meditation, are popular.",
+        "zh": "最近，瑜伽、冥想等调节身心的习惯很受欢迎。"
+      }
+    ]
+  },
+  {
+    "id": "g022",
+    "lesson": 102,
+    "pattern": "〜てしょうがない／てしかたがない",
+    "connection": "Vて形／Aい-くて／Aな-で + しょうがない（しかたがない）",
+    "meaning": {
+      "vi": "… không chịu nổi, cực kỳ…",
+      "en": "terribly; can't help feeling",
+      "zh": "…得不得了；…得要命"
+    },
+    "nuance": "Diễn tả cảm xúc, cảm giác của chính người nói mạnh đến mức không kìm được (眠い、心配だ、気になる). しょうがない thiên về văn nói, しかたがない trung tính hơn; gần nghĩa 〜てたまらない. Nói về người khác phải thêm らしい／ようだ.",
+    "similar": [
+      "g074",
+      "g048"
+    ],
+    "examples": [
+      {
+        "ja": "昨夜あまり寝ていないので、眠くてしょうがない。",
+        "blank": "昨夜あまり寝ていないので、眠くて＿＿。",
+        "vi": "Tối qua ngủ ít nên giờ buồn ngủ không chịu nổi.",
+        "en": "I barely slept last night, so I'm terribly sleepy.",
+        "zh": "昨晚没怎么睡，困得不得了。"
+      },
+      {
+        "ja": "一人暮らしを始めた娘のことが心配でしかたがない。",
+        "blank": "一人暮らしを始めた娘のことが心配で＿＿。",
+        "vi": "Tôi lo cho con gái mới bắt đầu sống một mình đến mức không yên.",
+        "en": "I can't stop worrying about my daughter, who just started living on her own.",
+        "zh": "我非常担心刚开始一个人生活的女儿。"
+      },
+      {
+        "ja": "隣の部屋の話し声が気になってしょうがない。",
+        "blank": "隣の部屋の話し声が気になって＿＿。",
+        "vi": "Tiếng nói chuyện ở phòng bên làm tôi bứt rứt không chịu được.",
+        "en": "The voices from the next room are really getting to me.",
+        "zh": "隔壁房间的说话声让我在意得不得了。"
+      }
+    ],
+    "order": [
+      {
+        "before": "来週の",
+        "pieces": [
+          "旅行が",
+          "楽しみで",
+          "しょうが",
+          "ない"
+        ],
+        "after": "。",
+        "star": 1,
+        "vi": "Tôi háo hức chờ chuyến du lịch tuần sau đến không chịu nổi.",
+        "en": "I'm so excited about next week's trip I can hardly stand it.",
+        "zh": "我太期待下周的旅行了。"
+      }
+    ]
+  },
+  {
+    "id": "g023",
+    "lesson": 102,
+    "pattern": "〜ぬき（で／に）／（を）ぬきにして",
+    "connection": "N + 抜きで／抜きに／抜きの N；N + を抜きにして（は）",
+    "meaning": {
+      "vi": "không có…, bỏ qua…",
+      "en": "without; leaving out",
+      "zh": "去掉…；撇开…"
+    },
+    "nuance": "抜きで／抜きに: bỏ đi thứ vốn thường có (朝ごはん抜き、冗談抜き). 〜を抜きにしては…ない: không thể… nếu thiếu N. Thường viết bằng kanji 抜き. Khác 〜はともかく (tạm gác lại) ở chỗ 抜き là loại bỏ hẳn.",
+    "similar": [
+      "g004",
+      "g035"
+    ],
+    "examples": [
+      {
+        "ja": "寝坊して、今朝は朝ごはん抜きで出かけた。",
+        "blank": "寝坊して、今朝は朝ごはん＿＿出かけた。",
+        "vi": "Ngủ quên nên sáng nay tôi ra khỏi nhà mà không ăn sáng.",
+        "en": "I overslept, so this morning I went out without breakfast.",
+        "zh": "睡过头了，今天早上没吃早饭就出门了。"
+      },
+      {
+        "ja": "堅いあいさつは抜きにして、さっそく乾杯しましょう。",
+        "blank": "堅いあいさつは＿＿、さっそく乾杯しましょう。",
+        "vi": "Bỏ qua những lời chào hỏi khách sáo, chúng ta nâng ly luôn nào.",
+        "en": "Let's skip the formal speeches and get right to the toast.",
+        "zh": "客套话就免了，我们马上干杯吧。"
+      },
+      {
+        "ja": "この町の発展は、観光業を抜きにしては考えられない。",
+        "blank": "この町の発展は、観光業を＿＿考えられない。",
+        "vi": "Không thể nói về sự phát triển của thị trấn này mà bỏ qua ngành du lịch.",
+        "en": "The development of this town is unthinkable without tourism.",
+        "zh": "这个小镇的发展离不开旅游业。"
+      }
+    ],
+    "order": [
+      {
+        "before": "今日は",
+        "pieces": [
+          "仕事の話は",
+          "抜きにして、",
+          "ゆっくり",
+          "楽しみましょう"
+        ],
+        "after": "。",
+        "star": 1,
+        "vi": "Hôm nay gác chuyện công việc sang một bên, cùng thư thả vui chơi nhé.",
+        "en": "Today, let's leave work talk aside and relax and enjoy ourselves.",
+        "zh": "今天不谈工作，好好放松享受吧。"
+      }
+    ]
+  }
+]

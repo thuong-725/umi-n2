@@ -1,0 +1,778 @@
+[
+  {
+    "id": "g073",
+    "lesson": 107,
+    "pattern": "〜まい",
+    "connection": "V辞書形 + まい（II・IIIグループはVない形 + まい も可：食べまい／しまい／来まい）",
+    "meaning": {
+      "vi": "sẽ không…; chắc là không…",
+      "en": "will not; probably not",
+      "zh": "决不…；大概不会…"
+    },
+    "nuance": "Văn viết, cứng. Hai nghĩa: ý chí phủ định mạnh của người nói (二度と〜まいと思う／〜まいとする) và phỏng đoán phủ định (〜ことはあるまい ≈ 〜ないだろう). Không dùng trong hội thoại thân mật hằng ngày.",
+    "similar": [
+      "g038",
+      "g044"
+    ],
+    "examples": [
+      {
+        "ja": "あんなにサービスの悪い店には、もう二度と行くまいと思った。",
+        "blank": "あんなにサービスの悪い店には、もう二度と行く＿＿と思った。",
+        "vi": "Tôi đã nghĩ sẽ không bao giờ quay lại cái quán phục vụ tệ như thế nữa.",
+        "en": "I decided I would never go back to a shop with such bad service.",
+        "zh": "服务那么差的店，我想再也不会去了。"
+      },
+      {
+        "ja": "この程度の雨なら、試合が中止になることはあるまい。",
+        "blank": "この程度の雨なら、試合が中止になることはある＿＿。",
+        "vi": "Mưa cỡ này thì chắc trận đấu sẽ không bị hủy đâu.",
+        "en": "With rain this light, the match probably won't be cancelled.",
+        "zh": "这点雨的话，比赛大概不会取消吧。"
+      },
+      {
+        "ja": "親に心配をかけまいとして、彼は病気のことを誰にも話さなかった。",
+        "blank": "親に心配をかけ＿＿として、彼は病気のことを誰にも話さなかった。",
+        "vi": "Để không làm bố mẹ lo lắng, anh ấy đã không nói chuyện mình bị bệnh với ai.",
+        "en": "Not wanting to worry his parents, he told no one about his illness.",
+        "zh": "为了不让父母担心，他没有把生病的事告诉任何人。"
+      }
+    ],
+    "order": [
+      {
+        "before": "失敗の原因をよく考えて、同じミスは",
+        "pieces": [
+          "二度と",
+          "繰り返す",
+          "まいと",
+          "心に"
+        ],
+        "after": "決めた。",
+        "star": 2,
+        "vi": "Suy nghĩ kỹ nguyên nhân thất bại, tôi quyết tâm sẽ không bao giờ lặp lại lỗi tương tự.",
+        "en": "After thinking hard about why I failed, I made up my mind never to repeat the same mistake.",
+        "zh": "仔细思考了失败的原因后，我下定决心不再犯同样的错误。"
+      }
+    ]
+  },
+  {
+    "id": "g074",
+    "lesson": 107,
+    "pattern": "〜ないではいられない／ずにはいられない",
+    "connection": "Vない形 + ないではいられない／Vない形 + ずにはいられない（する→せずにはいられない）",
+    "meaning": {
+      "vi": "không thể không…, không kìm được mà…",
+      "en": "can't help ~ing",
+      "zh": "不由得…；忍不住…"
+    },
+    "nuance": "Hành động/cảm xúc tự nhiên trào lên, không kìm nén được; chủ ngữ thường là người nói. ずには cứng hơn ないでは. Khác 〜ざるを得ない (bất đắc dĩ do hoàn cảnh bên ngoài).",
+    "similar": [
+      "g098",
+      "g022"
+    ],
+    "examples": [
+      {
+        "ja": "その映画のラストシーンはあまりに悲しくて、泣かずにはいられなかった。",
+        "blank": "その映画のラストシーンはあまりに悲しくて、泣か＿＿。",
+        "vi": "Cảnh cuối của bộ phim buồn quá, tôi không kìm được nước mắt.",
+        "en": "The last scene of that film was so sad that I couldn't help crying.",
+        "zh": "那部电影的最后一幕太悲伤了，我忍不住哭了。"
+      },
+      {
+        "ja": "彼女は困っている人を見ると、声をかけないではいられない性格だ。",
+        "blank": "彼女は困っている人を見ると、声をかけ＿＿性格だ。",
+        "vi": "Cô ấy là người hễ thấy ai gặp khó khăn là không thể không hỏi han.",
+        "en": "She's the type who can't help speaking up when she sees someone in trouble.",
+        "zh": "她是那种看到有困难的人就忍不住上前搭话的性格。"
+      },
+      {
+        "ja": "山頂からこの景色を見たら、誰でも写真を撮らずにはいられないだろう。",
+        "blank": "山頂からこの景色を見たら、誰でも写真を撮ら＿＿だろう。",
+        "vi": "Nhìn thấy cảnh này từ đỉnh núi thì ai cũng sẽ không nhịn được mà chụp ảnh.",
+        "en": "Anyone who saw this view from the summit couldn't resist taking a photo.",
+        "zh": "从山顶看到这样的景色，谁都会忍不住拍照吧。"
+      }
+    ],
+    "order": [
+      {
+        "before": "ニュースで被災地の様子を見て、",
+        "pieces": [
+          "何か",
+          "できることを",
+          "せずには",
+          "いられなかった"
+        ],
+        "after": "。",
+        "star": 1,
+        "vi": "Xem tình hình vùng thiên tai trên thời sự, tôi không thể không làm điều gì đó mình có thể.",
+        "en": "Seeing the disaster area on the news, I couldn't help doing something I could.",
+        "zh": "在新闻里看到灾区的情况，我忍不住想做点力所能及的事。"
+      }
+    ]
+  },
+  {
+    "id": "g075",
+    "lesson": 107,
+    "pattern": "〜に限る",
+    "connection": "N／V辞書形／Vない形 + に限る",
+    "meaning": {
+      "vi": "…là nhất, tốt nhất là…",
+      "en": "nothing beats ~; the best thing is to ~",
+      "zh": "…最好；最好是…"
+    },
+    "nuance": "Văn nói, đánh giá chủ quan của người nói rằng đó là lựa chọn tốt nhất. Đừng nhầm với 〜に限らず (không chỉ) hay 〜に限って (đúng lúc… lại). 〜にこしたことはない mang tính lẽ thường, khách quan hơn.",
+    "similar": [
+      "g105",
+      "g076",
+      "g001"
+    ],
+    "examples": [
+      {
+        "ja": "疲れた日は、何も考えずに早く寝るに限る。",
+        "blank": "疲れた日は、何も考えずに早く寝る＿＿。",
+        "vi": "Những ngày mệt mỏi thì tốt nhất là đừng nghĩ gì, đi ngủ sớm.",
+        "en": "On tiring days, the best thing is to go to bed early without thinking about anything.",
+        "zh": "累的日子，最好什么都别想，早点睡觉。"
+      },
+      {
+        "ja": "暑い夏の夕方は、よく冷えた麦茶に限る。",
+        "blank": "暑い夏の夕方は、よく冷えた麦茶＿＿。",
+        "vi": "Chiều hè nóng nực thì không gì bằng một cốc trà lúa mạch thật lạnh.",
+        "en": "On a hot summer evening, nothing beats well-chilled barley tea.",
+        "zh": "炎热的夏日傍晚，最好来一杯冰镇大麦茶。"
+      },
+      {
+        "ja": "知らない人から来たメールは、開けないに限る。",
+        "blank": "知らない人から来たメールは、開けない＿＿。",
+        "vi": "Email từ người lạ thì tốt nhất là đừng mở.",
+        "en": "With emails from strangers, it's best not to open them.",
+        "zh": "陌生人发来的邮件，最好不要打开。"
+      }
+    ],
+    "order": [
+      {
+        "before": "風邪をひいたときは、薬を飲んで",
+        "pieces": [
+          "暖かく",
+          "して",
+          "ゆっくり",
+          "寝るに限る"
+        ],
+        "after": "。",
+        "star": 2,
+        "vi": "Khi bị cảm, tốt nhất là uống thuốc, giữ ấm rồi ngủ một giấc thật kỹ.",
+        "en": "When you have a cold, the best thing is to take medicine, keep warm and get plenty of sleep.",
+        "zh": "感冒的时候，最好吃了药，注意保暖，好好睡一觉。"
+      }
+    ]
+  },
+  {
+    "id": "g076",
+    "lesson": 107,
+    "pattern": "〜に限らず",
+    "connection": "N + に限らず",
+    "meaning": {
+      "vi": "không chỉ… (mà cả)",
+      "en": "not only ~; not limited to ~",
+      "zh": "不仅限于…；不只是…"
+    },
+    "nuance": "Hơi trang trọng hơn 〜だけでなく; vế sau thường có も／まで／誰でも để mở rộng phạm vi. 〜ばかりか mang sắc thái ngạc nhiên mạnh hơn; 〜にとどまらず nhấn mạnh sự lan rộng ra ngoài giới hạn.",
+    "similar": [
+      "g008",
+      "g101",
+      "g096"
+    ],
+    "examples": [
+      {
+        "ja": "この公園は、週末に限らず平日も家族連れでにぎわっている。",
+        "blank": "この公園は、週末＿＿平日も家族連れでにぎわっている。",
+        "vi": "Công viên này không chỉ cuối tuần mà cả ngày thường cũng đông các gia đình.",
+        "en": "This park is busy with families not only on weekends but on weekdays too.",
+        "zh": "这个公园不只是周末，平时也有很多带着家人的游客。"
+      },
+      {
+        "ja": "日本のアニメは、子どもに限らず大人にも人気がある。",
+        "blank": "日本のアニメは、子ども＿＿大人にも人気がある。",
+        "vi": "Anime Nhật không chỉ được trẻ em mà cả người lớn yêu thích.",
+        "en": "Japanese anime is popular not only with children but with adults too.",
+        "zh": "日本动画不仅受孩子欢迎，也受大人喜爱。"
+      },
+      {
+        "ja": "このアプリは学生に限らず、誰でも無料で使うことができる。",
+        "blank": "このアプリは学生＿＿、誰でも無料で使うことができる。",
+        "vi": "Ứng dụng này không chỉ dành cho sinh viên, ai cũng có thể dùng miễn phí.",
+        "en": "This app isn't just for students; anyone can use it for free.",
+        "zh": "这个应用不限于学生，任何人都可以免费使用。"
+      }
+    ],
+    "order": [
+      {
+        "before": "最近は",
+        "pieces": [
+          "若い人",
+          "に限らず",
+          "七十代、八十代の",
+          "お年寄りまで"
+        ],
+        "after": "SNSを楽しんでいる。",
+        "star": 2,
+        "vi": "Gần đây không chỉ người trẻ mà cả các cụ bảy, tám mươi tuổi cũng vui thú với mạng xã hội.",
+        "en": "These days, not only young people but even people in their seventies and eighties enjoy social media.",
+        "zh": "最近不只是年轻人，连七八十岁的老人也在玩社交媒体。"
+      }
+    ]
+  },
+  {
+    "id": "g077",
+    "lesson": 107,
+    "pattern": "〜か〜ないかのうちに",
+    "connection": "V辞書形／Vた形 + か + Vない形 + ないかのうちに",
+    "meaning": {
+      "vi": "vừa mới… thì đã…",
+      "en": "no sooner ~ than; the moment ~",
+      "zh": "刚一…就…"
+    },
+    "nuance": "Hai việc xảy ra gần như cùng lúc (chưa kịp xong việc trước thì việc sau đã bắt đầu). Vế sau là sự việc thực tế, không dùng ý chí/mệnh lệnh. Khác 〜かと思ったら: thường kèm sự ngạc nhiên về thay đổi.",
+    "similar": [
+      "g078",
+      "g084",
+      "g100"
+    ],
+    "examples": [
+      {
+        "ja": "授業終了のチャイムが鳴るか鳴らないかのうちに、学生たちは教室を飛び出した。",
+        "blank": "授業終了のチャイムが＿＿、学生たちは教室を飛び出した。",
+        "vi": "Chuông hết giờ vừa mới reo thì sinh viên đã lao ra khỏi lớp.",
+        "en": "The moment the end-of-class bell rang, the students rushed out of the classroom.",
+        "zh": "下课铃刚一响，学生们就冲出了教室。"
+      },
+      {
+        "ja": "息子は「いただきます」と言ったか言わないかのうちに、もうご飯を食べ始めていた。",
+        "blank": "息子は「いただきます」と＿＿、もうご飯を食べ始めていた。",
+        "vi": "Con trai tôi vừa nói \"Itadakimasu\" xong đã bắt đầu ăn ngay.",
+        "en": "My son had started eating almost before he finished saying \"Itadakimasu.\"",
+        "zh": "儿子刚说完“我开动了”，就已经开始吃饭了。"
+      },
+      {
+        "ja": "よほど疲れていたのか、布団に入るか入らないかのうちに眠ってしまった。",
+        "blank": "よほど疲れていたのか、布団に＿＿眠ってしまった。",
+        "vi": "Chắc là mệt lắm, vừa chui vào chăn là đã ngủ mất.",
+        "en": "I must have been really tired; I fell asleep the moment I got into bed.",
+        "zh": "大概是太累了，刚钻进被窝就睡着了。"
+      }
+    ],
+    "order": [
+      {
+        "before": "電車のドアが",
+        "pieces": [
+          "開く",
+          "か開かない",
+          "かのうちに",
+          "乗客が"
+        ],
+        "after": "どっと降りてきた。",
+        "star": 1,
+        "vi": "Cửa tàu vừa mới mở là hành khách đã ùa xuống.",
+        "en": "No sooner had the train doors opened than passengers came pouring out.",
+        "zh": "电车门刚一打开，乘客们就蜂拥而下。"
+      }
+    ]
+  },
+  {
+    "id": "g078",
+    "lesson": 107,
+    "pattern": "〜（か）と思ったら／と思うと",
+    "connection": "Vた形 + （か）と思ったら／と思うと",
+    "meaning": {
+      "vi": "vừa mới… thì liền…; cứ tưởng… hóa ra",
+      "en": "just as ~, then …; I thought ~ but",
+      "zh": "刚…就…；还以为…原来…"
+    },
+    "nuance": "Việc vừa xảy ra thì liền có thay đổi bất ngờ tiếp theo; không dùng cho hành động có ý chí của chính người nói. Ngoài ra 〜と思ったら còn có nghĩa \"cứ tưởng… ai ngờ\". Khác 〜か〜ないかのうちに chỉ nhấn mạnh thời điểm gần như trùng nhau.",
+    "similar": [
+      "g077",
+      "g100"
+    ],
+    "examples": [
+      {
+        "ja": "空が急に暗くなったかと思ったら、激しい雨が降り出した。",
+        "blank": "空が急に暗くなった＿＿、激しい雨が降り出した。",
+        "vi": "Trời vừa tối sầm lại thì mưa như trút đổ xuống.",
+        "en": "Just as the sky suddenly went dark, heavy rain started pouring down.",
+        "zh": "天空突然暗了下来，紧接着就下起了大雨。"
+      },
+      {
+        "ja": "弟は学校から帰ってきたと思うと、すぐまた遊びに出かけていった。",
+        "blank": "弟は学校から帰ってきた＿＿、すぐまた遊びに出かけていった。",
+        "vi": "Em trai tôi vừa đi học về là lại chạy đi chơi ngay.",
+        "en": "My little brother had barely got home from school when he went out to play again.",
+        "zh": "弟弟刚放学回来，马上又出去玩了。"
+      },
+      {
+        "ja": "静かに勉強していると思ったら、娘は机に向かったまま寝ていた。",
+        "blank": "静かに勉強している＿＿、娘は机に向かったまま寝ていた。",
+        "vi": "Cứ tưởng con gái đang yên lặng học bài, hóa ra nó ngồi trước bàn ngủ mất.",
+        "en": "I thought my daughter was studying quietly, but she'd fallen asleep at her desk.",
+        "zh": "还以为女儿在安静地学习，原来她趴在桌前睡着了。"
+      }
+    ],
+    "order": [
+      {
+        "before": "赤ちゃんは",
+        "pieces": [
+          "さっきまで",
+          "泣いていた",
+          "かと思ったら",
+          "もう"
+        ],
+        "after": "にこにこ笑っている。",
+        "star": 1,
+        "vi": "Em bé vừa mới khóc lúc nãy mà giờ đã cười tươi rồi.",
+        "en": "The baby was crying just a moment ago, and now it's already all smiles.",
+        "zh": "宝宝刚才还在哭，这会儿已经笑眯眯的了。"
+      }
+    ]
+  },
+  {
+    "id": "g079",
+    "lesson": 107,
+    "pattern": "〜に先立って／に先立ち",
+    "connection": "N／V辞書形 + に先立って／に先立ち；N + に先立つ + N",
+    "meaning": {
+      "vi": "trước khi…, trước…",
+      "en": "prior to; ahead of",
+      "zh": "在…之前；先于…"
+    },
+    "nuance": "Văn viết, trang trọng; dùng cho sự kiện, công việc quan trọng, vế sau là việc chuẩn bị làm trước. Khác 〜にあたって／〜に際して (vào lúc bắt đầu/nhân dịp), không nhấn mạnh thứ tự trước sau.",
+    "similar": [
+      "g049",
+      "g050"
+    ],
+    "examples": [
+      {
+        "ja": "新製品の発売に先立って、記者会見が開かれた。",
+        "blank": "新製品の発売＿＿、記者会見が開かれた。",
+        "vi": "Trước khi tung ra sản phẩm mới, một cuộc họp báo đã được tổ chức.",
+        "en": "A press conference was held ahead of the new product's launch.",
+        "zh": "在新产品发售之前，召开了记者会。"
+      },
+      {
+        "ja": "工事を始めるに先立ち、近所の住民への説明会を行った。",
+        "blank": "工事を始める＿＿、近所の住民への説明会を行った。",
+        "vi": "Trước khi khởi công, chúng tôi đã tổ chức buổi giải thích cho cư dân xung quanh.",
+        "en": "Prior to starting construction, we held a briefing for local residents.",
+        "zh": "在开工之前，举办了面向附近居民的说明会。"
+      },
+      {
+        "ja": "決勝戦に先立つ開会式では、人気歌手が歌を披露した。",
+        "blank": "決勝戦＿＿開会式では、人気歌手が歌を披露した。",
+        "vi": "Tại lễ khai mạc diễn ra trước trận chung kết, một ca sĩ nổi tiếng đã trình diễn.",
+        "en": "At the opening ceremony before the final, a popular singer performed.",
+        "zh": "在决赛之前的开幕式上，一位人气歌手献唱了。"
+      }
+    ],
+    "order": [
+      {
+        "before": "映画の",
+        "pieces": [
+          "公開",
+          "に先立って",
+          "監督と俳優による",
+          "舞台あいさつが"
+        ],
+        "after": "行われた。",
+        "star": 3,
+        "vi": "Trước khi bộ phim công chiếu, đạo diễn và diễn viên đã có buổi chào khán giả trên sân khấu.",
+        "en": "Ahead of the film's release, the director and actors made a stage appearance.",
+        "zh": "在电影上映之前，导演和演员进行了登台致辞。"
+      }
+    ]
+  },
+  {
+    "id": "g080",
+    "lesson": 107,
+    "pattern": "〜ずにすむ",
+    "connection": "Vない形 + ずにすむ／ないですむ（する→せずにすむ）",
+    "meaning": {
+      "vi": "khỏi phải…, không cần… nữa",
+      "en": "get by without ~; be spared ~ing",
+      "zh": "不必…；免于…"
+    },
+    "nuance": "Tránh được việc tưởng là phải làm hoặc điều không mong muốn, kèm cảm giác nhẹ nhõm. Thường dùng 〜ずにすんだ. Ngược nghĩa với 〜ざるを得ない (buộc phải làm).",
+    "similar": [
+      "g098",
+      "g064"
+    ],
+    "examples": [
+      {
+        "ja": "友達が車で送ってくれたので、タクシーに乗らずにすんだ。",
+        "blank": "友達が車で送ってくれたので、タクシーに乗ら＿＿。",
+        "vi": "Bạn chở tôi bằng ô tô nên tôi khỏi phải đi taxi.",
+        "en": "A friend gave me a lift, so I didn't have to take a taxi.",
+        "zh": "朋友开车送我，所以不用打车了。"
+      },
+      {
+        "ja": "オンラインで手続きができるので、わざわざ役所に行かずにすむ。",
+        "blank": "オンラインで手続きができるので、わざわざ役所に行か＿＿。",
+        "vi": "Vì có thể làm thủ tục trực tuyến nên khỏi phải mất công lên cơ quan hành chính.",
+        "en": "Since you can do the paperwork online, you don't have to go all the way to the city office.",
+        "zh": "因为可以网上办理手续，所以不必特意去政府机关。"
+      },
+      {
+        "ja": "テレワークになって、毎朝早起きせずにすむようになった。",
+        "blank": "テレワークになって、毎朝早起きせ＿＿ようになった。",
+        "vi": "Từ khi làm việc từ xa, tôi không còn phải dậy sớm mỗi sáng.",
+        "en": "Since switching to remote work, I no longer have to get up early every morning.",
+        "zh": "开始远程办公后，就不用每天早起了。"
+      }
+    ],
+    "order": [
+      {
+        "before": "早めに",
+        "pieces": [
+          "病院に",
+          "行った",
+          "おかげで",
+          "入院せずにすんだ"
+        ],
+        "after": "。",
+        "star": 2,
+        "vi": "Nhờ đi bệnh viện sớm mà tôi khỏi phải nhập viện.",
+        "en": "Thanks to going to the hospital early, I didn't have to be admitted.",
+        "zh": "多亏早点去了医院，才没有住院。"
+      }
+    ]
+  },
+  {
+    "id": "g081",
+    "lesson": 107,
+    "pattern": "〜にしたら／にすれば／にしても",
+    "connection": "N（人・組織）+ にしたら／にすれば／にしても",
+    "meaning": {
+      "vi": "đối với…, đứng ở lập trường của…",
+      "en": "from ~'s point of view",
+      "zh": "对…来说；站在…的立场"
+    },
+    "nuance": "Đặt mình vào vị trí người khác để suy đoán cảm nghĩ của họ; không dùng cho bản thân người nói. Vế sau hay có 〜だろう／〜のだ. Khác 〜にしては (so với… thì) và 〜にしても nghĩa \"dù…\" (g094).",
+    "similar": [
+      "g033",
+      "g055",
+      "g094"
+    ],
+    "examples": [
+      {
+        "ja": "親にしたら、子どもが一人で海外へ行くのは心配だろう。",
+        "blank": "親＿＿、子どもが一人で海外へ行くのは心配だろう。",
+        "vi": "Đối với bố mẹ mà nói, chắc lo lắng lắm khi con một mình ra nước ngoài.",
+        "en": "From the parents' point of view, a child going abroad alone must be worrying.",
+        "zh": "对父母来说，孩子一个人出国肯定很担心吧。"
+      },
+      {
+        "ja": "店にすれば、予約したのに連絡もなく来ない客は本当に困る存在だ。",
+        "blank": "店＿＿、予約したのに連絡もなく来ない客は本当に困る存在だ。",
+        "vi": "Đứng ở phía cửa hàng, khách đặt chỗ rồi không đến cũng chẳng báo thật là phiền.",
+        "en": "From the restaurant's point of view, customers who book and then don't show up without notice are a real problem.",
+        "zh": "站在店家的角度，预约了却不联系也不来的客人真让人头疼。"
+      },
+      {
+        "ja": "部長にしても、この決定に完全に納得しているわけではないようだ。",
+        "blank": "部長＿＿、この決定に完全に納得しているわけではないようだ。",
+        "vi": "Ngay cả với trưởng phòng, có vẻ ông ấy cũng không hoàn toàn đồng ý với quyết định này.",
+        "en": "Even the department head, from his standpoint, doesn't seem fully convinced by this decision.",
+        "zh": "就连部长，似乎也并不完全认同这个决定。"
+      }
+    ],
+    "order": [
+      {
+        "before": "毎日遅くまで残業している",
+        "pieces": [
+          "夫",
+          "にすれば",
+          "週末くらい",
+          "ゆっくり"
+        ],
+        "after": "休みたいのだろう。",
+        "star": 1,
+        "vi": "Với chồng tôi, người ngày nào cũng làm thêm đến khuya, chắc ít ra cuối tuần cũng muốn nghỉ ngơi thong thả.",
+        "en": "For my husband, who works late every day, he probably wants to rest at least on weekends.",
+        "zh": "对每天加班到很晚的丈夫来说，至少周末想好好休息吧。"
+      }
+    ]
+  },
+  {
+    "id": "g082",
+    "lesson": 107,
+    "pattern": "〜かねる",
+    "connection": "Vます形 + かねる",
+    "meaning": {
+      "vi": "khó có thể…, không thể… (lịch sự)",
+      "en": "cannot ~; be unable to ~ (politely)",
+      "zh": "难以…；不能…"
+    },
+    "nuance": "Nói một cách lịch sự rằng mình không thể làm (dù muốn), hay dùng trong kinh doanh: お答えしかねます、決めかねる. Dễ nhầm với 〜かねない (có thể xảy ra điều xấu) – nghĩa gần như ngược lại. 見るに見かねて／見かねて = không đành lòng đứng nhìn.",
+    "similar": [
+      "g083",
+      "g026"
+    ],
+    "examples": [
+      {
+        "ja": "申し訳ございませんが、個人情報に関するご質問にはお答えしかねます。",
+        "blank": "申し訳ございませんが、個人情報に関するご質問にはお答えし＿＿。",
+        "vi": "Thành thật xin lỗi, chúng tôi không thể trả lời các câu hỏi liên quan đến thông tin cá nhân.",
+        "en": "We're very sorry, but we are unable to answer questions regarding personal information.",
+        "zh": "非常抱歉，有关个人信息的问题我们无法回答。"
+      },
+      {
+        "ja": "急に転勤の話をされても、すぐには決めかねる。",
+        "blank": "急に転勤の話をされても、すぐには決め＿＿。",
+        "vi": "Đột ngột bảo chuyển công tác thì tôi khó mà quyết định ngay được.",
+        "en": "Being told suddenly about a transfer, I can't decide right away.",
+        "zh": "突然说要调动工作，我一时难以决定。"
+      },
+      {
+        "ja": "重い荷物を運ぶお年寄りを見かねて、駅の階段で手を貸した。",
+        "blank": "重い荷物を運ぶお年寄りを見＿＿、駅の階段で手を貸した。",
+        "vi": "Không đành lòng nhìn cụ già mang đồ nặng, tôi đã giúp một tay ở cầu thang nhà ga.",
+        "en": "Unable to just stand by watching an elderly person carry heavy bags, I helped on the station stairs.",
+        "zh": "看不下去老人搬沉重的行李，我在车站楼梯上帮了一把。"
+      }
+    ],
+    "order": [
+      {
+        "before": "その件につきましては、",
+        "pieces": [
+          "私の",
+          "一存では",
+          "決め",
+          "かねます"
+        ],
+        "after": "ので、上司と相談させてください。",
+        "star": 2,
+        "vi": "Về việc đó, tôi không thể tự mình quyết định nên xin cho phép tôi bàn với cấp trên.",
+        "en": "I'm unable to decide that matter on my own, so please let me consult my supervisor.",
+        "zh": "关于那件事，我个人无法决定，请允许我和上司商量一下。"
+      }
+    ]
+  },
+  {
+    "id": "g083",
+    "lesson": 107,
+    "pattern": "〜かねない",
+    "connection": "Vます形 + かねない",
+    "meaning": {
+      "vi": "có thể (dẫn đến điều xấu)",
+      "en": "could well ~; might (end badly)",
+      "zh": "很可能…；说不定会…"
+    },
+    "nuance": "Chỉ dùng khi lo ngại khả năng xảy ra kết quả xấu, tiêu cực; không dùng cho việc tốt (lúc đó dùng 〜かもしれない). Hình thức phủ định nhưng nghĩa là khẳng định khả năng; ngược với 〜かねる.",
+    "similar": [
+      "g082",
+      "g025"
+    ],
+    "examples": [
+      {
+        "ja": "スマホを見ながら運転すると、大きな事故を起こしかねない。",
+        "blank": "スマホを見ながら運転すると、大きな事故を起こし＿＿。",
+        "vi": "Vừa lái xe vừa xem điện thoại thì có thể gây ra tai nạn lớn.",
+        "en": "Driving while looking at your phone could well cause a serious accident.",
+        "zh": "边看手机边开车，很可能会引发大事故。"
+      },
+      {
+        "ja": "そんな言い方をしたら、相手を傷つけかねないよ。",
+        "blank": "そんな言い方をしたら、相手を傷つけ＿＿よ。",
+        "vi": "Nói kiểu đó thì có thể làm người ta tổn thương đấy.",
+        "en": "Talking like that might hurt the other person's feelings.",
+        "zh": "那样说话，说不定会伤到对方哦。"
+      },
+      {
+        "ja": "睡眠不足の状態が続くと、体調を崩しかねない。",
+        "blank": "睡眠不足の状態が続くと、体調を崩し＿＿。",
+        "vi": "Nếu cứ thiếu ngủ kéo dài thì có thể đổ bệnh.",
+        "en": "If you keep going without enough sleep, you could end up getting sick.",
+        "zh": "如果持续睡眠不足，很可能会弄坏身体。"
+      }
+    ],
+    "order": [
+      {
+        "before": "小さな",
+        "pieces": [
+          "ミスでも",
+          "放っておくと",
+          "大きな問題に",
+          "なりかねない"
+        ],
+        "after": "。",
+        "star": 2,
+        "vi": "Dù chỉ là lỗi nhỏ, nếu bỏ mặc thì có thể trở thành vấn đề lớn.",
+        "en": "Even a small mistake could turn into a big problem if left alone.",
+        "zh": "即使是小错误，放着不管也可能变成大问题。"
+      }
+    ]
+  },
+  {
+    "id": "g084",
+    "lesson": 107,
+    "pattern": "〜しだい",
+    "connection": "Vます形／する動詞のN + しだい",
+    "meaning": {
+      "vi": "ngay sau khi…",
+      "en": "as soon as",
+      "zh": "一…就…；…之后立即"
+    },
+    "nuance": "Trang trọng, hay dùng trong công việc; vế sau là hành động có ý chí của người nói hoặc yêu cầu (お知らせします、ご連絡ください). Không dùng để kể chuyện đã xảy ra trong quá khứ. Phân biệt: N＋しだいで (tùy vào) và Vた＋次第だ (lý do là vì).",
+    "similar": [
+      "g085",
+      "g086",
+      "g077"
+    ],
+    "examples": [
+      {
+        "ja": "詳しい日程が決まりしだい、メールでお知らせします。",
+        "blank": "詳しい日程が決まり＿＿、メールでお知らせします。",
+        "vi": "Ngay khi lịch trình chi tiết được quyết định, chúng tôi sẽ thông báo qua email.",
+        "en": "We'll let you know by email as soon as the detailed schedule is decided.",
+        "zh": "详细日程一确定，就会通过邮件通知您。"
+      },
+      {
+        "ja": "雨がやみしだい、出発しましょう。",
+        "blank": "雨がやみ＿＿、出発しましょう。",
+        "vi": "Mưa tạnh là chúng ta xuất phát ngay nhé.",
+        "en": "Let's set off as soon as the rain stops.",
+        "zh": "雨一停我们就出发吧。"
+      },
+      {
+        "ja": "ご注文の商品が入荷しだい、ご連絡いたします。",
+        "blank": "ご注文の商品が入荷＿＿、ご連絡いたします。",
+        "vi": "Ngay khi hàng quý khách đặt về kho, chúng tôi sẽ liên lạc.",
+        "en": "We'll contact you as soon as the item you ordered comes in.",
+        "zh": "您订购的商品一到货，我们就会联系您。"
+      }
+    ],
+    "order": [
+      {
+        "before": "部長が",
+        "pieces": [
+          "会議から",
+          "戻り",
+          "しだい",
+          "すぐに"
+        ],
+        "after": "報告いたします。",
+        "star": 1,
+        "vi": "Ngay khi trưởng phòng họp xong quay lại, tôi sẽ báo cáo ngay.",
+        "en": "As soon as the manager gets back from the meeting, I'll report to him right away.",
+        "zh": "部长一开完会回来，我就马上汇报。"
+      }
+    ]
+  },
+  {
+    "id": "g085",
+    "lesson": 107,
+    "pattern": "〜しだいで／しだいだ／しだいでは",
+    "connection": "N + しだいで／しだいだ／しだいでは",
+    "meaning": {
+      "vi": "tùy vào…, phụ thuộc vào…",
+      "en": "depending on; depends on",
+      "zh": "取决于…；要看…"
+    },
+    "nuance": "N quyết định kết quả. しだいでは = \"tùy theo N mà cũng có trường hợp…\" (khả năng đặc biệt). Đứng sau danh từ, khác với Vます＋しだい (ngay khi). 〜にかかっている nhấn mạnh hơn yếu tố then chốt.",
+    "similar": [
+      "g108",
+      "g018",
+      "g084"
+    ],
+    "examples": [
+      {
+        "ja": "同じ材料を使っても、作る人の腕しだいで味が全然違う。",
+        "blank": "同じ材料を使っても、作る人の腕＿＿味が全然違う。",
+        "vi": "Cùng nguyên liệu nhưng tùy tay nghề người nấu mà vị hoàn toàn khác.",
+        "en": "Even with the same ingredients, the taste is completely different depending on the cook's skill.",
+        "zh": "即使用同样的材料，味道也会因厨师的手艺而完全不同。"
+      },
+      {
+        "ja": "週末にキャンプに行くかどうかは、天気しだいだ。",
+        "blank": "週末にキャンプに行くかどうかは、天気＿＿。",
+        "vi": "Cuối tuần có đi cắm trại hay không là tùy thời tiết.",
+        "en": "Whether we go camping this weekend depends on the weather.",
+        "zh": "周末去不去露营，要看天气。"
+      },
+      {
+        "ja": "話し合いの結果しだいでは、計画を中止することもありうる。",
+        "blank": "話し合いの結果＿＿、計画を中止することもありうる。",
+        "vi": "Tùy kết quả thảo luận mà cũng có thể hủy kế hoạch.",
+        "en": "Depending on the outcome of the talks, the plan may even be called off.",
+        "zh": "根据商谈的结果，也有可能中止计划。"
+      }
+    ],
+    "order": [
+      {
+        "before": "この仕事は",
+        "pieces": [
+          "アイデア",
+          "しだいで",
+          "いくらでも",
+          "面白く"
+        ],
+        "after": "なる。",
+        "star": 2,
+        "vi": "Công việc này tùy ý tưởng mà có thể trở nên thú vị bao nhiêu cũng được.",
+        "en": "Depending on your ideas, this job can become as interesting as you like.",
+        "zh": "这份工作取决于创意，可以变得非常有趣。"
+      }
+    ]
+  },
+  {
+    "id": "g086",
+    "lesson": 107,
+    "pattern": "〜次第だ",
+    "connection": "V・Aい 普通形／Aな + な + 次第だ（多くは Vた + 次第です）",
+    "meaning": {
+      "vi": "vì vậy mà…, sự tình là…",
+      "en": "that is why ~; hence",
+      "zh": "因此…；（事情）就是这样"
+    },
+    "nuance": "Rất trang trọng, dùng trong thư từ, phát biểu kinh doanh để giải thích lý do/kinh nghiệm dẫn đến hành động của mình, thường ở cuối câu: 〜た次第です. Không nhầm với Vます＋しだい (ngay khi) và N＋しだいで (tùy vào).",
+    "similar": [
+      "g084",
+      "g085"
+    ],
+    "examples": [
+      {
+        "ja": "先日の説明が不十分だったため、改めて資料をお送りした次第です。",
+        "blank": "先日の説明が不十分だったため、改めて資料をお送りした＿＿。",
+        "vi": "Vì phần giải thích hôm trước chưa đầy đủ nên tôi gửi lại tài liệu.",
+        "en": "Since my explanation the other day was insufficient, I am sending you the materials again.",
+        "zh": "由于前几天的说明不够充分，所以重新给您发送资料。"
+      },
+      {
+        "ja": "御社の新しいサービスに大変興味を持ち、お問い合わせした次第です。",
+        "blank": "御社の新しいサービスに大変興味を持ち、お問い合わせした＿＿。",
+        "vi": "Tôi rất quan tâm đến dịch vụ mới của quý công ty nên đã liên hệ hỏi thông tin.",
+        "en": "I became very interested in your company's new service, which is why I am contacting you.",
+        "zh": "我对贵公司的新服务非常感兴趣，因此前来咨询。"
+      },
+      {
+        "ja": "担当者が急に体調を崩したため、私が代わりに参った次第です。",
+        "blank": "担当者が急に体調を崩したため、私が代わりに参った＿＿。",
+        "vi": "Do người phụ trách đột ngột không khỏe nên tôi đến thay.",
+        "en": "The person in charge suddenly fell ill, which is why I have come in their place.",
+        "zh": "由于负责人突然身体不适，所以由我代为前来。"
+      }
+    ],
+    "order": [
+      {
+        "before": "このたび、新しい",
+        "pieces": [
+          "事業を",
+          "始めることになり",
+          "ご挨拶に伺った",
+          "次第です"
+        ],
+        "after": "。",
+        "star": 2,
+        "vi": "Lần này chúng tôi bắt đầu một mảng kinh doanh mới nên đến chào hỏi quý vị.",
+        "en": "We are starting a new business, and that is why we have come to pay our respects.",
+        "zh": "此次我们开展了新的业务，因此特来拜访问候。"
+      }
+    ]
+  }
+]

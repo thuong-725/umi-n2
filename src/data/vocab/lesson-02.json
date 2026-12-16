@@ -1,0 +1,1784 @@
+[
+ {
+  "id": "w0080",
+  "lesson": 2,
+  "no": 80,
+  "word": "臨時",
+  "reading": "りんじ",
+  "hanViet": "LÂM THÌ",
+  "pos": "danh từ",
+  "group": "tien-bac",
+  "meaning": {
+   "vi": "tạm thời",
+   "en": "temporary, special",
+   "zh": "临时"
+  },
+  "example": {
+   "ja": "台風のため、今日は臨時休業します。",
+   "blank": "台風のため、今日は＿＿休業します。",
+   "vi": "Vì bão nên hôm nay cửa hàng tạm nghỉ.",
+   "en": "We are temporarily closed today due to the typhoon.",
+   "zh": "因为台风，今天临时停业。"
+  }
+ },
+ {
+  "id": "w0081",
+  "lesson": 2,
+  "no": 81,
+  "word": "費用",
+  "reading": "ひよう",
+  "hanViet": "PHÍ DỤNG",
+  "pos": "danh từ",
+  "group": "tien-bac",
+  "meaning": {
+   "vi": "chi phí, lệ phí",
+   "en": "cost, expenses",
+   "zh": "费用"
+  },
+  "example": {
+   "ja": "留学の費用はどのくらいかかりますか。",
+   "blank": "留学の＿＿はどのくらいかかりますか。",
+   "vi": "Chi phí du học khoảng bao nhiêu?",
+   "en": "How much does it cost to study abroad?",
+   "zh": "留学的费用大概需要多少？"
+  }
+ },
+ {
+  "id": "w0082",
+  "lesson": 2,
+  "no": 82,
+  "word": "定価",
+  "reading": "ていか",
+  "hanViet": "ĐỊNH GIÁ",
+  "pos": "danh từ",
+  "group": "tien-bac",
+  "meaning": {
+   "vi": "giá niêm yết",
+   "en": "list price, regular price",
+   "zh": "定价，原价"
+  },
+  "example": {
+   "ja": "このシャツは定価の半額で買えた。",
+   "blank": "このシャツは＿＿の半額で買えた。",
+   "vi": "Cái áo này mua được với nửa giá niêm yết.",
+   "en": "I was able to buy this shirt at half the regular price.",
+   "zh": "这件衬衫我以原价的一半买到了。"
+  }
+ },
+ {
+  "id": "w0083",
+  "lesson": 2,
+  "no": 83,
+  "word": "割引",
+  "reading": "わりびき",
+  "hanViet": "CÁT DẪN",
+  "pos": "danh từ・する",
+  "group": "tien-bac",
+  "meaning": {
+   "vi": "giảm giá",
+   "en": "discount",
+   "zh": "折扣，打折"
+  },
+  "example": {
+   "ja": "学生証を見せると、10％の割引があります。",
+   "blank": "学生証を見せると、10％の＿＿があります。",
+   "vi": "Xuất trình thẻ sinh viên sẽ được giảm 10%.",
+   "en": "If you show your student ID, you get a 10% discount.",
+   "zh": "出示学生证可以打九折。"
+  }
+ },
+ {
+  "id": "w0084",
+  "lesson": 2,
+  "no": 84,
+  "word": "おまけ",
+  "reading": "おまけ",
+  "hanViet": null,
+  "pos": "danh từ",
+  "group": "tien-bac",
+  "meaning": {
+   "vi": "quà khuyến mại, quà kèm theo",
+   "en": "freebie, bonus gift",
+   "zh": "赠品"
+  },
+  "example": {
+   "ja": "雑誌を買ったら、小さなバッグがおまけでついてきた。",
+   "blank": "雑誌を買ったら、小さなバッグが＿＿でついてきた。",
+   "vi": "Mua tạp chí thì được tặng kèm một cái túi nhỏ.",
+   "en": "When I bought the magazine, it came with a small bag as a free gift.",
+   "zh": "买了杂志，附送了一个小包作为赠品。"
+  }
+ },
+ {
+  "id": "w0085",
+  "lesson": 2,
+  "no": 85,
+  "word": "無料",
+  "reading": "むりょう",
+  "hanViet": "VÔ LIÊU",
+  "pos": "danh từ",
+  "group": "tien-bac",
+  "meaning": {
+   "vi": "miễn phí",
+   "en": "free of charge",
+   "zh": "免费"
+  },
+  "example": {
+   "ja": "6歳以下の子どもは入場無料です。",
+   "blank": "6歳以下の子どもは入場＿＿です。",
+   "vi": "Trẻ em từ 6 tuổi trở xuống được vào cửa miễn phí.",
+   "en": "Admission is free for children aged 6 and under.",
+   "zh": "6岁以下儿童免费入场。"
+  }
+ },
+ {
+  "id": "w0086",
+  "lesson": 2,
+  "no": 86,
+  "word": "現金",
+  "reading": "げんきん",
+  "hanViet": "HIỆN KIM",
+  "pos": "danh từ",
+  "group": "tien-bac",
+  "meaning": {
+   "vi": "tiền mặt",
+   "en": "cash",
+   "zh": "现金"
+  },
+  "example": {
+   "ja": "この店はカードが使えないので、現金で払ってください。",
+   "blank": "この店はカードが使えないので、＿＿で払ってください。",
+   "vi": "Quán này không dùng được thẻ, vui lòng trả tiền mặt.",
+   "en": "This shop doesn't accept cards, so please pay in cash.",
+   "zh": "这家店不能刷卡，请用现金支付。"
+  }
+ },
+ {
+  "id": "w0087",
+  "lesson": 2,
+  "no": 87,
+  "word": "合計",
+  "reading": "ごうけい",
+  "hanViet": "HỢP KẾ",
+  "pos": "danh từ・する",
+  "group": "tien-bac",
+  "meaning": {
+   "vi": "tổng cộng",
+   "en": "total, sum",
+   "zh": "合计，总计"
+  },
+  "example": {
+   "ja": "合計で3,500円になります。",
+   "blank": "＿＿で3,500円になります。",
+   "vi": "Tổng cộng là 3.500 yên.",
+   "en": "That comes to 3,500 yen in total.",
+   "zh": "一共是3500日元。"
+  }
+ },
+ {
+  "id": "w0088",
+  "lesson": 2,
+  "no": 88,
+  "word": "収入",
+  "reading": "しゅうにゅう",
+  "hanViet": "THU NHẬP",
+  "pos": "danh từ",
+  "group": "tien-bac",
+  "meaning": {
+   "vi": "thu nhập",
+   "en": "income",
+   "zh": "收入"
+  },
+  "example": {
+   "ja": "転職して、毎月の収入が前より増えた。",
+   "blank": "転職して、毎月の＿＿が前より増えた。",
+   "vi": "Chuyển việc xong, thu nhập hàng tháng tăng hơn trước.",
+   "en": "After changing jobs, my monthly income went up.",
+   "zh": "换了工作以后，每个月的收入比以前多了。"
+  }
+ },
+ {
+  "id": "w0089",
+  "lesson": 2,
+  "no": 89,
+  "word": "支出",
+  "reading": "ししゅつ",
+  "hanViet": "CHI XUẤT",
+  "pos": "danh từ・する",
+  "group": "tien-bac",
+  "meaning": {
+   "vi": "chi tiêu",
+   "en": "expenditure, spending",
+   "zh": "支出，开支"
+  },
+  "example": {
+   "ja": "毎月の支出を家計簿につけている。",
+   "blank": "毎月の＿＿を家計簿につけている。",
+   "vi": "Tôi ghi chi tiêu hàng tháng vào sổ thu chi.",
+   "en": "I record my monthly spending in a household account book.",
+   "zh": "我把每个月的开支记在家庭账本上。"
+  }
+ },
+ {
+  "id": "w0090",
+  "lesson": 2,
+  "no": 90,
+  "word": "予算",
+  "reading": "よさん",
+  "hanViet": "DƯ TOÁN",
+  "pos": "danh từ",
+  "group": "tien-bac",
+  "meaning": {
+   "vi": "ngân sách",
+   "en": "budget",
+   "zh": "预算"
+  },
+  "example": {
+   "ja": "旅行の予算は一人5万円ぐらいです。",
+   "blank": "旅行の＿＿は一人5万円ぐらいです。",
+   "vi": "Ngân sách chuyến đi khoảng 5 vạn yên một người.",
+   "en": "The budget for the trip is about 50,000 yen per person.",
+   "zh": "旅行的预算大约每人5万日元。"
+  }
+ },
+ {
+  "id": "w0091",
+  "lesson": 2,
+  "no": 91,
+  "word": "利益",
+  "reading": "りえき",
+  "hanViet": "LỢI ÍCH",
+  "pos": "danh từ",
+  "group": "tien-bac",
+  "meaning": {
+   "vi": "lợi nhuận, lợi ích",
+   "en": "profit, benefit",
+   "zh": "利润，利益"
+  },
+  "example": {
+   "ja": "新商品がよく売れて、会社の利益が上がった。",
+   "blank": "新商品がよく売れて、会社の＿＿が上がった。",
+   "vi": "Sản phẩm mới bán chạy nên lợi nhuận công ty tăng.",
+   "en": "The new product sold well, and the company's profits rose.",
+   "zh": "新产品卖得很好，公司的利润增加了。"
+  }
+ },
+ {
+  "id": "w0092",
+  "lesson": 2,
+  "no": 92,
+  "word": "赤字",
+  "reading": "あかじ",
+  "hanViet": "XÍCH TỰ",
+  "pos": "danh từ",
+  "group": "tien-bac",
+  "meaning": {
+   "vi": "lỗ, thâm hụt",
+   "en": "deficit, in the red",
+   "zh": "赤字，亏损"
+  },
+  "example": {
+   "ja": "今月は使いすぎて、家計が赤字になってしまった。",
+   "blank": "今月は使いすぎて、家計が＿＿になってしまった。",
+   "vi": "Tháng này tiêu quá tay nên chi tiêu gia đình bị thâm hụt.",
+   "en": "I spent too much this month, and our household budget went into the red.",
+   "zh": "这个月花得太多，家里的开支出现了赤字。"
+  }
+ },
+ {
+  "id": "w0093",
+  "lesson": 2,
+  "no": 93,
+  "word": "経費",
+  "reading": "けいひ",
+  "hanViet": "KINH PHÍ",
+  "pos": "danh từ",
+  "group": "tien-bac",
+  "meaning": {
+   "vi": "kinh phí",
+   "en": "expenses, business costs",
+   "zh": "经费"
+  },
+  "example": {
+   "ja": "出張の交通費は会社の経費で払える。",
+   "blank": "出張の交通費は会社の＿＿で払える。",
+   "vi": "Tiền đi lại khi công tác được trả bằng kinh phí công ty.",
+   "en": "Transportation costs for business trips can be paid as company expenses.",
+   "zh": "出差的交通费可以用公司经费报销。"
+  }
+ },
+ {
+  "id": "w0094",
+  "lesson": 2,
+  "no": 94,
+  "word": "勘定",
+  "reading": "かんじょう",
+  "hanViet": "KHÁM ĐỊNH",
+  "pos": "danh từ・する",
+  "group": "tien-bac",
+  "meaning": {
+   "vi": "thanh toán, tính tiền",
+   "en": "bill, check, paying the bill",
+   "zh": "结账，买单"
+  },
+  "example": {
+   "ja": "すみません、お勘定をお願いします。",
+   "blank": "すみません、お＿＿をお願いします。",
+   "vi": "Xin lỗi, cho tôi tính tiền.",
+   "en": "Excuse me, could I have the check, please?",
+   "zh": "不好意思，请结账。"
+  }
+ },
+ {
+  "id": "w0095",
+  "lesson": 2,
+  "no": 95,
+  "word": "弁償",
+  "reading": "べんしょう",
+  "hanViet": "BIỆN THƯỜNG",
+  "pos": "danh từ・する",
+  "group": "tien-bac",
+  "meaning": {
+   "vi": "bồi thường",
+   "en": "compensation, paying for damage",
+   "zh": "赔偿"
+  },
+  "example": {
+   "ja": "借りた本を汚してしまったので、弁償した。",
+   "blank": "借りた本を汚してしまったので、＿＿した。",
+   "vi": "Làm bẩn sách mượn nên tôi đã đền.",
+   "en": "I got the book I borrowed dirty, so I paid for it.",
+   "zh": "我把借来的书弄脏了，所以赔偿了。"
+  }
+ },
+ {
+  "id": "w0096",
+  "lesson": 2,
+  "no": 96,
+  "word": "請求",
+  "reading": "せいきゅう",
+  "hanViet": "THỈNH CẦU",
+  "pos": "danh từ・する",
+  "group": "tien-bac",
+  "meaning": {
+   "vi": "yêu cầu (thanh toán)",
+   "en": "billing, claim, demand for payment",
+   "zh": "请求（付款），索要"
+  },
+  "example": {
+   "ja": "今月の電話代の請求書が届いた。",
+   "blank": "今月の電話代の＿＿書が届いた。",
+   "vi": "Hóa đơn tiền điện thoại tháng này đã đến.",
+   "en": "This month's phone bill has arrived.",
+   "zh": "这个月的电话费账单到了。"
+  }
+ },
+ {
+  "id": "w0097",
+  "lesson": 2,
+  "no": 97,
+  "word": "景気",
+  "reading": "けいき",
+  "hanViet": "CẢNH KHÍ",
+  "pos": "danh từ",
+  "group": "tien-bac",
+  "meaning": {
+   "vi": "tình hình (thường nói về kinh tế)",
+   "en": "economic conditions, business climate",
+   "zh": "经济形势，景气"
+  },
+  "example": {
+   "ja": "景気が悪くて、なかなか仕事が見つからない。",
+   "blank": "＿＿が悪くて、なかなか仕事が見つからない。",
+   "vi": "Kinh tế khó khăn nên mãi không tìm được việc.",
+   "en": "The economy is bad, so it's hard to find a job.",
+   "zh": "经济不景气，怎么也找不到工作。"
+  }
+ },
+ {
+  "id": "w0098",
+  "lesson": 2,
+  "no": 98,
+  "word": "募金",
+  "reading": "ぼきん",
+  "hanViet": "MỘ KIM",
+  "pos": "danh từ・する",
+  "group": "tien-bac",
+  "meaning": {
+   "vi": "quyên góp, gây quỹ",
+   "en": "fundraising, donation drive",
+   "zh": "募捐，捐款"
+  },
+  "example": {
+   "ja": "災害にあった人たちのために募金をした。",
+   "blank": "災害にあった人たちのために＿＿をした。",
+   "vi": "Tôi đã quyên góp cho những người gặp thiên tai.",
+   "en": "I donated money for the people affected by the disaster.",
+   "zh": "我为受灾的人们捐了款。"
+  }
+ },
+ {
+  "id": "w0099",
+  "lesson": 2,
+  "no": 99,
+  "word": "募集",
+  "reading": "ぼしゅう",
+  "hanViet": "MỘ TẬP",
+  "pos": "danh từ・する",
+  "group": "tien-bac",
+  "meaning": {
+   "vi": "tuyển dụng",
+   "en": "recruitment, call for applicants",
+   "zh": "招募，招聘"
+  },
+  "example": {
+   "ja": "アルバイト募集のポスターを見て、応募した。",
+   "blank": "アルバイト＿＿のポスターを見て、応募した。",
+   "vi": "Thấy tờ tuyển làm thêm nên tôi đã ứng tuyển.",
+   "en": "I saw a poster recruiting part-timers and applied.",
+   "zh": "我看到招聘兼职的海报，就去应聘了。"
+  }
+ },
+ {
+  "id": "w0100",
+  "lesson": 2,
+  "no": 100,
+  "word": "価値",
+  "reading": "かち",
+  "hanViet": "GIÁ TRỊ",
+  "pos": "danh từ",
+  "group": "tien-bac",
+  "meaning": {
+   "vi": "giá trị",
+   "en": "value, worth",
+   "zh": "价值"
+  },
+  "example": {
+   "ja": "この古い時計には100万円の価値がある。",
+   "blank": "この古い時計には100万円の＿＿がある。",
+   "vi": "Chiếc đồng hồ cổ này có giá trị 1 triệu yên.",
+   "en": "This old watch is worth one million yen.",
+   "zh": "这块旧手表价值100万日元。"
+  }
+ },
+ {
+  "id": "w0101",
+  "lesson": 2,
+  "no": 101,
+  "word": "好む",
+  "reading": "このむ",
+  "hanViet": "HẢO",
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "thích",
+   "en": "to like, to prefer",
+   "zh": "喜欢，喜好"
+  },
+  "example": {
+   "ja": "若い人は甘い飲み物を好む傾向がある。",
+   "blank": "若い人は甘い飲み物を＿＿傾向がある。",
+   "vi": "Người trẻ có xu hướng thích đồ uống ngọt.",
+   "en": "Young people tend to prefer sweet drinks.",
+   "zh": "年轻人倾向于喜欢甜饮料。"
+  }
+ },
+ {
+  "id": "w0102",
+  "lesson": 2,
+  "no": 102,
+  "word": "嫌う",
+  "reading": "きらう",
+  "hanViet": "HIỀM",
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "ghét",
+   "en": "to dislike, to hate",
+   "zh": "讨厌，厌恶"
+  },
+  "example": {
+   "ja": "うちの猫は水をとても嫌う。",
+   "blank": "うちの猫は水をとても＿＿。",
+   "vi": "Con mèo nhà tôi rất ghét nước.",
+   "en": "Our cat really hates water.",
+   "zh": "我家的猫非常讨厌水。"
+  }
+ },
+ {
+  "id": "w0103",
+  "lesson": 2,
+  "no": 103,
+  "word": "願う",
+  "reading": "ねがう",
+  "hanViet": "NGUYỆN",
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "ước, mong, yêu cầu",
+   "en": "to wish, to hope, to request",
+   "zh": "祈愿，希望，请求"
+  },
+  "example": {
+   "ja": "お正月に、家族の幸せを願う。",
+   "blank": "お正月に、家族の幸せを＿＿。",
+   "vi": "Ngày Tết, tôi cầu mong gia đình hạnh phúc.",
+   "en": "At New Year, I pray for my family's happiness.",
+   "zh": "新年时，我祈愿家人幸福。"
+  }
+ },
+ {
+  "id": "w0104",
+  "lesson": 2,
+  "no": 104,
+  "word": "甘える",
+  "reading": "あまえる",
+  "hanViet": "CAM",
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "nũng nịu",
+   "en": "to act spoiled, to depend on",
+   "zh": "撒娇，依赖"
+  },
+  "example": {
+   "ja": "末っ子は、いつも母親に甘える。",
+   "blank": "末っ子は、いつも母親に＿＿。",
+   "vi": "Đứa út lúc nào cũng làm nũng mẹ.",
+   "en": "The youngest child always acts like a baby with his mother.",
+   "zh": "最小的孩子总是向妈妈撒娇。"
+  }
+ },
+ {
+  "id": "w0105",
+  "lesson": 2,
+  "no": 105,
+  "word": "かわいがる",
+  "reading": "かわいがる",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "yêu chiều, cưng chiều",
+   "en": "to dote on, to pamper",
+   "zh": "疼爱，宠爱"
+  },
+  "example": {
+   "ja": "祖母は孫をとてもかわいがる。",
+   "blank": "祖母は孫をとても＿＿。",
+   "vi": "Bà rất cưng chiều cháu.",
+   "en": "My grandmother dotes on her grandchildren.",
+   "zh": "奶奶非常疼爱孙子。"
+  }
+ },
+ {
+  "id": "w0106",
+  "lesson": 2,
+  "no": 106,
+  "word": "気付く",
+  "reading": "きづく",
+  "hanViet": "KHÍ PHÓ",
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "nhận ra, chú ý đến",
+   "en": "to notice, to realize",
+   "zh": "注意到，察觉"
+  },
+  "example": {
+   "ja": "自分の間違いに気付くのが遅すぎた。",
+   "blank": "自分の間違いに＿＿のが遅すぎた。",
+   "vi": "Tôi nhận ra lỗi của mình quá muộn.",
+   "en": "I realized my mistake far too late.",
+   "zh": "我察觉到自己的错误太晚了。"
+  }
+ },
+ {
+  "id": "w0107",
+  "lesson": 2,
+  "no": 107,
+  "word": "疑う",
+  "reading": "うたがう",
+  "hanViet": "NGHI",
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "nghi ngờ",
+   "en": "to doubt, to suspect",
+   "zh": "怀疑"
+  },
+  "example": {
+   "ja": "証拠もないのに、人を疑うのはよくない。",
+   "blank": "証拠もないのに、人を＿＿のはよくない。",
+   "vi": "Không có bằng chứng mà nghi ngờ người khác là không tốt.",
+   "en": "It's not right to suspect people when you have no evidence.",
+   "zh": "没有证据就怀疑别人是不好的。"
+  }
+ },
+ {
+  "id": "w0108",
+  "lesson": 2,
+  "no": 108,
+  "word": "苦しむ",
+  "reading": "くるしむ",
+  "hanViet": "KHỔ",
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "khổ sở",
+   "en": "to suffer",
+   "zh": "受苦，苦于"
+  },
+  "example": {
+   "ja": "毎年この季節は、多くの人が花粉症に苦しむ。",
+   "blank": "毎年この季節は、多くの人が花粉症に＿＿。",
+   "vi": "Mùa này năm nào cũng nhiều người khổ sở vì dị ứng phấn hoa.",
+   "en": "Every year at this time, many people suffer from hay fever.",
+   "zh": "每年这个季节，很多人饱受花粉症之苦。"
+  }
+ },
+ {
+  "id": "w0109",
+  "lesson": 2,
+  "no": 109,
+  "word": "悲しむ",
+  "reading": "かなしむ",
+  "hanViet": "BI",
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "buồn",
+   "en": "to grieve, to be sad",
+   "zh": "悲伤，难过"
+  },
+  "example": {
+   "ja": "ペットが死んで悲しむのは当然のことだ。",
+   "blank": "ペットが死んで＿＿のは当然のことだ。",
+   "vi": "Thú cưng chết thì buồn là chuyện đương nhiên.",
+   "en": "It's only natural to grieve when your pet dies.",
+   "zh": "宠物死了会感到悲伤是理所当然的。"
+  }
+ },
+ {
+  "id": "w0110",
+  "lesson": 2,
+  "no": 110,
+  "word": "がっかりする",
+  "reading": "がっかりする",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "thất vọng, chán nản",
+   "en": "to be disappointed",
+   "zh": "失望，泄气"
+  },
+  "example": {
+   "ja": "一回失敗したぐらいで、そんなにがっかりするな。",
+   "blank": "一回失敗したぐらいで、そんなに＿＿な。",
+   "vi": "Mới thất bại một lần thôi, đừng thất vọng thế.",
+   "en": "Don't get so discouraged over failing just once.",
+   "zh": "只失败了一次而已，别那么灰心。"
+  }
+ },
+ {
+  "id": "w0111",
+  "lesson": 2,
+  "no": 111,
+  "word": "励ます",
+  "reading": "はげます",
+  "hanViet": "LỆ",
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "động viên, khích lệ",
+   "en": "to encourage, to cheer up",
+   "zh": "鼓励，激励"
+  },
+  "example": {
+   "ja": "試験に落ちた友だちを励ますために、手紙を書いた。",
+   "blank": "試験に落ちた友だちを＿＿ために、手紙を書いた。",
+   "vi": "Tôi viết thư để động viên người bạn thi trượt.",
+   "en": "I wrote a letter to encourage my friend who failed the exam.",
+   "zh": "为了鼓励考试落榜的朋友，我写了一封信。"
+  }
+ },
+ {
+  "id": "w0112",
+  "lesson": 2,
+  "no": 112,
+  "word": "うなずく",
+  "reading": "うなずく",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "gật đầu, đồng ý",
+   "en": "to nod",
+   "zh": "点头"
+  },
+  "example": {
+   "ja": "「わかった？」と聞くと、子どもは黙ってうなずく。",
+   "blank": "「わかった？」と聞くと、子どもは黙って＿＿。",
+   "vi": "Hỏi “hiểu chưa?” thì đứa bé im lặng gật đầu.",
+   "en": "When I ask \"Got it?\", the child nods silently.",
+   "zh": "我问“明白了吗？”，孩子默默地点点头。"
+  }
+ },
+ {
+  "id": "w0113",
+  "lesson": 2,
+  "no": 113,
+  "word": "張り切る",
+  "reading": "はりきる",
+  "hanViet": "TRƯƠNG THIẾT",
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "hăng hái, cố gắng",
+   "en": "to be full of energy, to be eager",
+   "zh": "干劲十足，鼓足干劲"
+  },
+  "example": {
+   "ja": "今日から新しいプロジェクトだ。よし、張り切るぞ！",
+   "blank": "今日から新しいプロジェクトだ。よし、＿＿ぞ！",
+   "vi": "Hôm nay bắt đầu dự án mới. Được, hăng hái lên nào!",
+   "en": "A new project starts today. All right, let's give it our all!",
+   "zh": "今天开始新项目了。好，加油干吧！"
+  }
+ },
+ {
+  "id": "w0114",
+  "lesson": 2,
+  "no": 114,
+  "word": "威張る",
+  "reading": "いばる",
+  "hanViet": "UY TRƯƠNG",
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "kiêu ngạo, ba hoa khoác lác",
+   "en": "to act big, to be bossy",
+   "zh": "摆架子，逞威风"
+  },
+  "example": {
+   "ja": "部長になったからといって、部下に威張るのはよくない。",
+   "blank": "部長になったからといって、部下に＿＿のはよくない。",
+   "vi": "Lên trưởng phòng rồi cũng không nên lên mặt với cấp dưới.",
+   "en": "Just because you've become a department manager doesn't mean you should boss your subordinates around.",
+   "zh": "虽说当上了部长，也不该对下属摆架子。"
+  }
+ },
+ {
+  "id": "w0115",
+  "lesson": 2,
+  "no": 115,
+  "word": "怒鳴る",
+  "reading": "どなる",
+  "hanViet": "NỘ MINH",
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "quát mắng, phát cáu",
+   "en": "to shout, to yell at",
+   "zh": "大声斥责，怒吼"
+  },
+  "example": {
+   "ja": "電車の中で大声で怒鳴る人がいて、怖かった。",
+   "blank": "電車の中で大声で＿＿人がいて、怖かった。",
+   "vi": "Trên tàu có người quát ầm lên, sợ thật.",
+   "en": "There was someone yelling loudly on the train, and it was scary.",
+   "zh": "电车里有人大声怒吼，好可怕。"
+  }
+ },
+ {
+  "id": "w0116",
+  "lesson": 2,
+  "no": 116,
+  "word": "暴れる",
+  "reading": "あばれる",
+  "hanViet": "BẠO",
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "nổi giận, quậy phá, làm ầm ĩ",
+   "en": "to act violently, to go on a rampage",
+   "zh": "胡闹，闹事"
+  },
+  "example": {
+   "ja": "酔った客が店の中で暴れるので、警察を呼んだ。",
+   "blank": "酔った客が店の中で＿＿ので、警察を呼んだ。",
+   "vi": "Khách say quậy phá trong quán nên phải gọi cảnh sát.",
+   "en": "A drunk customer was going wild in the shop, so we called the police.",
+   "zh": "喝醉的客人在店里闹事，所以报了警。"
+  }
+ },
+ {
+  "id": "w0117",
+  "lesson": 2,
+  "no": 117,
+  "word": "しゃがむ",
+  "reading": "しゃがむ",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "ngồi xổm",
+   "en": "to squat, to crouch",
+   "zh": "蹲下"
+  },
+  "example": {
+   "ja": "足が疲れたので、道の端にしゃがむ。",
+   "blank": "足が疲れたので、道の端に＿＿。",
+   "vi": "Mỏi chân quá nên tôi ngồi xổm bên lề đường.",
+   "en": "My legs are tired, so I squat down at the side of the road.",
+   "zh": "腿累了，就在路边蹲下来。"
+  }
+ },
+ {
+  "id": "w0118",
+  "lesson": 2,
+  "no": 118,
+  "word": "どく",
+  "reading": "どく",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "tránh ra",
+   "en": "to get out of the way",
+   "zh": "让开，躲开"
+  },
+  "example": {
+   "ja": "車が来たので、急いで道の真ん中からどく。",
+   "blank": "車が来たので、急いで道の真ん中から＿＿。",
+   "vi": "Xe tới nên tôi vội tránh khỏi giữa đường.",
+   "en": "A car was coming, so I hurriedly got out of the middle of the road.",
+   "zh": "车来了，我赶紧从路中间让开。"
+  }
+ },
+ {
+  "id": "w0119",
+  "lesson": 2,
+  "no": 119,
+  "word": "どける",
+  "reading": "どける",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "dịch chuyển, dẹp ra",
+   "en": "to move aside, to remove",
+   "zh": "挪开，移开"
+  },
+  "example": {
+   "ja": "机の上の本をどけると、下から鍵が出てきた。",
+   "blank": "机の上の本を＿＿と、下から鍵が出てきた。",
+   "vi": "Dẹp chồng sách trên bàn ra thì thấy chìa khóa bên dưới.",
+   "en": "When I moved the books off the desk, I found the key underneath.",
+   "zh": "把桌上的书挪开，下面露出了钥匙。"
+  }
+ },
+ {
+  "id": "w0120",
+  "lesson": 2,
+  "no": 120,
+  "word": "かぶる",
+  "reading": "かぶる",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "đội (mũ…)",
+   "en": "to put on (a hat), to wear",
+   "zh": "戴（帽子）"
+  },
+  "example": {
+   "ja": "日差しが強いから、帽子をかぶるほうがいいよ。",
+   "blank": "日差しが強いから、帽子を＿＿ほうがいいよ。",
+   "vi": "Nắng gắt lắm, nên đội mũ vào.",
+   "en": "The sun is strong, so you'd better wear a hat.",
+   "zh": "阳光很强，最好戴上帽子。"
+  }
+ },
+ {
+  "id": "w0121",
+  "lesson": 2,
+  "no": 121,
+  "word": "かぶせる",
+  "reading": "かぶせる",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "phủ lên, trùm lên, đậy",
+   "en": "to cover, to put over",
+   "zh": "盖上，罩上"
+  },
+  "example": {
+   "ja": "寝ている子どもに毛布をかぶせる。",
+   "blank": "寝ている子どもに毛布を＿＿。",
+   "vi": "Đắp chăn lên cho đứa trẻ đang ngủ.",
+   "en": "I put a blanket over the sleeping child.",
+   "zh": "给正在睡觉的孩子盖上毛毯。"
+  }
+ },
+ {
+  "id": "w0122",
+  "lesson": 2,
+  "no": 122,
+  "word": "かじる",
+  "reading": "かじる",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "gặm, cắn",
+   "en": "to gnaw, to bite",
+   "zh": "啃，咬"
+  },
+  "example": {
+   "ja": "うちの犬は靴をかじるので困っている。",
+   "blank": "うちの犬は靴を＿＿ので困っている。",
+   "vi": "Con chó nhà tôi hay gặm giày, phiền ghê.",
+   "en": "Our dog chews on shoes, which is a problem.",
+   "zh": "我家的狗老是啃鞋子，真伤脑筋。"
+  }
+ },
+ {
+  "id": "w0123",
+  "lesson": 2,
+  "no": 123,
+  "word": "撃つ",
+  "reading": "うつ",
+  "hanViet": "KÍCH",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "bắn",
+   "en": "to shoot, to fire",
+   "zh": "射击，开枪"
+  },
+  "example": {
+   "ja": "映画の最後に、主人公が銃を撃つシーンがある。",
+   "blank": "映画の最後に、主人公が銃を＿＿シーンがある。",
+   "vi": "Cuối phim có cảnh nhân vật chính bắn súng.",
+   "en": "At the end of the movie, there's a scene where the hero fires a gun.",
+   "zh": "电影最后有一个主人公开枪的场面。"
+  }
+ },
+ {
+  "id": "w0124",
+  "lesson": 2,
+  "no": 124,
+  "word": "漕ぐ",
+  "reading": "こぐ",
+  "hanViet": "TÀO",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "đạp (xe), chèo",
+   "en": "to pedal, to row",
+   "zh": "蹬（自行车），划（船）"
+  },
+  "example": {
+   "ja": "自転車を漕ぐのは、いい運動になる。",
+   "blank": "自転車を＿＿のは、いい運動になる。",
+   "vi": "Đạp xe là một cách vận động tốt.",
+   "en": "Riding a bicycle is good exercise.",
+   "zh": "骑自行车是很好的运动。"
+  }
+ },
+ {
+  "id": "w0125",
+  "lesson": 2,
+  "no": 125,
+  "word": "敷く",
+  "reading": "しく",
+  "hanViet": "PHU",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "trải (thảm), lát",
+   "en": "to spread, to lay out",
+   "zh": "铺"
+  },
+  "example": {
+   "ja": "床にカーペットを敷くと、部屋が暖かくなる。",
+   "blank": "床にカーペットを＿＿と、部屋が暖かくなる。",
+   "vi": "Trải thảm xuống sàn thì phòng ấm hơn.",
+   "en": "Laying a carpet on the floor makes the room warmer.",
+   "zh": "在地板上铺上地毯，房间就会变暖和。"
+  }
+ },
+ {
+  "id": "w0126",
+  "lesson": 2,
+  "no": 126,
+  "word": "つぐ",
+  "reading": "つぐ",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "rót",
+   "en": "to pour",
+   "zh": "倒（酒、水等），斟"
+  },
+  "example": {
+   "ja": "お客さんのグラスにビールをつぐ。",
+   "blank": "お客さんのグラスにビールを＿＿。",
+   "vi": "Rót bia vào ly cho khách.",
+   "en": "I pour beer into the guests' glasses.",
+   "zh": "给客人的杯子里倒啤酒。"
+  }
+ },
+ {
+  "id": "w0127",
+  "lesson": 2,
+  "no": 127,
+  "word": "配る",
+  "reading": "くばる",
+  "hanViet": "PHỐI",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "phân phát",
+   "en": "to hand out, to distribute",
+   "zh": "分发，发"
+  },
+  "example": {
+   "ja": "駅前でティッシュを配るアルバイトをした。",
+   "blank": "駅前でティッシュを＿＿アルバイトをした。",
+   "vi": "Tôi làm thêm phát khăn giấy trước ga.",
+   "en": "I had a part-time job handing out tissues in front of the station.",
+   "zh": "我做过在车站前发纸巾的兼职。"
+  }
+ },
+ {
+  "id": "w0128",
+  "lesson": 2,
+  "no": 128,
+  "word": "放る",
+  "reading": "ほうる",
+  "hanViet": "PHÓNG",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "ném, bỏ mặc",
+   "en": "to throw, to toss, to leave neglected",
+   "zh": "扔，抛，丢下不管"
+  },
+  "example": {
+   "ja": "脱いだ服をそのへんに放るな。",
+   "blank": "脱いだ服をそのへんに＿＿な。",
+   "vi": "Đừng có quăng quần áo cởi ra lung tung.",
+   "en": "Don't just toss the clothes you take off anywhere.",
+   "zh": "脱下的衣服别乱扔。"
+  }
+ },
+ {
+  "id": "w0129",
+  "lesson": 2,
+  "no": 129,
+  "word": "掘る",
+  "reading": "ほる",
+  "hanViet": "QUẬT",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "đào, khai quật",
+   "en": "to dig",
+   "zh": "挖，挖掘"
+  },
+  "example": {
+   "ja": "うちの犬は庭に穴を掘るのが好きだ。",
+   "blank": "うちの犬は庭に穴を＿＿のが好きだ。",
+   "vi": "Con chó nhà tôi thích đào lỗ ngoài vườn.",
+   "en": "Our dog loves digging holes in the garden.",
+   "zh": "我家的狗喜欢在院子里挖洞。"
+  }
+ },
+ {
+  "id": "w0130",
+  "lesson": 2,
+  "no": 130,
+  "word": "まく",
+  "reading": "まく",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "rắc, rải, gieo",
+   "en": "to sow, to scatter, to sprinkle",
+   "zh": "撒，播种"
+  },
+  "example": {
+   "ja": "春になったら、庭に花の種をまく。",
+   "blank": "春になったら、庭に花の種を＿＿。",
+   "vi": "Sang xuân, tôi gieo hạt hoa ngoài vườn.",
+   "en": "When spring comes, I sow flower seeds in the garden.",
+   "zh": "到了春天，我在院子里播下花种。"
+  }
+ },
+ {
+  "id": "w0131",
+  "lesson": 2,
+  "no": 131,
+  "word": "計る",
+  "reading": "はかる",
+  "hanViet": "KẾ",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "đo (thời gian), đếm",
+   "en": "to measure, to time",
+   "zh": "测量，计时"
+  },
+  "example": {
+   "ja": "ストップウォッチで100メートル走の時間を計る。",
+   "blank": "ストップウォッチで100メートル走の時間を＿＿。",
+   "vi": "Bấm giờ chạy 100 mét bằng đồng hồ bấm giây.",
+   "en": "I time the 100-meter dash with a stopwatch.",
+   "zh": "用秒表计时100米跑。"
+  }
+ },
+ {
+  "id": "w0132",
+  "lesson": 2,
+  "no": 132,
+  "word": "占う",
+  "reading": "うらなう",
+  "hanViet": "CHIÊM",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "bói, dự đoán",
+   "en": "to tell fortunes, to divine",
+   "zh": "占卜，算命"
+  },
+  "example": {
+   "ja": "カードで今日の運勢を占うのが趣味だ。",
+   "blank": "カードで今日の運勢を＿＿のが趣味だ。",
+   "vi": "Sở thích của tôi là bói vận may hôm nay bằng bài.",
+   "en": "My hobby is telling today's fortune with cards.",
+   "zh": "我的爱好是用纸牌占卜今天的运势。"
+  }
+ },
+ {
+  "id": "w0133",
+  "lesson": 2,
+  "no": 133,
+  "word": "引っ張る",
+  "reading": "ひっぱる",
+  "hanViet": "DẪN TRƯƠNG",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "kéo, lôi kéo",
+   "en": "to pull, to drag",
+   "zh": "拉，拽"
+  },
+  "example": {
+   "ja": "子どもが「早く！」と母親の手を引っ張る。",
+   "blank": "子どもが「早く！」と母親の手を＿＿。",
+   "vi": "Đứa bé kéo tay mẹ: “Nhanh lên!”",
+   "en": "The child pulls her mother's hand, saying \"Hurry up!\"",
+   "zh": "孩子拉着妈妈的手说：“快点！”"
+  }
+ },
+ {
+  "id": "w0134",
+  "lesson": 2,
+  "no": 134,
+  "word": "突く",
+  "reading": "つく",
+  "hanViet": "ĐỘT",
+  "pos": "động từ",
+  "group": "di-chuyen-co-the",
+  "meaning": {
+   "vi": "chọc, chống (cằm, tay…)",
+   "en": "to poke, to prop (one's elbow)",
+   "zh": "戳，支（肘、手）"
+  },
+  "example": {
+   "ja": "食事中にテーブルにひじを突くのは、マナーが悪い。",
+   "blank": "食事中にテーブルにひじを＿＿のは、マナーが悪い。",
+   "vi": "Chống khuỷu tay lên bàn khi ăn là bất lịch sự.",
+   "en": "Resting your elbows on the table while eating is bad manners.",
+   "zh": "吃饭时把胳膊肘支在桌子上是没礼貌的。"
+  }
+ },
+ {
+  "id": "w0135",
+  "lesson": 2,
+  "no": 135,
+  "word": "突き当たる",
+  "reading": "つきあたる",
+  "hanViet": "ĐỘT ĐƯƠNG",
+  "pos": "động từ",
+  "group": "di-chuyen-co-the",
+  "meaning": {
+   "vi": "đi đến cuối đường, đối mặt với",
+   "en": "to come to the end of (a road), to run into",
+   "zh": "走到尽头，碰到"
+  },
+  "example": {
+   "ja": "この道をまっすぐ行くと、大きな公園に突き当たる。",
+   "blank": "この道をまっすぐ行くと、大きな公園に＿＿。",
+   "vi": "Đi thẳng đường này sẽ tới cuối là một công viên lớn.",
+   "en": "If you go straight along this road, you'll come to a big park at the end.",
+   "zh": "沿着这条路一直走，尽头是一个大公园。"
+  }
+ },
+ {
+  "id": "w0136",
+  "lesson": 2,
+  "no": 136,
+  "word": "立ち止まる",
+  "reading": "たちどまる",
+  "hanViet": "LẬP CHỈ",
+  "pos": "động từ",
+  "group": "di-chuyen-co-the",
+  "meaning": {
+   "vi": "dừng lại",
+   "en": "to stop (walking), to stand still",
+   "zh": "停下脚步，站住"
+  },
+  "example": {
+   "ja": "きれいな桜を見て、思わず立ち止まる人が多い。",
+   "blank": "きれいな桜を見て、思わず＿＿人が多い。",
+   "vi": "Thấy hoa anh đào đẹp, nhiều người bất giác dừng chân.",
+   "en": "Many people stop in their tracks when they see the beautiful cherry blossoms.",
+   "zh": "看到美丽的樱花，很多人不由得停下脚步。"
+  }
+ },
+ {
+  "id": "w0137",
+  "lesson": 2,
+  "no": 137,
+  "word": "近寄る",
+  "reading": "ちかよる",
+  "hanViet": "CẬN KÍ",
+  "pos": "động từ",
+  "group": "di-chuyen-co-the",
+  "meaning": {
+   "vi": "tiếp cận, tới gần",
+   "en": "to approach, to go near",
+   "zh": "靠近，接近"
+  },
+  "example": {
+   "ja": "危ないから、工事現場に近寄るな。",
+   "blank": "危ないから、工事現場に＿＿な。",
+   "vi": "Nguy hiểm, đừng lại gần công trường.",
+   "en": "It's dangerous, so stay away from the construction site.",
+   "zh": "很危险，不要靠近施工现场。"
+  }
+ },
+ {
+  "id": "w0138",
+  "lesson": 2,
+  "no": 138,
+  "word": "横切る",
+  "reading": "よこぎる",
+  "hanViet": "HOÀNH THIẾT",
+  "pos": "động từ",
+  "group": "di-chuyen-co-the",
+  "meaning": {
+   "vi": "băng ngang qua",
+   "en": "to cross, to cut across",
+   "zh": "横穿，穿过"
+  },
+  "example": {
+   "ja": "黒い猫が目の前で道を横切るのを見た。",
+   "blank": "黒い猫が目の前で道を＿＿のを見た。",
+   "vi": "Tôi thấy con mèo đen băng ngang đường trước mặt.",
+   "en": "I saw a black cat cross the road right in front of me.",
+   "zh": "我看见一只黑猫从我眼前横穿马路。"
+  }
+ },
+ {
+  "id": "w0139",
+  "lesson": 2,
+  "no": 139,
+  "word": "転ぶ",
+  "reading": "ころぶ",
+  "hanViet": "CHUYỂN",
+  "pos": "động từ",
+  "group": "di-chuyen-co-the",
+  "meaning": {
+   "vi": "ngã",
+   "en": "to fall down, to trip",
+   "zh": "摔倒，跌倒"
+  },
+  "example": {
+   "ja": "雪の日は道が滑りやすくて、転ぶ人が多い。",
+   "blank": "雪の日は道が滑りやすくて、＿＿人が多い。",
+   "vi": "Ngày tuyết rơi đường trơn nên nhiều người bị ngã.",
+   "en": "On snowy days the roads are slippery, and many people fall.",
+   "zh": "下雪天路很滑，很多人摔倒。"
+  }
+ },
+ {
+  "id": "w0140",
+  "lesson": 2,
+  "no": 140,
+  "word": "つまずく",
+  "reading": "つまずく",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "di-chuyen-co-the",
+  "meaning": {
+   "vi": "vấp, vướng",
+   "en": "to stumble, to trip",
+   "zh": "绊倒，绊"
+  },
+  "example": {
+   "ja": "暗い階段で段差につまずくと危ない。",
+   "blank": "暗い階段で段差に＿＿と危ない。",
+   "vi": "Vấp bậc trên cầu thang tối là nguy hiểm.",
+   "en": "It's dangerous to trip over a step on a dark staircase.",
+   "zh": "在昏暗的楼梯上被台阶绊倒很危险。"
+  }
+ },
+ {
+  "id": "w0141",
+  "lesson": 2,
+  "no": 141,
+  "word": "ひく",
+  "reading": "ひく",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "di-chuyen-co-the",
+  "meaning": {
+   "vi": "chèn, cán qua, tông phải",
+   "en": "to run over, to hit (with a vehicle)",
+   "zh": "（车）轧，撞"
+  },
+  "example": {
+   "ja": "雨の夜は、車が歩行者をひく事故が多い。",
+   "blank": "雨の夜は、車が歩行者を＿＿事故が多い。",
+   "vi": "Đêm mưa hay có tai nạn xe tông phải người đi bộ.",
+   "en": "On rainy nights there are many accidents where cars hit pedestrians.",
+   "zh": "下雨的夜晚，汽车撞到行人的事故很多。"
+  }
+ },
+ {
+  "id": "w0142",
+  "lesson": 2,
+  "no": 142,
+  "word": "おぼれる",
+  "reading": "おぼれる",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "di-chuyen-co-the",
+  "meaning": {
+   "vi": "chìm, đuối nước",
+   "en": "to drown, to nearly drown",
+   "zh": "溺水"
+  },
+  "example": {
+   "ja": "夏になると、子どもが川でおぼれる事故が増える。",
+   "blank": "夏になると、子どもが川で＿＿事故が増える。",
+   "vi": "Vào hè, tai nạn trẻ em đuối nước ở sông tăng lên.",
+   "en": "In summer, accidents of children drowning in rivers increase.",
+   "zh": "一到夏天，孩子在河里溺水的事故就会增多。"
+  }
+ },
+ {
+  "id": "w0143",
+  "lesson": 2,
+  "no": 143,
+  "word": "痛む",
+  "reading": "いたむ",
+  "hanViet": "THỐNG",
+  "pos": "động từ",
+  "group": "di-chuyen-co-the",
+  "meaning": {
+   "vi": "đau",
+   "en": "to hurt, to ache",
+   "zh": "疼，疼痛"
+  },
+  "example": {
+   "ja": "雨の日になると、昔けがをした膝が痛む。",
+   "blank": "雨の日になると、昔けがをした膝が＿＿。",
+   "vi": "Cứ trời mưa là đầu gối từng bị thương lại đau.",
+   "en": "Whenever it rains, the knee I injured long ago starts to ache.",
+   "zh": "一到下雨天，以前受过伤的膝盖就会疼。"
+  }
+ },
+ {
+  "id": "w0144",
+  "lesson": 2,
+  "no": 144,
+  "word": "かかる",
+  "reading": "かかる",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "di-chuyen-co-the",
+  "meaning": {
+   "vi": "mắc bệnh, lây bệnh",
+   "en": "to catch (an illness)",
+   "zh": "患（病），得（病）"
+  },
+  "example": {
+   "ja": "冬はインフルエンザにかかる人が多い。",
+   "blank": "冬はインフルエンザに＿＿人が多い。",
+   "vi": "Mùa đông nhiều người mắc cúm.",
+   "en": "In winter, many people catch the flu.",
+   "zh": "冬天很多人得流感。"
+  }
+ },
+ {
+  "id": "w0145",
+  "lesson": 2,
+  "no": 145,
+  "word": "酔う",
+  "reading": "よう",
+  "hanViet": "TÚY",
+  "pos": "động từ",
+  "group": "di-chuyen-co-the",
+  "meaning": {
+   "vi": "say",
+   "en": "to get drunk, to get sick (motion)",
+   "zh": "醉，晕（车、船）"
+  },
+  "example": {
+   "ja": "お酒に弱いので、ビール一杯ですぐ酔う。",
+   "blank": "お酒に弱いので、ビール一杯ですぐ＿＿。",
+   "vi": "Tôi uống kém nên một cốc bia là say ngay.",
+   "en": "I can't hold my liquor, so I get drunk on just one glass of beer.",
+   "zh": "我酒量不好，一杯啤酒就醉了。"
+  }
+ },
+ {
+  "id": "w0146",
+  "lesson": 2,
+  "no": 146,
+  "word": "吐く",
+  "reading": "はく",
+  "hanViet": "THỔ",
+  "pos": "động từ",
+  "group": "di-chuyen-co-the",
+  "meaning": {
+   "vi": "nôn, ói",
+   "en": "to vomit, to throw up",
+   "zh": "吐，呕吐"
+  },
+  "example": {
+   "ja": "船に酔って、気分が悪くなり、吐く人もいた。",
+   "blank": "船に酔って、気分が悪くなり、＿＿人もいた。",
+   "vi": "Có người say sóng, khó chịu đến mức nôn ra.",
+   "en": "Some people got seasick, felt ill, and threw up.",
+   "zh": "有人晕船，难受得吐了。"
+  }
+ },
+ {
+  "id": "w0147",
+  "lesson": 2,
+  "no": 147,
+  "word": "診る",
+  "reading": "みる",
+  "hanViet": "CHẨN",
+  "pos": "động từ",
+  "group": "di-chuyen-co-the",
+  "meaning": {
+   "vi": "chẩn đoán, khám",
+   "en": "to examine (a patient)",
+   "zh": "诊察，看病"
+  },
+  "example": {
+   "ja": "この病院では、夜でも医者が患者を診る。",
+   "blank": "この病院では、夜でも医者が患者を＿＿。",
+   "vi": "Ở bệnh viện này, tối bác sĩ vẫn khám cho bệnh nhân.",
+   "en": "At this hospital, doctors see patients even at night.",
+   "zh": "这家医院晚上也有医生给病人看病。"
+  }
+ },
+ {
+  "id": "w0148",
+  "lesson": 2,
+  "no": 148,
+  "word": "見舞う",
+  "reading": "みまう",
+  "hanViet": "KIẾN VŨ",
+  "pos": "động từ",
+  "group": "di-chuyen-co-the",
+  "meaning": {
+   "vi": "đi thăm bệnh, ập đến",
+   "en": "to visit (a sick person), to strike (disaster)",
+   "zh": "探望（病人），（灾害）袭击"
+  },
+  "example": {
+   "ja": "入院している友だちを見舞うために、花を買った。",
+   "blank": "入院している友だちを＿＿ために、花を買った。",
+   "vi": "Tôi mua hoa để đi thăm bạn đang nằm viện.",
+   "en": "I bought flowers to visit my friend in the hospital.",
+   "zh": "为了去探望住院的朋友，我买了花。"
+  }
+ },
+ {
+  "id": "w0149",
+  "lesson": 2,
+  "no": 149,
+  "word": "勤める",
+  "reading": "つとめる",
+  "hanViet": "CẦN",
+  "pos": "động từ",
+  "group": "cong-viec-tien",
+  "meaning": {
+   "vi": "làm việc (cho công ty…)",
+   "en": "to work for, to be employed",
+   "zh": "工作，任职"
+  },
+  "example": {
+   "ja": "卒業したら、日本の会社に勤めるつもりだ。",
+   "blank": "卒業したら、日本の会社に＿＿つもりだ。",
+   "vi": "Ra trường tôi định làm việc cho một công ty Nhật.",
+   "en": "After graduating, I plan to work for a Japanese company.",
+   "zh": "毕业后我打算在日本公司工作。"
+  }
+ },
+ {
+  "id": "w0150",
+  "lesson": 2,
+  "no": 150,
+  "word": "稼ぐ",
+  "reading": "かせぐ",
+  "hanViet": "GIÁ",
+  "pos": "động từ",
+  "group": "cong-viec-tien",
+  "meaning": {
+   "vi": "kiếm tiền",
+   "en": "to earn (money)",
+   "zh": "赚（钱），挣"
+  },
+  "example": {
+   "ja": "学費を稼ぐために、毎晩アルバイトをしている。",
+   "blank": "学費を＿＿ために、毎晩アルバイトをしている。",
+   "vi": "Tối nào tôi cũng làm thêm để kiếm tiền học phí.",
+   "en": "I work part-time every night to earn money for my tuition.",
+   "zh": "为了挣学费，我每天晚上都打工。"
+  }
+ },
+ {
+  "id": "w0151",
+  "lesson": 2,
+  "no": 151,
+  "word": "支払う",
+  "reading": "しはらう",
+  "hanViet": "CHI PHẤT",
+  "pos": "động từ",
+  "group": "cong-viec-tien",
+  "meaning": {
+   "vi": "trả tiền, thanh toán",
+   "en": "to pay",
+   "zh": "支付，付款"
+  },
+  "example": {
+   "ja": "電気代はコンビニで支払うことができます。",
+   "blank": "電気代はコンビニで＿＿ことができます。",
+   "vi": "Tiền điện có thể thanh toán ở cửa hàng tiện lợi.",
+   "en": "You can pay your electricity bill at a convenience store.",
+   "zh": "电费可以在便利店支付。"
+  }
+ },
+ {
+  "id": "w0152",
+  "lesson": 2,
+  "no": 152,
+  "word": "受け取る",
+  "reading": "うけとる",
+  "hanViet": "THỤ THỦ",
+  "pos": "động từ",
+  "group": "cong-viec-tien",
+  "meaning": {
+   "vi": "nhận",
+   "en": "to receive, to accept",
+   "zh": "收到，领取"
+  },
+  "example": {
+   "ja": "荷物を受け取るときは、サインが必要です。",
+   "blank": "荷物を＿＿ときは、サインが必要です。",
+   "vi": "Khi nhận hàng cần ký tên.",
+   "en": "A signature is required when you receive a package.",
+   "zh": "领取包裹时需要签名。"
+  }
+ },
+ {
+  "id": "w0153",
+  "lesson": 2,
+  "no": 153,
+  "word": "払い込む",
+  "reading": "はらいこむ",
+  "hanViet": "PHẤT NHẬP",
+  "pos": "động từ",
+  "group": "cong-viec-tien",
+  "meaning": {
+   "vi": "đóng, nộp (tiền vào tài khoản)",
+   "en": "to pay in, to deposit (a payment)",
+   "zh": "缴纳，汇入"
+  },
+  "example": {
+   "ja": "授業料を銀行に払い込むのを忘れていた。",
+   "blank": "授業料を銀行に＿＿のを忘れていた。",
+   "vi": "Tôi quên nộp học phí vào ngân hàng.",
+   "en": "I forgot to pay my tuition at the bank.",
+   "zh": "我忘了去银行缴学费。"
+  }
+ },
+ {
+  "id": "w0154",
+  "lesson": 2,
+  "no": 154,
+  "word": "払い戻す",
+  "reading": "はらいもどす",
+  "hanViet": "PHẤT LỆ",
+  "pos": "động từ",
+  "group": "cong-viec-tien",
+  "meaning": {
+   "vi": "trả lại, hoàn tiền",
+   "en": "to refund, to pay back",
+   "zh": "退款，退还"
+  },
+  "example": {
+   "ja": "イベントが中止になったので、チケット代を払い戻すそうだ。",
+   "blank": "イベントが中止になったので、チケット代を＿＿そうだ。",
+   "vi": "Sự kiện bị hủy nên nghe nói sẽ hoàn tiền vé.",
+   "en": "The event was canceled, so I hear they'll refund the ticket price.",
+   "zh": "活动取消了，听说会退还票款。"
+  }
+ },
+ {
+  "id": "w0155",
+  "lesson": 2,
+  "no": 155,
+  "word": "引き出す",
+  "reading": "ひきだす",
+  "hanViet": "DẪN XUẤT",
+  "pos": "động từ",
+  "group": "cong-viec-tien",
+  "meaning": {
+   "vi": "rút ra (tiền…), khơi gợi",
+   "en": "to withdraw (money), to draw out",
+   "zh": "取（钱），引出"
+  },
+  "example": {
+   "ja": "コンビニのATMでお金を引き出す。",
+   "blank": "コンビニのATMでお金を＿＿。",
+   "vi": "Rút tiền ở cây ATM trong cửa hàng tiện lợi.",
+   "en": "I withdraw money from the ATM at the convenience store.",
+   "zh": "在便利店的ATM取钱。"
+  }
+ },
+ {
+  "id": "w0156",
+  "lesson": 2,
+  "no": 156,
+  "word": "もうかる",
+  "reading": "もうかる",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "cong-viec-tien",
+  "meaning": {
+   "vi": "có lợi nhuận, sinh lời",
+   "en": "to be profitable, to make money",
+   "zh": "赚钱，有赚头"
+  },
+  "example": {
+   "ja": "この商売は思ったよりもうかる。",
+   "blank": "この商売は思ったより＿＿。",
+   "vi": "Việc buôn bán này lãi hơn tôi nghĩ.",
+   "en": "This business is more profitable than I thought.",
+   "zh": "这个生意比想象中赚钱。"
+  }
+ },
+ {
+  "id": "w0157",
+  "lesson": 2,
+  "no": 157,
+  "word": "もうける",
+  "reading": "もうける",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "cong-viec-tien",
+  "meaning": {
+   "vi": "kiếm lợi, có con",
+   "en": "to make a profit, to have (a child)",
+   "zh": "赚（钱），获利；生（孩子）"
+  },
+  "example": {
+   "ja": "株で大金をもうける人もいれば、損をする人もいる。",
+   "blank": "株で大金を＿＿人もいれば、損をする人もいる。",
+   "vi": "Có người kiếm bộn tiền nhờ cổ phiếu, cũng có người lỗ.",
+   "en": "Some people make a fortune in stocks, while others lose money.",
+   "zh": "有人靠股票赚了大钱，也有人亏了钱。"
+  }
+ },
+ {
+  "id": "w0158",
+  "lesson": 2,
+  "no": 158,
+  "word": "落ち込む",
+  "reading": "おちこむ",
+  "hanViet": "LẠC XƯỚC",
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "thất vọng, suy sụp",
+   "en": "to feel down, to be depressed",
+   "zh": "消沉，情绪低落"
+  },
+  "example": {
+   "ja": "失敗しても、そんなに落ち込むことはないよ。",
+   "blank": "失敗しても、そんなに＿＿ことはないよ。",
+   "vi": "Thất bại cũng không cần suy sụp đến thế đâu.",
+   "en": "Even if you fail, there's no need to be so down.",
+   "zh": "就算失败了，也不用那么消沉啊。"
+  }
+ },
+ {
+  "id": "w0159",
+  "lesson": 2,
+  "no": 159,
+  "word": "売れる",
+  "reading": "うれる",
+  "hanViet": "MẠI",
+  "pos": "động từ",
+  "group": "cong-viec-tien",
+  "meaning": {
+   "vi": "bán chạy",
+   "en": "to sell (well), to be popular",
+   "zh": "畅销，卖得好"
+  },
+  "example": {
+   "ja": "この漫画は若い人によく売れる。",
+   "blank": "この漫画は若い人によく＿＿。",
+   "vi": "Bộ truyện này bán chạy trong giới trẻ.",
+   "en": "This manga sells well among young people.",
+   "zh": "这部漫画在年轻人中很畅销。"
+  }
+ },
+ {
+  "id": "w0160",
+  "lesson": 2,
+  "no": 160,
+  "word": "売り切れる",
+  "reading": "うりきれる",
+  "hanViet": "MẠI THIẾT",
+  "pos": "động từ",
+  "group": "cong-viec-tien",
+  "meaning": {
+   "vi": "bán hết sạch",
+   "en": "to sell out",
+   "zh": "卖光，售罄"
+  },
+  "example": {
+   "ja": "人気のパンは、いつも開店から1時間で売り切れる。",
+   "blank": "人気のパンは、いつも開店から1時間で＿＿。",
+   "vi": "Bánh mì nổi tiếng lúc nào cũng hết sạch sau 1 tiếng mở cửa.",
+   "en": "The popular bread always sells out within an hour of opening.",
+   "zh": "那款人气面包总是开店一小时内就卖光了。"
+  }
+ }
+]

@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Học từ vựng theo bài</title>
+<meta name="claude:search" content="Trang học từ vựng tiếng Nhật theo bài, nền trắng hồng mùa xuân với cánh hoa anh đào rơi nhẹ. Bài đang học có flashcard lật thẻ, trò ghép cặp và trò Đúng hay Sai tính giờ; bấm Học xong thì bài chuyển sang Đã học với 4 dạng ôn trắc nghiệm: chọn nghĩa, cách đọc, Kanji và tình huống. Giống app flashcard kiểu Anki hay Quizlet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1c1218);--ink:light-dark(#3a2630,#f7e9ef);--mut:light-dark(#8a6b78,#c6a7b4);--pink:light-dark(#e2588a,#f07ca5);--pinkbg:light-dark(#fde6ef,#3b2030);--line:light-dark(#f6d3e0,#4a2d3b);--card:light-dark(rgba(255,255,255,.55),rgba(44,26,36,.6));--sh:0 1px 0 rgba(255,255,255,.7) inset,0 -1px 0 rgba(236,170,196,.25) inset,0 2px 4px rgba(214,120,160,.08),0 12px 32px -8px rgba(214,120,160,.3),0 30px 60px -20px rgba(160,110,180,.2);--ok:light-dark(#2f9a7a,#5cc9a5);--okbg:light-dark(#e2f5ee,#18332b);--bad:light-dark(#d9435f,#ff7d93);--badbg:light-dark(#fde3e8,#40202a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:radial-gradient(60% 45% at 85% 5%,light-dark(#ffeef4,#3a1c2b) 0%,transparent 70%),radial-gradient(50% 40% at 5% 95%,light-dark(#f3f0ff,#24182c) 0%,transparent 70%),radial-gradient(40% 30% at 50% 50%,light-dark(#ffffff,#1c1218) 0%,transparent 100%),var(--bg);background-attachment:fixed;color:var(--ink);font:16px/1.55 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Zen Maru Gothic","Noto Sans JP",sans-serif;line-height:1.1;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px;position:relative;z-index:1}
+.glass{background:linear-gradient(145deg,light-dark(rgba(255,255,255,.85),rgba(70,40,56,.6)),var(--card));backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border:1px solid light-dark(rgba(255,255,255,.95),rgba(255,180,210,.18));border-radius:22px;box-shadow:var(--sh,0 10px 30px #0006)}
+.act,.opt,.tile,.chip,.back{box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 3px 0 rgba(236,170,196,.45),0 8px 16px -6px rgba(214,120,160,.35);transition:transform .15s,box-shadow .15s}
+.act:hover,.opt:not(:disabled):hover,.tile:not(.ok):hover{transform:translateY(-3px)}
+.act:active,.opt:active,.tile:active,.chip:active{transform:translateY(1px)}
+.go,.flipb,.act.main{background:linear-gradient(180deg,#f27aa3,#dc4f83)!important;box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 4px 0 #b83a68,0 12px 24px -6px rgba(220,79,131,.55)!important}
+.go:active,.flipb:active{transform:translateY(3px);box-shadow:0 1px 0 #b83a68,0 6px 12px -6px rgba(220,79,131,.5)!important}
+.mut{color:var(--mut)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#petals{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+#petals i{position:absolute;top:-30px;width:14px;height:11px;background:radial-gradient(circle at 30% 30%,#ffe4ee,#f7a8c4 70%);border-radius:80% 0 80% 0;opacity:.85;animation:fall linear infinite,sway ease-in-out infinite alternate}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+@keyframes sway{from{margin-left:-30px}to{margin-left:40px}}
+@media (prefers-reduced-motion:reduce){#petals{display:none}}
+</style>
+<div id="petals" aria-hidden="true"></div>
+
+<style>
+header{padding:34px 0 10px}
+header h1{font-size:clamp(32px,6vw,50px);font-weight:900;color:var(--pink)}
+header p{margin:8px 0 0;color:var(--mut)}
+.branch{float:right;width:clamp(90px,18vw,150px);margin-left:12px}
+</style>
+<header class="wrap">
+  <svg class="branch" viewBox="0 0 160 120" aria-hidden="true"><path d="M5 110 C50 90 70 60 150 20" stroke="#8a5a6a" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M70 72 C80 50 95 45 110 40" stroke="#8a5a6a" stroke-width="3" fill="none" stroke-linecap="round"/><g fill="#f7a8c4"><circle cx="150" cy="20" r="11"/><circle cx="112" cy="38" r="10"/><circle cx="60" cy="78" r="9"/><circle cx="92" cy="58" r="8"/><circle cx="30" cy="98" r="7"/></g><g fill="#fff" opacity=".8"><circle cx="150" cy="20" r="3"/><circle cx="112" cy="38" r="3"/><circle cx="60" cy="78" r="2.5"/></g></svg>
+  <h1>Học từ vựng theo bài</h1>
+  <p>Học bài mới bằng flashcard và trò chơi, bấm “Học xong” để chuyển sang ôn tập.</p>
+</header>
+
+<style>
+.screen{padding:16px 0 56px}
+.sh{display:flex;align-items:center;gap:10px;margin:22px 0 12px}
+.sh h2{font-size:24px}
+.sh span{background:var(--pinkbg);color:var(--pink);border-radius:999px;padding:2px 10px;font-weight:700;font-size:14px}
+.lesson{padding:20px;margin-bottom:14px}
+.lh{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.badge{background:var(--pink);color:#fff;font:700 15px "Zen Maru Gothic";border-radius:10px;padding:5px 12px}
+.lesson.old .badge{background:var(--ok)}
+.lh h3{font-size:20px;flex:1 1 220px}
+.prog{height:9px;background:var(--line);border-radius:9px;margin:14px 0 6px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--pink);border-radius:9px}
+.acts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:10px;margin-top:14px}
+.act{text-align:left;background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;min-height:56px}
+.act b{display:block;font:700 17px "Zen Maru Gothic"}
+.act small{color:var(--mut);font-size:13px}
+.act.main{background:var(--pink);border-color:var(--pink);color:#fff}
+.act.main small{color:#ffe9f1}
+.done-b{margin-top:14px;width:100%;background:var(--okbg);color:var(--ok);border:2px dashed var(--ok);border-radius:14px;padding:14px;font:700 18px "Zen Maru Gothic";min-height:52px}
+.undo{background:none;border:0;color:var(--mut);text-decoration:underline;font-size:14px;margin-top:8px;min-height:40px;padding:0}
+.empty{padding:18px;text-align:center;color:var(--mut)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:12px;z-index:9;font-weight:500;max-width:90vw}
+</style>
+<section id="home" class="wrap screen">
+  <div class="sh"><h2>Đang học</h2></div>
+  <div id="learning"></div>
+  <div class="sh"><h2>Đã học</h2></div>
+  <div id="learned"></div>
+</section>
+<div class="toast" id="toast" hidden></div>
+
+<style>
+.back{background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:8px 14px;min-height:44px}
+.bar-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.lbl{font-weight:700;margin:20px 0 10px;font-size:15px;color:var(--mut)}
+.modes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:10px}
+.mode{text-align:left;padding:14px;border-radius:16px;min-height:44px}
+.mode b{display:block;font:700 18px "Zen Maru Gothic";margin-bottom:2px}
+.mode span{color:var(--mut);font-size:14px}
+.mode[aria-pressed=true]{border-color:var(--pink);background:var(--pinkbg)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:8px 15px;min-height:42px}
+.chip[aria-pressed=true]{background:var(--pink);color:#fff;border-color:var(--pink)}
+.go{margin-top:22px;background:var(--pink);color:#fff;border:0;border-radius:14px;padding:14px 30px;font:700 19px "Zen Maru Gothic";min-height:52px;box-shadow:0 6px 18px light-dark(#f7b6cd,#00000055)}
+.sec{background:var(--card);border:1.5px solid var(--pink);color:var(--pink);border-radius:14px;padding:13px 22px;font-weight:700;min-height:50px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;align-items:center}
+.title2{font-size:26px;margin-top:18px;color:var(--pink)}
+</style>
+<section id="setup" class="wrap screen" hidden>
+  <div class="bar-top"><button class="back" data-home>← Danh sách bài</button></div>
+  <h2 class="title2" id="setupTitle"></h2>
+  <div class="lbl">1. Dạng bài</div>
+  <div class="modes" id="modes"></div>
+  <div class="lbl">2. Nhóm từ</div>
+  <div class="chips" id="sParts"></div>
+  <div class="lbl">3. Số câu</div>
+  <div class="chips" id="counts"></div>
+  <button class="go" id="start">Bắt đầu ôn</button>
+</section>
+
+<style>
+.score{font-weight:700;color:var(--pink)}
+.qbar{height:8px;background:var(--line);border-radius:9px;margin:12px 0 18px;overflow:hidden}
+.qbar i{display:block;height:100%;background:var(--pink);width:0;transition:width .3s}
+.tag{display:inline-block;background:var(--pinkbg);color:var(--pink);font-weight:700;font-size:13px;border-radius:8px;padding:3px 10px}
+.qbox{padding:20px}
+.q{margin:12px 0 4px;font-size:clamp(21px,4.4vw,28px);font-weight:700;line-height:1.55}
+.big{font:900 clamp(46px,11vw,72px)/1.15 "Zen Maru Gothic","Noto Sans JP";display:block}
+.sub{font-size:17px;font-weight:500;color:var(--mut);display:block}
+.blank{display:inline-block;min-width:3em;border-bottom:3px solid var(--pink);text-align:center;color:var(--pink)}
+.hint{background:none;border:0;color:var(--mut);text-decoration:underline;padding:6px 0;min-height:40px;font-size:14px}
+.vi{color:var(--mut);font-size:15px;margin:0}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+@media(max-width:520px){.opts{grid-template-columns:minmax(0,1fr)}}
+.opt{display:flex;gap:12px;align-items:center;text-align:left;background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:13px;min-height:58px;font-size:18px}
+.opt .k{flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-size:13px;font-weight:700;color:var(--mut)}
+.opt small{display:block;color:var(--mut);font-size:13px}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}.opt.ok .k{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt.no{border-color:var(--bad);background:var(--badbg)}.opt.no .k{background:var(--bad);border-color:var(--bad);color:#fff}
+.fb{margin-top:16px;border-radius:14px;padding:16px;border-left:6px solid var(--ok);background:var(--okbg)}
+.fb.bad{border-color:var(--bad);background:var(--badbg)}
+.fb h3{font-size:18px;margin-bottom:8px}
+.wc{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
+.wc .kj{font:900 32px "Zen Maru Gothic","Noto Sans JP"}.wc .rd{font-size:18px}.wc .hv{color:var(--mut);font-size:14px;font-weight:700}
+.ex{margin:10px 0 0}.ex mark{background:none;color:var(--pink);font-weight:700}
+.next{margin-top:14px;background:var(--ink);color:var(--bg);border:0;border-radius:12px;padding:12px 26px;font-weight:700;min-height:48px}
+.keys{color:var(--mut);font-size:13px;margin-top:12px}
+</style>
+<section id="quiz" class="wrap screen" hidden>
+  <div class="bar-top"><button class="back" data-home>← Danh sách bài</button><span class="score" id="score"></span></div>
+  <div class="qbar"><i id="barI"></i></div>
+  <div class="glass qbox">
+    <span class="tag" id="qtag"></span>
+    <div class="q" id="qtext"></div>
+    <div id="qextra"></div>
+    <div class="opts" id="opts"></div>
+    <div class="fb" id="fb" hidden></div>
+    <button class="next" id="next" hidden>Câu tiếp →</button>
+  </div>
+  <p class="keys">Phím tắt: 1–4 để chọn, Enter để sang câu tiếp.</p>
+</section>
+
+<style>
+.res{display:flex;gap:22px;align-items:center;flex-wrap:wrap;padding:22px}
+.pct{font:900 clamp(60px,14vw,96px)/1 "Zen Maru Gothic";color:var(--pink)}
+.res h2{font-size:clamp(24px,5vw,34px)}
+.wl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px;margin-top:12px}
+.wl div{padding:12px;border-radius:14px}
+.wl b{font:900 22px "Zen Maru Gothic","Noto Sans JP"}
+.wl span{display:block;color:var(--mut);font-size:14px}
+</style>
+<section id="done" class="wrap screen" hidden>
+  <div class="glass res"><div class="pct" id="pct"></div><div><h2 id="dtitle"></h2><p class="vi" id="dsub"></p></div></div>
+  <div id="wrongBox"></div>
+  <div class="row"><button class="go" id="again" style="margin:0">Làm lại</button><button class="sec" id="retryWrong">Ôn riêng từ sai</button><button class="sec" data-home>Danh sách bài</button></div>
+</section>
+
+<style>
+.fwrap{perspective:1200px;margin-top:16px}
+.fcard{position:relative;min-height:330px;transition:transform .5s;transform-style:preserve-3d;cursor:pointer}
+.fcard.flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:22px}
+.face.b{transform:rotateY(180deg);align-items:stretch;text-align:left;overflow:auto}
+.face .big{color:var(--ink)}
+.face .tap{color:var(--mut);font-size:14px;margin-top:14px}
+.b .wc{justify-content:center}
+.b .mean{font:700 22px "Zen Maru Gothic";text-align:center;margin:6px 0 10px;color:var(--pink)}
+.frate{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+.rate{border:0;border-radius:14px;padding:14px;font:700 18px "Zen Maru Gothic";min-height:54px}
+.rate.no{background:var(--badbg);color:var(--bad)}.rate.yes{background:var(--okbg);color:var(--ok)}
+.flipb{width:100%;margin-top:14px;background:var(--pink);color:#fff;border:0;border-radius:14px;padding:14px;font:700 18px "Zen Maru Gothic";min-height:54px}
+.fstat{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:var(--mut);font-size:14px;margin-top:14px}
+</style>
+<section id="flash" class="wrap screen" hidden>
+  <div class="bar-top"><button class="back" data-home>← Danh sách bài</button><span class="score" id="fScore"></span></div>
+  <h2 class="title2" id="fTitle"></h2>
+  <div class="lbl">Bộ thẻ</div><div class="chips" id="fParts"></div>
+  <div class="lbl">Mặt trước</div><div class="chips" id="fSide"></div>
+  <div id="fArea">
+    <div class="fwrap"><div class="fcard" id="fcard"><div class="face glass" id="fFront"></div><div class="face b glass" id="fBack"></div></div></div>
+    <button class="flipb" id="flipB">Lật thẻ</button>
+    <div class="frate" id="fRate" hidden><button class="rate no" id="fNo">Chưa nhớ</button><button class="rate yes" id="fYes">Nhớ rồi</button></div>
+    <div class="fstat"><span id="fLeft"></span><span>Space: lật · 1: chưa nhớ · 2: nhớ rồi</span></div>
+  </div>
+  <div id="fEnd" class="glass res" hidden></div>
+</section>
+
+<style>
+.mgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+.mcol{display:grid;gap:10px;align-content:start}
+.tile{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:12px;min-height:62px;font-size:16px;transition:transform .15s,opacity .3s}
+.tile.jp{font:700 22px "Zen Maru Gothic","Noto Sans JP"}
+.tile.sel{border-color:var(--pink);background:var(--pinkbg);transform:scale(1.03)}
+.tile.ok{border-color:var(--ok);background:var(--okbg);opacity:.35;cursor:default}
+.tile.bad{border-color:var(--bad);background:var(--badbg);animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.mres{margin-top:16px;padding:20px}
+</style>
+<section id="match" class="wrap screen" hidden>
+  <div class="bar-top"><button class="back" data-home>← Danh sách bài</button><span class="score" id="mScore"></span></div>
+  <h2 class="title2">Ghép cặp</h2>
+  <p class="mut" style="margin:6px 0 0">Bấm một từ bên trái rồi bấm nghĩa đúng bên phải. Ghép càng nhanh càng tốt.</p>
+  <div class="lbl">Nhóm từ</div><div class="chips" id="mParts"></div>
+  <div class="mgrid"><div class="mcol" id="mL"></div><div class="mcol" id="mR"></div></div>
+  <div class="glass mres" id="mRes" hidden></div>
+</section>
+
+<style>
+.sbox{padding:24px;text-align:center;margin-top:16px}
+.timer{height:10px;background:var(--line);border-radius:9px;overflow:hidden;margin-bottom:18px}
+.timer i{display:block;height:100%;background:var(--pink);width:100%}
+.seq{font:700 20px "Zen Maru Gothic";color:var(--mut);margin:6px 0}
+.smean{font:700 clamp(22px,5vw,30px) "Zen Maru Gothic";color:var(--pink)}
+.sbtn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+.sbtn button{border:0;border-radius:16px;padding:18px;font:900 22px "Zen Maru Gothic";min-height:64px}
+.sF{background:var(--badbg);color:var(--bad)}.sT{background:var(--okbg);color:var(--ok)}
+.sfb{min-height:52px;margin-top:14px;font-weight:700}
+.streak{font-weight:700;color:var(--pink)}
+</style>
+<section id="speed" class="wrap screen" hidden>
+  <div class="bar-top"><button class="back" data-home>← Danh sách bài</button><span class="score" id="sScore"></span></div>
+  <h2 class="title2">Đúng hay sai?</h2>
+  <p class="mut" style="margin:6px 0 0">Mỗi câu có 6 giây. Nghĩa ghép với từ là đúng hay sai?</p>
+  <div class="lbl">Nhóm từ</div><div class="chips" id="sParts2"></div>
+  <div class="glass sbox" id="sBox">
+    <div class="timer"><i id="sTimer"></i></div>
+    <span class="big" id="sWord"></span>
+    <div class="seq">nghĩa là</div>
+    <div class="smean" id="sMean"></div>
+    <div class="sbtn"><button class="sF" id="sNo">✗ Sai</button><button class="sT" id="sYes">✓ Đúng</button></div>
+    <div class="sfb" id="sFb"></div>
+    <p class="keys">Phím ← hoặc 1: Sai · Phím → hoặc 2: Đúng</p>
+  </div>
+  <div class="glass mres" id="sRes" hidden></div>
+</section>
+
+<script>
+{
+// [kanji, cách đọc, Hán Việt, nghĩa, nhóm, câu tình huống, dịch]
+const RAW=[
+["他人","たにん","THA NHÂN","người dưng, người lạ",1,"＿＿の物を勝手に使ってはいけません。","Không được tự ý dùng đồ của người khác."],
+["敵","てき","ĐỊCH","kẻ thù",1,"昨日の＿＿は今日の友。","Kẻ thù hôm qua là bạn hôm nay."],
+["味方","みかた","VỊ PHƯƠNG","bạn bè, đồng minh",1,"何があっても、私はあなたの＿＿だよ。","Dù có chuyện gì, mình vẫn đứng về phía bạn."],
+["筆者","ひっしゃ","BÚT GIẢ","tác giả, người viết",1,"この文章で＿＿が一番言いたいことは何ですか。","Trong đoạn văn này, điều tác giả muốn nói nhất là gì?"],
+["寿命","じゅみょう","THỌ MỆNH","tuổi thọ",1,"日本人の平均＿＿は世界でもトップクラスだ。","Tuổi thọ trung bình của người Nhật thuộc hàng cao nhất thế giới."],
+["将来","しょうらい","TƯƠNG LAI","tương lai",1,"子どものころの＿＿の夢は先生になることでした。","Hồi nhỏ, ước mơ tương lai của tôi là trở thành giáo viên."],
+["才能","さいのう","TÀI NĂNG","tài năng",1,"彼は絵の＿＿があって、子どものころから賞をもらっていた。","Cậu ấy có tài vẽ, từ nhỏ đã được nhận giải."],
+["能力","のうりょく","NĂNG LỰC","năng lực",1,"日本語＿＿試験のN3に合格した。","Tôi đã đỗ N3 kỳ thi Năng lực tiếng Nhật."],
+["長所","ちょうしょ","TRƯỜNG SỞ","sở trường, điểm mạnh",1,"私の＿＿は、最後まであきらめないところです。","Điểm mạnh của tôi là không bỏ cuộc đến cùng."],
+["個性","こせい","CÁ TÍNH","cá tính, tính cách",1,"この学校は生徒一人一人の＿＿を大切にしている。","Trường này coi trọng cá tính của từng học sinh."],
+["遺伝","いでん","DI TRUYỀN","di truyền",1,"背が高いのは父からの＿＿だと思う。","Tôi nghĩ mình cao là do di truyền từ bố."],
+["動作","どうさ","ĐỘNG TÁC","động tác, hành vi, thao tác",1,"年を取ると、＿＿がゆっくりになる。","Về già thì động tác trở nên chậm chạp."],
+["真似","まね","CHÂN TỰ","bắt chước, copy",1,"子どもは親の＿＿をして言葉を覚える。","Trẻ con bắt chước bố mẹ để học nói."],
+["睡眠","すいみん","THỤY MIÊN","ngủ, giấc ngủ",2,"毎日7時間以上の＿＿をとるようにしている。","Tôi cố gắng ngủ hơn 7 tiếng mỗi ngày."],
+["食欲","しょくよく","THỰC DỤC","thèm ăn, cảm giác muốn ăn",2,"風邪をひいて、＿＿がまったくない。","Bị cảm nên chẳng muốn ăn gì cả."],
+["外食","がいしょく","NGOẠI THỰC","ăn ngoài",2,"忙しくて料理する時間がないので、最近は＿＿が多い。","Bận không có thời gian nấu nên dạo này hay ăn ngoài."],
+["家事","かじ","GIA SỰ","việc nhà, nội trợ",2,"料理や掃除などの＿＿を夫婦で分担している。","Hai vợ chồng chia nhau việc nhà như nấu ăn, dọn dẹp."],
+["出産","しゅっさん","XUẤT SẢN","sinh đẻ",2,"姉は来月＿＿の予定で、今は会社を休んでいる。","Chị tôi dự sinh tháng sau, hiện đang nghỉ làm."],
+["介護","かいご","GIỚI HỘ","điều dưỡng, chăm sóc (người già, người bệnh)",2,"年を取った親の＿＿のために、仕事を辞める人もいる。","Có người nghỉ việc để chăm sóc bố mẹ già."],
+["共働き","ともばたらき","CỘNG ĐỘNG","2 vợ chồng cùng đi làm",2,"うちは＿＿なので、子どもは保育園に通っている。","Nhà tôi cả hai vợ chồng đều đi làm nên con đi nhà trẻ."],
+["出勤","しゅっきん","XUẤT CẦN","đi làm",3,"毎朝8時に会社に＿＿する。","Sáng nào tôi cũng đến công ty lúc 8 giờ."],
+["出世","しゅっせ","XUẤT THẾ","thành đạt, thăng tiến",3,"彼は若いのに部長まで＿＿した。","Anh ấy còn trẻ mà đã thăng tiến lên trưởng phòng."],
+["地位","ちい","ĐỊA VỊ","địa vị, chức vị",3,"社会的な＿＿が高い人ほど、責任も重い。","Người có địa vị xã hội càng cao thì trách nhiệm càng nặng."],
+["受験","じゅけん","THỤ NGHIỆM","dự thi, tham gia kỳ thi",3,"来年、東京の大学を＿＿するつもりだ。","Năm sau tôi định thi vào một trường đại học ở Tokyo."],
+["専攻","せんこう","CHUYÊN CÔNG","chuyên ngành",3,"大学での＿＿は何ですか。― ソフトウェア科学です。","Chuyên ngành đại học của bạn là gì? – Khoa học phần mềm."],
+["支度","したく","CHI ĐỘ","chuẩn bị, sửa soạn",2,"もうすぐ出かけるよ。＿＿はできた？","Sắp đi rồi đấy. Chuẩn bị xong chưa?"],
+["全身","ぜんしん","TOÀN THÂN","toàn thân",2,"昨日走りすぎて、今日は＿＿が痛い。","Hôm qua chạy nhiều quá nên hôm nay đau cả người."],
+["しわ","しわ","—","nếp nhăn",2,"シャツに＿＿があるから、アイロンをかけよう。","Áo sơ mi bị nhăn, là đi thôi."],
+["服装","ふくそう","PHỤC TRANG","quần áo, trang phục",2,"面接にはきちんとした＿＿で行きましょう。","Hãy mặc trang phục chỉnh tề khi đi phỏng vấn."],
+["礼","れい","LỄ","lễ nghi, cảm ơn, cúi chào",4,"助けてくれた人にお＿＿を言った。","Tôi đã nói lời cảm ơn người đã giúp mình."],
+["世辞","せじ","THẾ TỪ","nịnh, khen, tâng bốc",4,"「日本語、上手ですね」「いえいえ、お＿＿でしょう」","“Tiếng Nhật giỏi quá nhỉ.” – “Không đâu, anh khen quá rồi.”"],
+["言い訳","いいわけ","NGÔN DỊCH","giải thích, biện minh",4,"遅刻したのに、彼は＿＿ばかりしている。","Đến muộn mà cậu ta toàn biện minh."],
+["話題","わだい","THOẠI ĐỀ","chủ đề, đề tài",4,"最近、AIがよくニュースの＿＿になっている。","Dạo này AI hay trở thành chủ đề trên tin tức."],
+["秘密","ひみつ","BÍ MẬT","bí mật",4,"これは二人だけの＿＿だよ。誰にも言わないでね。","Đây là bí mật của hai đứa mình thôi. Đừng nói với ai nhé."],
+["尊敬","そんけい","TÔN KÍNH","tôn kính",4,"いつも努力している先輩を＿＿している。","Tôi kính trọng anh khóa trên luôn nỗ lực."],
+["謙そん","けんそん","KHIÊM","khiêm tốn",4,"ほめられたとき、日本人はよく＿＿して「まだまだです」と言う。","Khi được khen, người Nhật hay khiêm tốn nói “vẫn còn kém lắm”."],
+["期待","きたい","KÌ ĐÃI","mong chờ, kỳ vọng",4,"両親の＿＿にこたえるために、一生懸命勉強した。","Tôi học hành chăm chỉ để đáp lại kỳ vọng của bố mẹ."],
+["苦労","くろう","KHỔ LAO","gian khổ, vất vả",4,"若いときの＿＿は、きっと将来役に立つ。","Vất vả lúc trẻ chắc chắn sẽ có ích về sau."],
+["意志","いし","Ý CHÍ","ý chí",4,"彼は＿＿が強いので、一度決めたことは最後までやる。","Anh ấy có ý chí mạnh, đã quyết là làm đến cùng."],
+["感情","かんじょう","CẢM TÌNH","cảm xúc, cảm tính",4,"仕事中は＿＿を顔に出さないようにしている。","Trong giờ làm tôi cố không để lộ cảm xúc ra mặt."],
+["材料","ざいりょう","TÀI LIỆU","nguyên liệu, vật liệu",5,"カレーの＿＿を買いにスーパーへ行く。","Đi siêu thị mua nguyên liệu nấu cà ri."],
+["石","いし","THẠCH","đá",5,"道の＿＿につまずいて転んでしまった。","Tôi vấp phải hòn đá trên đường và bị ngã."],
+["ひも","ひも","—","dây",5,"靴の＿＿がほどけているよ。","Dây giày bạn bị tuột kìa."],
+["券","けん","KHOÁN","vé",5,"コンサートの＿＿を2枚買った。","Tôi đã mua 2 vé buổi hòa nhạc."],
+["名簿","めいぼ","DANH BỘ","danh bạ, danh sách",5,"参加者の＿＿に名前と電話番号を書いてください。","Hãy ghi tên và số điện thoại vào danh sách người tham gia."],
+["表","ひょう","BIỂU","bảng biểu, mặt trước",5,"テストの結果を＿＿にまとめて、上司に送った。","Tôi tổng hợp kết quả test thành bảng rồi gửi cho cấp trên."],
+["針","はり","CHÂM","kim",5,"＿＿と糸で取れたボタンをつけた。","Tôi dùng kim chỉ đính lại cái cúc bị bung."],
+["栓","せん","XUYÊN","nút, nắp (chai…)",5,"ワインの＿＿がかたくて開けられない。","Nút chai rượu vang chặt quá, không mở được."],
+["湯気","ゆげ","THANG KHÍ","hơi nước, khí",5,"できたてのラーメンから＿＿が出ている。","Hơi nóng bốc lên từ bát ramen vừa nấu xong."],
+["日当たり","ひあたり","NHẬT ĐƯƠNG","nơi có ánh sáng chiếu vào",5,"この部屋は南向きなので＿＿がいい。","Phòng này hướng nam nên nhiều nắng."],
+["空","から","KHÔNG","trống rỗng",5,"箱を開けてみたら、中は＿＿だった。","Mở hộp ra thì bên trong trống rỗng."],
+["斜め","ななめ","TÀ","nghiêng, chéo",5,"壁の絵が＿＿になっているから、まっすぐにして。","Bức tranh trên tường bị nghiêng, chỉnh thẳng lại đi."],
+["履歴","りれき","LÍ LỊCH","lý lịch, lịch sử",6,"＿＿書を書いて、会社に送った。","Tôi viết sơ yếu lý lịch rồi gửi cho công ty."],
+["娯楽","ごらく","NGU LẠC","thú vui, giải trí",6,"この町には映画館などの＿＿施設が少ない。","Thị trấn này ít cơ sở giải trí như rạp chiếu phim."],
+["司会","しかい","TI HỘI","chủ trì buổi tiệc, MC",6,"友だちの結婚式で＿＿をすることになった。","Tôi sẽ làm MC ở đám cưới của bạn."],
+["歓迎","かんげい","HOAN NGHÊNH","hoan nghênh, chào đón",6,"来週、新入社員の＿＿会を開きます。","Tuần sau sẽ tổ chức tiệc chào mừng nhân viên mới."],
+["窓口","まどぐち","SONG KHẨU","quầy giao dịch, quầy tiếp khách",6,"番号を呼ばれたら、3番の＿＿へお越しください。","Khi được gọi số, xin mời đến quầy số 3."],
+["手続き","てつづき","THỦ TỤC","thủ tục, quy trình",6,"銀行で口座を開く＿＿をした。","Tôi đã làm thủ tục mở tài khoản ở ngân hàng."],
+["徒歩","とほ","ĐỒ BỘ","đi bộ",6,"会社は駅から＿＿5分のところにあります。","Công ty cách ga 5 phút đi bộ."],
+["駐車","ちゅうしゃ","TRÚ XA","đỗ xe",6,"ここは店の前なので、＿＿しないでください。","Đây là trước cửa hàng, vui lòng không đỗ xe."],
+["違反","いはん","VI PHẠN","vi phạm",6,"交通ルールに＿＿すると、罰金を払わなければならない。","Vi phạm luật giao thông thì phải nộp phạt."],
+["平日","へいじつ","BÌNH NHẬT","ngày thường",6,"＿＿は仕事で忙しいので、週末に会いましょう。","Ngày thường bận làm việc, nên hẹn cuối tuần nhé."],
+["日付","ひづけ","NHẬT PHÓ","ngày tháng",6,"書類の右上に今日の＿＿を書いてください。","Hãy ghi ngày hôm nay ở góc trên bên phải giấy tờ."],
+["日中","にっちゅう","NHẬT TRUNG","trong ngày, ban ngày",6,"＿＿は暑いが、夜になると涼しくなる。","Ban ngày nóng nhưng tối thì mát."],
+["日程","にってい","NHẬT TRÌNH","lịch trình, hành trình",6,"出張の＿＿表を見て、毎日の予定を確認した。","Tôi xem bảng lịch trình công tác để kiểm tra kế hoạch từng ngày."],
+["日帰り","ひがえり","NHẬT QUY","đi về trong ngày",6,"泊まらないで、＿＿で温泉に行ってきた。","Không ngủ lại, tôi đi suối nước nóng về trong ngày."],
+["順序","じゅんじょ","THUẬN TỰ","thứ tự",6,"作業の＿＿を間違えると、エラーが出ます。","Làm sai thứ tự thao tác thì sẽ báo lỗi."],
+["時期","じき","THÌ KÌ","thời kỳ, thời điểm",6,"桜が咲く＿＿は、観光客がとても多い。","Mùa hoa anh đào nở có rất nhiều khách du lịch."],
+["現在","げんざい","HIỆN TẠI","hiện tại",6,"＿＿の時刻は午後3時です。","Bây giờ là 3 giờ chiều."],
+["臨時","りんじ","LÂM THÌ","tạm thời",7,"台風のため、今日は＿＿休業します。","Vì bão nên hôm nay cửa hàng tạm nghỉ."],
+["費用","ひよう","PHÍ DỤNG","chi phí, lệ phí",7,"留学の＿＿はどのくらいかかりますか。","Chi phí du học khoảng bao nhiêu?"],
+["定価","ていか","ĐỊNH GIÁ","giá niêm yết",7,"このシャツは＿＿の半額で買えた。","Cái áo này mua được với nửa giá niêm yết."],
+["割引","わりびき","CÁT DẪN","giảm giá",7,"学生証を見せると、10％の＿＿があります。","Xuất trình thẻ sinh viên sẽ được giảm 10%."],
+["おまけ","おまけ","—","quà khuyến mại, quà kèm theo",7,"雑誌を買ったら、小さなバッグが＿＿でついてきた。","Mua tạp chí thì được tặng kèm một cái túi nhỏ."],
+["無料","むりょう","VÔ LIÊU","miễn phí",7,"6歳以下の子どもは入場＿＿です。","Trẻ em từ 6 tuổi trở xuống được vào cửa miễn phí."],
+["現金","げんきん","HIỆN KIM","tiền mặt",7,"この店はカードが使えないので、＿＿で払ってください。","Quán này không dùng được thẻ, vui lòng trả tiền mặt."],
+["合計","ごうけい","HỢP KẾ","tổng cộng",7,"＿＿で3,500円になります。","Tổng cộng là 3.500 yên."],
+["収入","しゅうにゅう","THU NHẬP","thu nhập",7,"転職して、毎月の＿＿が前より増えた。","Chuyển việc xong, thu nhập hàng tháng tăng hơn trước."],
+["支出","ししゅつ","CHI XUẤT","chi tiêu",7,"毎月の＿＿を家計簿につけている。","Tôi ghi chi tiêu hàng tháng vào sổ thu chi."],
+["予算","よさん","DƯ TOÁN","ngân sách",7,"旅行の＿＿は一人5万円ぐらいです。","Ngân sách chuyến đi khoảng 5 vạn yên một người."],
+["利益","りえき","LỢI ÍCH","lợi nhuận, lợi ích",7,"新商品がよく売れて、会社の＿＿が上がった。","Sản phẩm mới bán chạy nên lợi nhuận công ty tăng."],
+["赤字","あかじ","XÍCH TỰ","lỗ, thâm hụt",7,"今月は使いすぎて、家計が＿＿になってしまった。","Tháng này tiêu quá tay nên chi tiêu gia đình bị thâm hụt."],
+["経費","けいひ","KINH PHÍ","kinh phí",7,"出張の交通費は会社の＿＿で払える。","Tiền đi lại khi công tác được trả bằng kinh phí công ty."],
+["勘定","かんじょう","KHÁM ĐỊNH","thanh toán, tính tiền",7,"すみません、お＿＿をお願いします。","Xin lỗi, cho tôi tính tiền."],
+["弁償","べんしょう","BIỆN THƯỜNG","bồi thường",7,"借りた本を汚してしまったので、＿＿した。","Làm bẩn sách mượn nên tôi đã đền."],
+["請求","せいきゅう","THỈNH CẦU","yêu cầu (thanh toán)",7,"今月の電話代の＿＿書が届いた。","Hóa đơn tiền điện thoại tháng này đã đến."],
+["景気","けいき","CẢNH KHÍ","tình hình (thường nói về kinh tế)",7,"＿＿が悪くて、なかなか仕事が見つからない。","Kinh tế khó khăn nên mãi không tìm được việc."],
+["募金","ぼきん","MỘ KIM","quyên góp, gây quỹ",7,"災害にあった人たちのために＿＿をした。","Tôi đã quyên góp cho những người gặp thiên tai."],
+["募集","ぼしゅう","MỘ TẬP","tuyển dụng",7,"アルバイト＿＿のポスターを見て、応募した。","Thấy tờ tuyển làm thêm nên tôi đã ứng tuyển."],
+["価値","かち","GIÁ TRỊ","giá trị",7,"この古い時計には100万円の＿＿がある。","Chiếc đồng hồ cổ này có giá trị 1 triệu yên."],
+["好む","このむ","HẢO","thích",8,"若い人は甘い飲み物を＿＿傾向がある。","Người trẻ có xu hướng thích đồ uống ngọt."],
+["嫌う","きらう","HIỀM","ghét",8,"うちの猫は水をとても＿＿。","Con mèo nhà tôi rất ghét nước."],
+["願う","ねがう","NGUYỆN","ước, mong, yêu cầu",8,"お正月に、家族の幸せを＿＿。","Ngày Tết, tôi cầu mong gia đình hạnh phúc."],
+["甘える","あまえる","CAM","nũng nịu",8,"末っ子は、いつも母親に＿＿。","Đứa út lúc nào cũng làm nũng mẹ."],
+["かわいがる","かわいがる","—","yêu chiều, cưng chiều",8,"祖母は孫をとても＿＿。","Bà rất cưng chiều cháu."],
+["気付く","きづく","KHÍ PHÓ","nhận ra, chú ý đến",8,"自分の間違いに＿＿のが遅すぎた。","Tôi nhận ra lỗi của mình quá muộn."],
+["疑う","うたがう","NGHI","nghi ngờ",8,"証拠もないのに、人を＿＿のはよくない。","Không có bằng chứng mà nghi ngờ người khác là không tốt."],
+["苦しむ","くるしむ","KHỔ","khổ sở",8,"毎年この季節は、多くの人が花粉症に＿＿。","Mùa này năm nào cũng nhiều người khổ sở vì dị ứng phấn hoa."],
+["悲しむ","かなしむ","BI","buồn",8,"ペットが死んで＿＿のは当然のことだ。","Thú cưng chết thì buồn là chuyện đương nhiên."],
+["がっかりする","がっかりする","—","thất vọng, chán nản",8,"一回失敗したぐらいで、そんなに＿＿な。","Mới thất bại một lần thôi, đừng thất vọng thế."],
+["励ます","はげます","LỆ","động viên, khích lệ",8,"試験に落ちた友だちを＿＿ために、手紙を書いた。","Tôi viết thư để động viên người bạn thi trượt."],
+["うなずく","うなずく","—","gật đầu, đồng ý",8,"「わかった？」と聞くと、子どもは黙って＿＿。","Hỏi “hiểu chưa?” thì đứa bé im lặng gật đầu."],
+["張り切る","はりきる","TRƯƠNG THIẾT","hăng hái, cố gắng",8,"今日から新しいプロジェクトだ。よし、＿＿ぞ！","Hôm nay bắt đầu dự án mới. Được, hăng hái lên nào!"],
+["威張る","いばる","UY TRƯƠNG","kiêu ngạo, ba hoa khoác lác",8,"部長になったからといって、部下に＿＿のはよくない。","Lên trưởng phòng rồi cũng không nên lên mặt với cấp dưới."],
+["怒鳴る","どなる","NỘ MINH","quát mắng, phát cáu",8,"電車の中で大声で＿＿人がいて、怖かった。","Trên tàu có người quát ầm lên, sợ thật."],
+["暴れる","あばれる","BẠO","nổi giận, quậy phá, làm ầm ĩ",8,"酔った客が店の中で＿＿ので、警察を呼んだ。","Khách say quậy phá trong quán nên phải gọi cảnh sát."],
+["しゃがむ","しゃがむ","—","ngồi xổm",9,"足が疲れたので、道の端に＿＿。","Mỏi chân quá nên tôi ngồi xổm bên lề đường."],
+["どく","どく","—","tránh ra",9,"車が来たので、急いで道の真ん中から＿＿。","Xe tới nên tôi vội tránh khỏi giữa đường."],
+["どける","どける","—","dịch chuyển, dẹp ra",9,"机の上の本を＿＿と、下から鍵が出てきた。","Dẹp chồng sách trên bàn ra thì thấy chìa khóa bên dưới."],
+["かぶる","かぶる","—","đội (mũ…)",9,"日差しが強いから、帽子を＿＿ほうがいいよ。","Nắng gắt lắm, nên đội mũ vào."],
+["かぶせる","かぶせる","—","phủ lên, trùm lên, đậy",9,"寝ている子どもに毛布を＿＿。","Đắp chăn lên cho đứa trẻ đang ngủ."],
+["かじる","かじる","—","gặm, cắn",9,"うちの犬は靴を＿＿ので困っている。","Con chó nhà tôi hay gặm giày, phiền ghê."],
+["撃つ","うつ","KÍCH","bắn",9,"映画の最後に、主人公が銃を＿＿シーンがある。","Cuối phim có cảnh nhân vật chính bắn súng."],
+["漕ぐ","こぐ","TÀO","đạp (xe), chèo",9,"自転車を＿＿のは、いい運動になる。","Đạp xe là một cách vận động tốt."],
+["敷く","しく","PHU","trải (thảm), lát",9,"床にカーペットを＿＿と、部屋が暖かくなる。","Trải thảm xuống sàn thì phòng ấm hơn."],
+["つぐ","つぐ","—","rót",9,"お客さんのグラスにビールを＿＿。","Rót bia vào ly cho khách."],
+["配る","くばる","PHỐI","phân phát",9,"駅前でティッシュを＿＿アルバイトをした。","Tôi làm thêm phát khăn giấy trước ga."],
+["放る","ほうる","PHÓNG","ném, bỏ mặc",9,"脱いだ服をそのへんに＿＿な。","Đừng có quăng quần áo cởi ra lung tung."],
+["掘る","ほる","QUẬT","đào, khai quật",9,"うちの犬は庭に穴を＿＿のが好きだ。","Con chó nhà tôi thích đào lỗ ngoài vườn."],
+["まく","まく","—","rắc, rải, gieo",9,"春になったら、庭に花の種を＿＿。","Sang xuân, tôi gieo hạt hoa ngoài vườn."],
+["計る","はかる","KẾ","đo (thời gian), đếm",9,"ストップウォッチで100メートル走の時間を＿＿。","Bấm giờ chạy 100 mét bằng đồng hồ bấm giây."],
+["占う","うらなう","CHIÊM","bói, dự đoán",9,"カードで今日の運勢を＿＿のが趣味だ。","Sở thích của tôi là bói vận may hôm nay bằng bài."],
+["引っ張る","ひっぱる","DẪN TRƯƠNG","kéo, lôi kéo",9,"子どもが「早く！」と母親の手を＿＿。","Đứa bé kéo tay mẹ: “Nhanh lên!”"],
+["突く","つく","ĐỘT","chọc, chống (cằm, tay…)",10,"食事中にテーブルにひじを＿＿のは、マナーが悪い。","Chống khuỷu tay lên bàn khi ăn là bất lịch sự."],
+["突き当たる","つきあたる","ĐỘT ĐƯƠNG","đi đến cuối đường, đối mặt với",10,"この道をまっすぐ行くと、大きな公園に＿＿。","Đi thẳng đường này sẽ tới cuối là một công viên lớn."],
+["立ち止まる","たちどまる","LẬP CHỈ","dừng lại",10,"きれいな桜を見て、思わず＿＿人が多い。","Thấy hoa anh đào đẹp, nhiều người bất giác dừng chân."],
+["近寄る","ちかよる","CẬN KÍ","tiếp cận, tới gần",10,"危ないから、工事現場に＿＿な。","Nguy hiểm, đừng lại gần công trường."],
+["横切る","よこぎる","HOÀNH THIẾT","băng ngang qua",10,"黒い猫が目の前で道を＿＿のを見た。","Tôi thấy con mèo đen băng ngang đường trước mặt."],
+["転ぶ","ころぶ","CHUYỂN","ngã",10,"雪の日は道が滑りやすくて、＿＿人が多い。","Ngày tuyết rơi đường trơn nên nhiều người bị ngã."],
+["つまずく","つまずく","—","vấp, vướng",10,"暗い階段で段差に＿＿と危ない。","Vấp bậc trên cầu thang tối là nguy hiểm."],
+["ひく","ひく","—","chèn, cán qua, tông phải",10,"雨の夜は、車が歩行者を＿＿事故が多い。","Đêm mưa hay có tai nạn xe tông phải người đi bộ."],
+["おぼれる","おぼれる","—","chìm, đuối nước",10,"夏になると、子どもが川で＿＿事故が増える。","Vào hè, tai nạn trẻ em đuối nước ở sông tăng lên."],
+["痛む","いたむ","THỐNG","đau",10,"雨の日になると、昔けがをした膝が＿＿。","Cứ trời mưa là đầu gối từng bị thương lại đau."],
+["かかる","かかる","—","mắc bệnh, lây bệnh",10,"冬はインフルエンザに＿＿人が多い。","Mùa đông nhiều người mắc cúm."],
+["酔う","よう","TÚY","say",10,"お酒に弱いので、ビール一杯ですぐ＿＿。","Tôi uống kém nên một cốc bia là say ngay."],
+["吐く","はく","THỔ","nôn, ói",10,"船に酔って、気分が悪くなり、＿＿人もいた。","Có người say sóng, khó chịu đến mức nôn ra."],
+["診る","みる","CHẨN","chẩn đoán, khám",10,"この病院では、夜でも医者が患者を＿＿。","Ở bệnh viện này, tối bác sĩ vẫn khám cho bệnh nhân."],
+["見舞う","みまう","KIẾN VŨ","đi thăm bệnh, ập đến",10,"入院している友だちを＿＿ために、花を買った。","Tôi mua hoa để đi thăm bạn đang nằm viện."],
+["勤める","つとめる","CẦN","làm việc (cho công ty…)",11,"卒業したら、日本の会社に＿＿つもりだ。","Ra trường tôi định làm việc cho một công ty Nhật."],
+["稼ぐ","かせぐ","GIÁ","kiếm tiền",11,"学費を＿＿ために、毎晩アルバイトをしている。","Tối nào tôi cũng làm thêm để kiếm tiền học phí."],
+["支払う","しはらう","CHI PHẤT","trả tiền, thanh toán",11,"電気代はコンビニで＿＿ことができます。","Tiền điện có thể thanh toán ở cửa hàng tiện lợi."],
+["受け取る","うけとる","THỤ THỦ","nhận",11,"荷物を＿＿ときは、サインが必要です。","Khi nhận hàng cần ký tên."],
+["払い込む","はらいこむ","PHẤT NHẬP","đóng, nộp (tiền vào tài khoản)",11,"授業料を銀行に＿＿のを忘れていた。","Tôi quên nộp học phí vào ngân hàng."],
+["払い戻す","はらいもどす","PHẤT LỆ","trả lại, hoàn tiền",11,"イベントが中止になったので、チケット代を＿＿そうだ。","Sự kiện bị hủy nên nghe nói sẽ hoàn tiền vé."],
+["引き出す","ひきだす","DẪN XUẤT","rút ra (tiền…), khơi gợi",11,"コンビニのATMでお金を＿＿。","Rút tiền ở cây ATM trong cửa hàng tiện lợi."],
+["もうかる","もうかる","—","có lợi nhuận, sinh lời",11,"この商売は思ったより＿＿。","Việc buôn bán này lãi hơn tôi nghĩ."],
+["もうける","もうける","—","kiếm lợi, có con",11,"株で大金を＿＿人もいれば、損をする人もいる。","Có người kiếm bộn tiền nhờ cổ phiếu, cũng có người lỗ."],
+["落ち込む","おちこむ","LẠC XƯỚC","thất vọng, suy sụp",8,"失敗しても、そんなに＿＿ことはないよ。","Thất bại cũng không cần suy sụp đến thế đâu."],
+["売れる","うれる","MẠI","bán chạy",11,"この漫画は若い人によく＿＿。","Bộ truyện này bán chạy trong giới trẻ."],
+["売り切れる","うりきれる","MẠI THIẾT","bán hết sạch",11,"人気のパンは、いつも開店から1時間で＿＿。","Bánh mì nổi tiếng lúc nào cũng hết sạch sau 1 tiếng mở cửa."]
+];
+const W=RAW.map((r,i)=>({id:i,no:i+11,kj:r[0],rd:r[1],hv:r[2],vi:r[3],g:r[4],s:r[5],t:r[6],kana:r[0]===r[1]}));
+const LESSONS=[
+ {id:1,from:11,to:79,title:"Con người, sinh hoạt, thủ tục",def:true},
+ {id:2,from:80,to:160,title:"Tiền bạc, cảm xúc, động từ hành động",def:false}
+];
+const CONF=[["才能","能力"],["長所","個性"],["日程","時期"],["日中","平日"],["意志","感情"],["尊敬","期待"],["名簿","表"],["他人","敵"],["日程","日付"],
+["収入","利益"],["費用","経費"],["費用","予算"],["経費","予算"],["支出","費用"],["支払う","払い込む"],["転ぶ","つまずく"],["どく","どける"],["がっかりする","落ち込む"],["悲しむ","苦しむ"],["怒鳴る","暴れる"],["売れる","売り切れる"],["引き出す","払い戻す"],["稼ぐ","もうける"],["もうかる","もうける"],["好む","願う"],["威張る","暴れる"],["立ち止まる","しゃがむ"]];
+const conf=(a,b)=>CONF.some(([x,y])=>(x===a.kj&&y===b.kj)||(y===a.kj&&x===b.kj));
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let weak=load("vocab-weak",{}),known=load("vocab-known",{}),doneL=load("vocab-done",{});
+const isDone=l=>doneL[l.id]??l.def;
+const lwords=l=>W.filter(w=>w.no>=l.from&&w.no<=l.to);
+const addWeak=w=>{weak[w.id]=(weak[w.id]||0)+1;save("vocab-weak",weak)};
+
+// cánh hoa
+$("petals").innerHTML=Array.from({length:18},()=>{const d=9+Math.random()*9,s=.6+Math.random()*.7;return `<i style="left:${Math.random()*100}%;animation-duration:${d}s,${2+Math.random()*2}s;animation-delay:${-Math.random()*d}s,0s;width:${14*s}px;height:${11*s}px"></i>`}).join("");
+
+const SCREENS=["home","setup","quiz","done","flash","match","speed"];
+function go(id){SCREENS.forEach(s=>$(s).hidden=s!==id);stopTimers();window.scrollTo(0,0)}
+document.addEventListener("click",e=>{if(e.target.closest("[data-home]")){go("home");renderHome()}});
+function toast(t){const el=$("toast");el.textContent=t;el.hidden=false;clearTimeout(toast.h);toast.h=setTimeout(()=>el.hidden=true,2600)}
+
+// ===== nhóm từ đang chọn =====
+let cur={lessons:[],part:"all"};
+const curWords=()=>cur.lessons.flatMap(lwords);
+function parts(){const a=curWords(),n=Math.max(1,Math.round(a.length/15)),size=Math.ceil(a.length/n),o=[];for(let i=0;i<a.length;i+=size)o.push(a.slice(i,i+size));return o}
+function partPool(){
+ const a=curWords();
+ if(cur.part==="all")return a;
+ if(cur.part==="weak")return a.filter(w=>weak[w.id]>0);
+ if(cur.part==="unk")return a.filter(w=>!known[w.id]);
+ return parts()[cur.part]||a;
+}
+function renderParts(el,extra,onPick){
+ const ps=parts();
+ let h=extra.map(([k,label])=>`<button class="chip" data-p="${k}" aria-pressed="${cur.part===k}">${label}</button>`).join("");
+ if(ps.length>1)h+=ps.map((p,i)=>`<button class="chip" data-p="${i}" aria-pressed="${cur.part===i}">${p[0].no}–${p[p.length-1].no}</button>`).join("");
+ h+=`<button class="chip" data-p="all" aria-pressed="${cur.part==="all"}">Tất cả (${curWords().length})</button>`;
+ $(el).innerHTML=h;
+ $(el).onclick=e=>{const b=e.target.closest("[data-p]");if(!b)return;const p=b.dataset.p;cur.part=isNaN(+p)?p:+p;renderParts(el,extra,onPick);onPick&&onPick()};
+}
+
+// ===== trang chủ =====
+function lessonCard(l){
+ const ws=lwords(l),k=ws.filter(w=>known[w.id]).length,d=isDone(l);
+ const head=`<div class="lh"><span class="badge">Bài ${l.id}</span><h3>${esc(l.title)}</h3><span class="mut">${ws.length} từ · số ${l.from}–${l.to}</span></div>`;
+ const games=`<button class="act" data-act="flash" data-l="${l.id}"><b>Flashcard</b><small>Lật thẻ, tự chấm nhớ hay chưa</small></button><button class="act" data-act="match" data-l="${l.id}"><b>Ghép cặp</b><small>Nối từ với nghĩa, tính giờ</small></button><button class="act" data-act="speed" data-l="${l.id}"><b>Đúng hay sai?</b><small>Phản xạ nhanh trong 6 giây</small></button>`;
+ if(!d)return `<article class="glass lesson">${head}<div class="prog"><i style="width:${k/ws.length*100}%"></i></div><span class="mut">Đã thuộc ${k}/${ws.length} thẻ</span><div class="acts">${games}</div><button class="done-b" data-act="done" data-l="${l.id}">✓ Tôi học xong bài này</button></article>`;
+ return `<article class="glass lesson old">${head}<div class="acts"><button class="act main" data-act="review" data-l="${l.id}"><b>Ôn tập</b><small>4 dạng trắc nghiệm + tình huống</small></button>${games}</div><button class="undo" data-act="undo" data-l="${l.id}">Đưa về “Đang học”</button></article>`;
+}
+function renderHome(){
+ const a=LESSONS.filter(l=>!isDone(l)),b=LESSONS.filter(isDone);
+ $("learning").innerHTML=a.length?a.map(lessonCard).join(""):`<div class="glass empty">Chưa có bài mới. Gửi thêm ảnh từ vựng để tạo bài tiếp theo.</div>`;
+ $("learned").innerHTML=(b.length>1?`<button class="go" data-act="review" data-l="all" style="margin:0 0 14px">Ôn tất cả bài đã học (${b.flatMap(lwords).length} từ)</button>`:"")+(b.length?b.map(lessonCard).join(""):`<div class="glass empty">Chưa có bài nào học xong.</div>`);
+}
+$("home").onclick=e=>{
+ const b=e.target.closest("[data-act]");if(!b)return;
+ const act=b.dataset.act,id=b.dataset.l;
+ cur.lessons=id==="all"?LESSONS.filter(isDone):LESSONS.filter(l=>l.id===+id);
+ const l=cur.lessons[0];
+ if(act==="done"){doneL[l.id]=true;save("vocab-done",doneL);renderHome();toast(`Đã chuyển Bài ${l.id} sang “Đã học”. Giờ bạn có thể ôn tập bài này.`);return}
+ if(act==="undo"){doneL[l.id]=false;save("vocab-done",doneL);renderHome();toast(`Bài ${l.id} đã về “Đang học”.`);return}
+ if(act==="review")openSetup();
+ if(act==="flash")openFlash();
+ if(act==="match")openMatch();
+ if(act==="speed")openSpeed();
+};
+
+// ===== ôn tập trắc nghiệm =====
+const MODES=[{id:"mean",name:"Chọn nghĩa",d:"Nhìn Kanji, chọn nghĩa"},{id:"read",name:"Chọn cách đọc",d:"Nhìn Kanji, chọn hiragana"},{id:"kanji",name:"Chọn Kanji",d:"Nhìn nghĩa + cách đọc, chọn chữ"},{id:"ctx",name:"Tình huống ngắn",d:"Điền từ hợp với câu"},{id:"mix",name:"Trộn cả 4 dạng",d:"Giống đề thi thật"}];
+const COUNTS=[["10 câu",10],["20 câu",20],["Toàn bộ",999]];
+const TAGS={mean:"Chọn nghĩa",read:"Chọn cách đọc",kanji:"Chọn Kanji",ctx:"Tình huống"};
+const st={mode:"mean",count:0,custom:null};
+function openSetup(){
+ cur.part="all";go("setup");
+ $("setupTitle").textContent=cur.lessons.length>1?"Ôn tất cả bài đã học":`Ôn tập Bài ${cur.lessons[0].id}`;
+ renderSetup();
+}
+function renderSetup(){
+ $("modes").innerHTML=MODES.map(m=>`<button class="mode glass" data-m="${m.id}" aria-pressed="${st.mode===m.id}"><b>${m.name}</b><span>${m.d}</span></button>`).join("");
+ const wk=curWords().filter(w=>weak[w.id]>0).length;
+ renderParts("sParts",wk?[["weak",`Từ hay sai (${wk})`]]:[]);
+ $("counts").innerHTML=COUNTS.map((c,i)=>`<button class="chip" data-c="${i}" aria-pressed="${st.count===i}">${c[0]}</button>`).join("");
+}
+$("modes").onclick=e=>{const b=e.target.closest("[data-m]");if(b){st.mode=b.dataset.m;renderSetup()}};
+$("counts").onclick=e=>{const b=e.target.closest("[data-c]");if(b){st.count=+b.dataset.c;renderSetup()}};
+
+function pickType(w){let t=st.mode==="mix"?["mean","read","kanji","ctx"][Math.floor(Math.random()*4)]:st.mode;if(w.kana&&(t==="read"||t==="kanji"))t=st.mode==="mix"?"mean":t;return t}
+function distract(w,type,n=3){
+ const key=type==="mean"?"vi":type==="read"?"rd":"kj";
+ const ok=x=>x.id!==w.id&&x[key]!==w[key]&&!((type==="read"||type==="kanji")&&x.kana)&&!(type==="ctx"&&conf(w,x))&&!(type==="kanji"&&x.rd===w.rd);
+ const base=curWords().length>=12?curWords():W;
+ const same=shuf(base.filter(x=>x.g===w.g&&ok(x))),other=shuf(base.filter(x=>x.g!==w.g&&ok(x)));
+ const out=[],seen=new Set([w[key]]);
+ for(const x of same.concat(other)){if(!seen.has(x[key])){seen.add(x[key]);out.push(x)}if(out.length===n)break}
+ return out;
+}
+let Q=[],qi=0,right=0,total=0,wrongSet=new Map(),answered=false,cq=null;
+function start(){
+ let p=shuf(st.custom||partPool());
+ if(st.mode==="read"||st.mode==="kanji")p=p.filter(w=>!w.kana);
+ if(!st.custom)p=p.slice(0,COUNTS[st.count][1]);
+ if(!p.length){toast("Nhóm này chưa có từ nào.");return}
+ Q=p.map(w=>({w,type:pickType(w)}));qi=0;right=0;total=0;wrongSet=new Map();
+ go("quiz");showQ();
+}
+$("start").onclick=()=>{st.custom=null;start()};
+const fullS=w=>esc(w.s).replace("＿＿",`<mark>${esc(w.kj)}</mark>`);
+const wcard=w=>`<div class="wc"><span class="kj">${esc(w.kj)}</span><span class="rd">${w.kana?"":esc(w.rd)}</span><span class="hv">${w.hv==="—"?"":esc(w.hv)}</span></div>`;
+function showQ(){
+ answered=false;cq=Q[qi];const {w,type}=cq;
+ $("barI").style.width=(qi/Q.length*100)+"%";
+ $("score").textContent=`Câu ${qi+1}/${Q.length} · Đúng ${right}`;
+ $("qtag").textContent=TAGS[type];
+ const opts=shuf([w,...distract(w,type)]);cq.opts=opts;
+ let q="",extra="";
+ if(type==="mean")q=`<span class="big">${esc(w.kj)}</span>${w.kana?"":`<span class="sub">${esc(w.rd)}</span>`}`;
+ if(type==="read")q=`<span class="big">${esc(w.kj)}</span><span class="sub">Đọc là gì?</span>`;
+ if(type==="kanji")q=`${esc(w.vi)}<span class="sub">${esc(w.rd)} · chữ Hán nào?</span>`;
+ if(type==="ctx"){q=esc(w.s).replace("＿＿",'<span class="blank">？</span>');extra=`<button class="hint" id="hintB">Xem bản dịch gợi ý</button><p class="vi" id="hintT" hidden>${esc(w.t)}</p>`}
+ $("qtext").innerHTML=q;$("qextra").innerHTML=extra;
+ if(type==="ctx")$("hintB").onclick=()=>{$("hintT").hidden=false;$("hintB").remove()};
+ $("opts").innerHTML=opts.map((o,i)=>{let m,s="";if(type==="mean")m=esc(o.vi);else if(type==="read")m=esc(o.rd);else{m=esc(o.kj);if(type==="ctx"&&!o.kana)s=esc(o.rd)}return `<button class="opt" data-i="${i}"><span class="k">${i+1}</span><span>${m}${s?`<small>${s}</small>`:""}</span></button>`}).join("");
+ $("fb").hidden=true;$("next").hidden=true;
+}
+function choose(i){
+ if(answered)return;answered=true;total++;
+ const {w,type,opts}=cq,good=opts[i].id===w.id,btns=[...$("opts").children];
+ btns.forEach((b,j)=>{b.disabled=true;if(opts[j].id===w.id)b.classList.add("ok")});
+ if(!good){btns[i].classList.add("no");wrongSet.set(w.id,w);addWeak(w);Q.splice(Math.min(qi+4,Q.length),0,{w,type:st.mode==="mix"?pickType(w):type})}
+ else{right++;if(weak[w.id]){weak[w.id]--;if(weak[w.id]<=0)delete weak[w.id];save("vocab-weak",weak)}}
+ const o=opts[i];
+ $("fb").className="fb"+(good?"":" bad");
+ $("fb").innerHTML=`<h3>${good?"Chính xác!":"Chưa đúng, từ này sẽ quay lại sau."}</h3>${wcard(w)}<div>${esc(w.vi)}</div><p class="ex">${fullS(w)}</p><p class="vi">${esc(w.t)}</p>${good?"":`<p class="vi" style="margin-top:8px">Bạn chọn: ${esc(o.kj)}${o.kana?"":"（"+esc(o.rd)+"）"} = ${esc(o.vi)}</p>`}`;
+ $("fb").hidden=false;$("next").hidden=false;
+ $("score").textContent=`Câu ${qi+1}/${Q.length} · Đúng ${right}`;
+ $("next").focus({preventScroll:true});
+}
+$("opts").onclick=e=>{const b=e.target.closest(".opt");if(b)choose(+b.dataset.i)};
+function nextQ(){qi++;if(qi>=Q.length)finish();else{showQ();window.scrollTo(0,0)}}
+$("next").onclick=nextQ;
+function finish(){
+ go("done");
+ const p=total?Math.round(right/total*100):0;
+ $("pct").textContent=p+"%";
+ $("dtitle").textContent=p>=90?"Rất tốt! Nhớ chắc rồi.":p>=70?"Khá ổn, ôn thêm vài từ nữa.":"Cần ôn lại thêm một lượt.";
+ $("dsub").textContent=`Đúng ${right}/${total} lượt (tính cả câu gặp lại). ${wrongSet.size} từ từng chọn sai.`;
+ const ws=[...wrongSet.values()];
+ $("wrongBox").innerHTML=ws.length?`<div class="lbl">Từ cần ôn lại</div><div class="wl">${ws.map(w=>`<div class="glass"><b>${esc(w.kj)}</b><span>${w.kana?"":esc(w.rd)+" · "}${esc(w.vi)}</span></div>`).join("")}</div>`:"";
+ $("retryWrong").hidden=!ws.length;st.lastWrong=ws;
+}
+$("again").onclick=()=>{st.custom=null;start()};
+$("retryWrong").onclick=()=>{st.custom=st.lastWrong;start();st.custom=null};
+
+// ===== flashcard =====
+let deck=[],fc=null,fFlip=false,fDone=0,fSide="jp";
+function openFlash(){
+ const u=curWords().filter(w=>!known[w.id]).length;
+ cur.part=u?"unk":"all";go("flash");
+ $("fTitle").textContent=`Flashcard · Bài ${cur.lessons[0].id}`;
+ renderFParts();renderFSide();flashStart();
+}
+function renderFParts(){const u=curWords().filter(w=>!known[w.id]).length;renderParts("fParts",u?[["unk",`Chưa thuộc (${u})`]]:[],flashStart)}
+function renderFSide(){$("fSide").innerHTML=[["jp","Tiếng Nhật"],["vi","Tiếng Việt"]].map(([k,t])=>`<button class="chip" data-s="${k}" aria-pressed="${fSide===k}">${t}</button>`).join("")}
+$("fSide").onclick=e=>{const b=e.target.closest("[data-s]");if(b){fSide=b.dataset.s;renderFSide();if(fc)showCard()}};
+function flashStart(){deck=shuf(partPool());fDone=0;$("fEnd").hidden=true;$("fArea").hidden=false;nextCard()}
+function nextCard(){
+ if(!deck.length){
+  $("fArea").hidden=true;$("fEnd").hidden=false;fc=null;
+  const k=curWords().filter(w=>known[w.id]).length,n=curWords().length;
+  $("fEnd").innerHTML=`<div class="pct">${k}/${n}</div><div><h2>Hết bộ thẻ rồi!</h2><p class="vi">Bạn đã thuộc ${k} trên ${n} từ của bài. Thử chơi Ghép cặp hoặc Đúng hay sai để nhớ chắc hơn.</p><div class="row"><button class="go" id="fAgain" style="margin:0">Lật lại bộ thẻ</button><button class="sec" data-home>Danh sách bài</button></div></div>`;
+  $("fAgain").onclick=()=>{renderFParts();flashStart()};
+  renderFParts();return;
+ }
+ fc=deck[0];showCard();
+}
+function showCard(){
+ fFlip=false;$("fcard").classList.remove("flip");$("flipB").hidden=false;$("fRate").hidden=true;
+ const w=fc,front=fSide==="jp"?`<span class="big">${esc(w.kj)}</span><span class="tap">Nhớ nghĩa và cách đọc chưa? Chạm để lật</span>`:`<span class="smean">${esc(w.vi)}</span><span class="tap">Từ tiếng Nhật là gì? Chạm để lật</span>`;
+ setTimeout(()=>{$("fFront").innerHTML=front;$("fBack").innerHTML=`${wcard(w)}<div class="mean">${esc(w.vi)}</div><p class="ex">${fullS(w)}</p><p class="vi">${esc(w.t)}</p>`},fFlip?0:150);
+ $("fScore").textContent=`Đã thuộc ${curWords().filter(x=>known[x.id]).length}/${curWords().length}`;
+ $("fLeft").textContent=`Còn ${deck.length} thẻ trong lượt này`;
+}
+function flip(){if(!fc||fFlip)return;fFlip=true;$("fcard").classList.add("flip");$("flipB").hidden=true;$("fRate").hidden=false}
+function rate(ok){
+ if(!fc||!fFlip)return;const w=deck.shift();
+ if(ok){known[w.id]=1;fDone++}else{delete known[w.id];deck.splice(Math.min(3,deck.length),0,w)}
+ save("vocab-known",known);nextCard();
+}
+$("fcard").onclick=flip;$("flipB").onclick=flip;$("fNo").onclick=()=>rate(false);$("fYes").onclick=()=>rate(true);
+
+// ===== ghép cặp =====
+let mt={sel:null,left:0,miss:0,t0:0,tm:null,round:0};
+function openMatch(){cur.part="all";mt.round=0;go("match");renderParts("mParts",[],matchStart);matchStart()}
+function matchStart(){
+ clearInterval(mt.tm);$("mRes").hidden=true;
+ const pick=[],seen=new Set();
+ for(const w of shuf(partPool())){if(!seen.has(w.vi)){seen.add(w.vi);pick.push(w)}if(pick.length===6)break}
+ mt.left=pick.length;mt.miss=0;mt.sel=null;mt.t0=Date.now();mt.round++;
+ $("mL").innerHTML=shuf(pick).map(w=>`<button class="tile jp" data-id="${w.id}" data-s="L">${esc(w.kj)}</button>`).join("");
+ $("mR").innerHTML=shuf(pick).map(w=>`<button class="tile" data-id="${w.id}" data-s="R">${esc(w.vi)}</button>`).join("");
+ mt.tm=setInterval(mScore,250);mScore();
+}
+function mScore(){$("mScore").textContent=`Ván ${mt.round} · ${((Date.now()-mt.t0)/1000).toFixed(0)} giây · Sai ${mt.miss}`}
+$("match").addEventListener("click",e=>{
+ const t=e.target.closest(".tile");if(!t||t.classList.contains("ok"))return;
+ if(!mt.sel||mt.sel.dataset.s===t.dataset.s){if(mt.sel)mt.sel.classList.remove("sel");mt.sel=t;t.classList.add("sel");return}
+ const a=mt.sel;a.classList.remove("sel");mt.sel=null;
+ if(a.dataset.id===t.dataset.id){a.classList.add("ok");t.classList.add("ok");a.disabled=t.disabled=true;mt.left--;if(!mt.left)matchEnd()}
+ else{mt.miss++;const l=a.dataset.s==="L"?a:t;addWeak(W[+l.dataset.id]);[a,t].forEach(x=>{x.classList.remove("bad");void x.offsetWidth;x.classList.add("bad")});mScore()}
+});
+function matchEnd(){
+ clearInterval(mt.tm);const s=((Date.now()-mt.t0)/1000).toFixed(1);
+ $("mRes").hidden=false;
+ $("mRes").innerHTML=`<h2 style="color:var(--pink)">Xong ván ${mt.round}!</h2><p class="vi">${s} giây · sai ${mt.miss} lần${mt.miss===0?" · Hoàn hảo!":""}</p><div class="row"><button class="go" id="mNext" style="margin:0">Ván tiếp theo</button></div>`;
+ $("mNext").onclick=matchStart;$("mNext").focus({preventScroll:true});
+}
+
+// ===== đúng hay sai =====
+const SPT=6000;
+let sp={q:[],i:0,score:0,streak:0,best:0,miss:[],tm:null,t0:0,lock:false};
+function openSpeed(){cur.part="all";go("speed");renderParts("sParts2",[],speedStart);speedStart()}
+function speedStart(){
+ clearInterval(sp.tm);
+ sp.q=shuf(partPool()).slice(0,20).map(w=>{const tr=Math.random()<.5,d=tr?null:distract(w,"mean",1)[0];return {w,m:tr||!d?w.vi:d.vi,tr:tr||!d}});
+ Object.assign(sp,{i:0,score:0,streak:0,best:0,miss:[]});
+ $("sRes").hidden=true;$("sBox").hidden=false;sShow();
+}
+function sShow(){
+ const c=sp.q[sp.i];sp.lock=false;
+ $("sWord").textContent=c.w.kj;$("sMean").textContent=c.m;$("sFb").innerHTML="";
+ sStat();sp.t0=Date.now();clearInterval(sp.tm);
+ sp.tm=setInterval(()=>{const p=1-(Date.now()-sp.t0)/SPT;$("sTimer").style.width=Math.max(0,p*100)+"%";if(p<=0)sAns(null)},50);
+}
+function sStat(){$("sScore").innerHTML=`Câu ${Math.min(sp.i+1,sp.q.length)}/${sp.q.length} · ${sp.score} điểm${sp.streak>1?` · <span class="streak">chuỗi ${sp.streak}</span>`:""}`}
+function sAns(a){
+ if(sp.lock)return;sp.lock=true;clearInterval(sp.tm);
+ const c=sp.q[sp.i],good=a===c.tr;
+ if(good){sp.streak++;sp.best=Math.max(sp.best,sp.streak);sp.score+=10+Math.min(sp.streak-1,5)*2}
+ else{sp.streak=0;sp.miss.push(c.w);addWeak(c.w)}
+ const info=`${esc(c.w.kj)}${c.w.kana?"":"（"+esc(c.w.rd)+"）"} = ${esc(c.w.vi)}`;
+ $("sFb").innerHTML=good?`<span style="color:var(--ok)">Đúng rồi! ${info}</span>`:`<span style="color:var(--bad)">${a===null?"Hết giờ! ":"Chưa đúng. "}${info}</span>`;
+ sStat();
+ setTimeout(()=>{sp.i++;if(sp.i>=sp.q.length)sEnd();else sShow()},good?800:1900);
+}
+function sEnd(){
+ $("sBox").hidden=true;$("sRes").hidden=false;
+ const ms=[...new Map(sp.miss.map(w=>[w.id,w])).values()];
+ $("sRes").innerHTML=`<h2 style="color:var(--pink)">${sp.score} điểm</h2><p class="vi">Chuỗi đúng dài nhất: ${sp.best} · Sai ${sp.miss.length}/${sp.q.length}</p>${ms.length?`<div class="wl">${ms.map(w=>`<div class="glass"><b>${esc(w.kj)}</b><span>${w.kana?"":esc(w.rd)+" · "}${esc(w.vi)}</span></div>`).join("")}</div>`:""}<div class="row"><button class="go" id="sAgain" style="margin:0">Chơi lại</button><button class="sec" data-home>Danh sách bài</button></div>`;
+ $("sAgain").onclick=speedStart;
+}
+$("sNo").onclick=()=>sAns(false);$("sYes").onclick=()=>sAns(true);
+
+function stopTimers(){clearInterval(mt.tm);clearInterval(sp.tm)}
+
+document.addEventListener("keydown",e=>{
+ if(!$("quiz").hidden){if(!answered&&e.key>="1"&&e.key<="4"&&cq.opts[+e.key-1])choose(+e.key-1);else if(answered&&e.key==="Enter"){e.preventDefault();nextQ()}}
+ else if(!$("flash").hidden&&!$("fArea").hidden){if(e.key===" "){e.preventDefault();flip()}else if(e.key==="1")rate(false);else if(e.key==="2")rate(true)}
+ else if(!$("speed").hidden&&!$("sBox").hidden){if(e.key==="ArrowLeft"||e.key==="1")sAns(false);else if(e.key==="ArrowRight"||e.key==="2")sAns(true)}
+});
+
+renderHome();
+}
+</script>
+</body>
+</html>

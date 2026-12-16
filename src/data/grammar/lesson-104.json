@@ -1,0 +1,655 @@
+[
+ {
+  "id": "g037",
+  "lesson": 104,
+  "pattern": "〜っぱなし",
+  "connection": "Vます形 + っぱなし",
+  "meaning": {
+   "vi": "để nguyên…; … suốt",
+   "en": "leave as is; keep ~ing",
+   "zh": "…着不管；一直…"
+  },
+  "nuance": "Văn nói. Nghĩa 1: làm xong rồi để nguyên trạng thái đó (開けっぱなし, つけっぱなし), thường mang ý chê trách. Nghĩa 2: một trạng thái kéo dài liên tục (立ちっぱなし, 負けっぱなし). Khác 〜きり ở chỗ っぱなし nhấn mạnh trạng thái bị bỏ mặc.",
+  "similar": [
+   "g039"
+  ],
+  "examples": [
+   {
+    "ja": "窓を開けっぱなしにして寝たら、風邪をひいてしまった。",
+    "blank": "窓を開け＿＿にして寝たら、風邪をひいてしまった。",
+    "vi": "Tôi để cửa sổ mở nguyên rồi ngủ nên bị cảm mất rồi.",
+    "en": "I slept with the window left open and caught a cold.",
+    "zh": "我开着窗户睡觉，结果感冒了。"
+   },
+   {
+    "ja": "今日は一日中立ちっぱなしの仕事だったので、足が痛い。",
+    "blank": "今日は一日中立ち＿＿の仕事だったので、足が痛い。",
+    "vi": "Hôm nay làm việc đứng suốt cả ngày nên chân tôi đau.",
+    "en": "I was on my feet all day at work today, so my legs hurt.",
+    "zh": "今天的工作一整天都站着，所以脚很疼。"
+   },
+   {
+    "ja": "テレビをつけっぱなしで出かけてしまった。",
+    "blank": "テレビをつけ＿＿で出かけてしまった。",
+    "vi": "Tôi lỡ để tivi bật nguyên rồi đi ra ngoài.",
+    "en": "I went out and left the TV on.",
+    "zh": "我开着电视就出门了。"
+   }
+  ],
+  "order": [
+   {
+    "before": "会議室の",
+    "pieces": [
+     "電気が",
+     "つけっぱなし",
+     "になって",
+     "いた"
+    ],
+    "after": "ので、消しておきました。",
+    "star": 2,
+    "vi": "Đèn phòng họp vẫn để bật nguyên nên tôi đã tắt đi rồi.",
+    "en": "The lights in the meeting room had been left on, so I turned them off.",
+    "zh": "会议室的灯一直开着，所以我把它关了。"
+   }
+  ]
+ },
+ {
+  "id": "g038",
+  "lesson": 104,
+  "pattern": "〜っこない",
+  "connection": "Vます形 + っこない",
+  "meaning": {
+   "vi": "không đời nào…, làm sao mà… được",
+   "en": "there's no way ~",
+   "zh": "根本不可能…"
+  },
+  "nuance": "Văn nói thân mật, phủ định mạnh khả năng xảy ra. Hay đi với động từ khả năng (できっこない, わかりっこない). Không dùng trong văn viết hay với người trên; trang trọng hơn thì dùng 〜わけがない.",
+  "similar": [
+   "g073"
+  ],
+  "examples": [
+   {
+    "ja": "こんなにたくさんの宿題、一日で終わりっこないよ。",
+    "blank": "こんなにたくさんの宿題、一日で終わり＿＿よ。",
+    "vi": "Nhiều bài tập thế này, làm sao mà xong trong một ngày được.",
+    "en": "There's no way I can finish this much homework in one day.",
+    "zh": "这么多作业，一天根本做不完啊。"
+   },
+   {
+    "ja": "宝くじなんて当たりっこないと思いながら、毎年買ってしまう。",
+    "blank": "宝くじなんて当たり＿＿と思いながら、毎年買ってしまう。",
+    "vi": "Dù nghĩ xổ số thì chẳng đời nào trúng, năm nào tôi cũng lỡ mua.",
+    "en": "Even though I think there's no way I'll win the lottery, I end up buying tickets every year.",
+    "zh": "虽然觉得彩票根本不可能中，可每年还是会买。"
+   },
+   {
+    "ja": "初めて来た人にこの道がわかりっこないから、駅まで迎えに行こう。",
+    "blank": "初めて来た人にこの道がわかり＿＿から、駅まで迎えに行こう。",
+    "vi": "Người lần đầu đến thì làm sao biết đường này được, nên mình ra ga đón đi.",
+    "en": "There's no way a first-time visitor could find this road, so let's go pick them up at the station.",
+    "zh": "第一次来的人根本不可能认得这条路，我们去车站接吧。"
+   }
+  ],
+  "order": [
+   {
+    "before": "あんなに高い車、",
+    "pieces": [
+     "私の",
+     "給料では",
+     "買え",
+     "っこない"
+    ],
+    "after": "よ。",
+    "star": 2,
+    "vi": "Chiếc xe đắt như thế, với lương của tôi thì không đời nào mua nổi.",
+    "en": "There's no way I could buy a car that expensive on my salary.",
+    "zh": "那么贵的车，凭我的工资根本买不起。"
+   }
+  ]
+ },
+ {
+  "id": "g039",
+  "lesson": 104,
+  "pattern": "〜きり",
+  "connection": "Vた形 + きり（〜ない） / N + きり / Vます形 + きり",
+  "meaning": {
+   "vi": "từ khi… rồi không…; chỉ…",
+   "en": "since ~ (never again); only",
+   "zh": "自从…就再没…；只有…"
+  },
+  "nuance": "Văn nói (dạng nói thân mật: っきり). Nghĩa chính: Vたきり + phủ định = làm việc đó rồi từ đó không có gì tiếp theo; Nきり = chỉ có (二人きり, 今回きり); Vますきり = dồn hết vào một việc (付ききり). Khác 〜っぱなし (bỏ mặc trạng thái).",
+  "similar": [
+   "g037",
+   "g095"
+  ],
+  "examples": [
+   {
+    "ja": "兄は朝出かけたきり、まだ帰ってこない。",
+    "blank": "兄は朝出かけた＿＿、まだ帰ってこない。",
+    "vi": "Anh tôi ra ngoài từ sáng rồi đến giờ vẫn chưa về.",
+    "en": "My brother went out this morning and still hasn't come back.",
+    "zh": "哥哥早上出去之后，到现在还没回来。"
+   },
+   {
+    "ja": "久しぶりに母と二人きりで温泉旅行に行った。",
+    "blank": "久しぶりに母と二人＿＿で温泉旅行に行った。",
+    "vi": "Lâu lắm rồi tôi mới đi du lịch suối nước nóng chỉ có hai mẹ con.",
+    "en": "For the first time in a while, I went on a hot-spring trip with just my mother.",
+    "zh": "隔了好久，我和妈妈两个人单独去泡温泉旅行了。"
+   },
+   {
+    "ja": "お金を貸すのは今回きりだよ。",
+    "blank": "お金を貸すのは今回＿＿だよ。",
+    "vi": "Cho mượn tiền thì chỉ lần này thôi đấy.",
+    "en": "I'm lending you money this one time only.",
+    "zh": "借钱给你就这一次啊。"
+   }
+  ],
+  "order": [
+   {
+    "before": "彼女とは高校を",
+    "pieces": [
+     "卒業した",
+     "きり",
+     "一度も",
+     "会って"
+    ],
+    "after": "いない。",
+    "star": 1,
+    "vi": "Từ khi tốt nghiệp cấp ba, tôi chưa gặp lại cô ấy lần nào.",
+    "en": "I haven't seen her even once since we graduated from high school.",
+    "zh": "高中毕业之后，我和她一次也没见过。"
+   }
+  ]
+ },
+ {
+  "id": "g040",
+  "lesson": 104,
+  "pattern": "〜げ",
+  "connection": "Aい（〜い）/ Aな / Vます形（〜たい→〜たげ）+ げ",
+  "meaning": {
+   "vi": "có vẻ…, trông như…",
+   "en": "looking ~, seemingly ~",
+   "zh": "看起来…的样子"
+  },
+  "nuance": "Hơi văn viết/văn chương, miêu tả cảm xúc hiện ra bên ngoài của người khác (楽しげ, 寂しげ, 言いたげ). Chia như tính từ đuôi な (〜げな/〜げに). Gần với 〜そう nhưng dùng chủ yếu cho cảm xúc, không dùng cho dự đoán (×降りげ).",
+  "similar": [
+   "g089"
+  ],
+  "examples": [
+   {
+    "ja": "子どもたちは楽しげに公園で遊んでいる。",
+    "blank": "子どもたちは楽し＿＿に公園で遊んでいる。",
+    "vi": "Bọn trẻ đang chơi trong công viên trông rất vui vẻ.",
+    "en": "The children are playing happily in the park.",
+    "zh": "孩子们在公园里玩得很开心的样子。"
+   },
+   {
+    "ja": "彼は何か言いたげな顔でこちらを見ていた。",
+    "blank": "彼は何か言いた＿＿な顔でこちらを見ていた。",
+    "vi": "Anh ấy nhìn về phía tôi với vẻ mặt như muốn nói điều gì.",
+    "en": "He was looking over at me as if he wanted to say something.",
+    "zh": "他一副有话想说的表情看着这边。"
+   },
+   {
+    "ja": "ベンチに一人で座っている老人の後ろ姿は、どこか寂しげだった。",
+    "blank": "ベンチに一人で座っている老人の後ろ姿は、どこか寂し＿＿だった。",
+    "vi": "Bóng lưng của ông cụ ngồi một mình trên ghế đá trông có gì đó cô đơn.",
+    "en": "The back of the old man sitting alone on the bench looked somehow lonely.",
+    "zh": "独自坐在长椅上的老人的背影，看上去有些寂寞。"
+   }
+  ],
+  "order": [
+   {
+    "before": "合格の知らせを聞いた弟は、",
+    "pieces": [
+     "得意",
+     "げな",
+     "顔で",
+     "家族に"
+    ],
+    "after": "報告した。",
+    "star": 1,
+    "vi": "Nghe tin đỗ, em trai tôi báo với cả nhà bằng vẻ mặt đắc ý.",
+    "en": "When he heard he had passed, my younger brother told the family with a proud look.",
+    "zh": "听到合格消息的弟弟，一脸得意地向家人报告。"
+   }
+  ]
+ },
+ {
+  "id": "g041",
+  "lesson": 104,
+  "pattern": "〜なんて／とは",
+  "connection": "普通形 + なんて／とは",
+  "meaning": {
+   "vi": "vậy mà lại…, không ngờ…",
+   "en": "I can't believe ~; to think that ~",
+   "zh": "竟然…，没想到…"
+  },
+  "nuance": "Bày tỏ ngạc nhiên, cảm thán (có khi kèm bất mãn). なんて là văn nói; とは trang trọng hơn, hay đi với まさか, 夢にも思わなかった. Vế sau thường là 信じられない, 驚いた… hoặc lược bỏ.",
+  "similar": [
+   "g003"
+  ],
+  "examples": [
+   {
+    "ja": "あの真面目な田中さんが会社を無断で休むなんて、信じられない。",
+    "blank": "あの真面目な田中さんが会社を無断で休む＿＿、信じられない。",
+    "vi": "Anh Tanaka nghiêm túc như thế mà lại nghỉ làm không báo, thật không tin nổi.",
+    "en": "I can't believe that serious Mr. Tanaka skipped work without telling anyone.",
+    "zh": "那么认真的田中竟然无故旷工，真难以置信。"
+   },
+   {
+    "ja": "まさか自分がテレビに出るとは、夢にも思わなかった。",
+    "blank": "まさか自分がテレビに出る＿＿、夢にも思わなかった。",
+    "vi": "Tôi nằm mơ cũng không nghĩ là mình lại được lên tivi.",
+    "en": "I never dreamed that I would actually appear on TV.",
+    "zh": "做梦也没想到自己竟然会上电视。"
+   },
+   {
+    "ja": "こんな簡単なミスに三日も気づかなかったなんて、恥ずかしい。",
+    "blank": "こんな簡単なミスに三日も気づかなかった＿＿、恥ずかしい。",
+    "vi": "Lỗi đơn giản thế này mà ba ngày liền không nhận ra, thật xấu hổ.",
+    "en": "It's embarrassing that I didn't notice such a simple mistake for three whole days.",
+    "zh": "这么简单的错误竟然三天都没发现，真丢人。"
+   }
+  ],
+  "order": [
+   {
+    "before": "十年ぶりに",
+    "pieces": [
+     "会った",
+     "友人が",
+     "三人の子の母",
+     "になっていたとは"
+    ],
+    "after": "驚いた。",
+    "star": 2,
+    "vi": "Tôi bất ngờ khi người bạn gặp lại sau mười năm đã là mẹ của ba đứa con.",
+    "en": "I was surprised that the friend I met for the first time in ten years had become a mother of three.",
+    "zh": "十年没见的朋友竟然已经是三个孩子的妈妈了，我很吃惊。"
+   }
+  ]
+ },
+ {
+  "id": "g042",
+  "lesson": 104,
+  "pattern": "〜にすぎない",
+  "connection": "N / 普通形 + にすぎない",
+  "meaning": {
+   "vi": "chỉ là… mà thôi",
+   "en": "is nothing more than",
+   "zh": "只不过是…"
+  },
+  "nuance": "Hơi văn viết. Nhấn mạnh mức độ thấp, không có gì quan trọng hơn thế (ただの, わずか hay đi kèm). Khác 〜にほかならない (chính là, khẳng định mạnh).",
+  "similar": [
+   "g097",
+   "g095"
+  ],
+  "examples": [
+   {
+    "ja": "これはまだ私の個人的な意見にすぎないので、参考程度に聞いてください。",
+    "blank": "これはまだ私の個人的な意見＿＿ので、参考程度に聞いてください。",
+    "vi": "Đây mới chỉ là ý kiến cá nhân của tôi, nên anh chị nghe để tham khảo thôi nhé.",
+    "en": "This is merely my personal opinion, so please just take it as a reference.",
+    "zh": "这只不过是我个人的意见，请大家仅作参考。"
+   },
+   {
+    "ja": "彼が社長になるというのは、ただのうわさにすぎない。",
+    "blank": "彼が社長になるというのは、ただのうわさ＿＿。",
+    "vi": "Chuyện anh ấy lên làm giám đốc chỉ là tin đồn mà thôi.",
+    "en": "The idea that he'll become president is nothing more than a rumor.",
+    "zh": "他要当社长的说法只不过是谣言而已。"
+   },
+   {
+    "ja": "合格といっても、一次試験に通ったにすぎない。まだ面接が残っている。",
+    "blank": "合格といっても、一次試験に通った＿＿。まだ面接が残っている。",
+    "vi": "Nói là đỗ nhưng chỉ mới qua vòng thi đầu thôi. Vẫn còn phỏng vấn.",
+    "en": "I say I passed, but I've only gotten through the first round. There's still an interview.",
+    "zh": "说是合格了，也只不过是通过了初试，还有面试呢。"
+   }
+  ],
+  "order": [
+   {
+    "before": "このアプリを使っている社員は",
+    "pieces": [
+     "全体の",
+     "一割",
+     "にすぎない",
+     "が"
+    ],
+    "after": "、みんな便利だと言っている。",
+    "star": 2,
+    "vi": "Số nhân viên dùng ứng dụng này chỉ chiếm một phần mười, nhưng ai cũng nói là tiện.",
+    "en": "Only a tenth of the staff use this app, but all of them say it's convenient.",
+    "zh": "使用这个应用的员工只不过占全体的一成，但大家都说很方便。"
+   }
+  ]
+ },
+ {
+  "id": "g043",
+  "lesson": 104,
+  "pattern": "〜あげく",
+  "connection": "Vた形 / Nの + あげく（に）",
+  "meaning": {
+   "vi": "sau khi… rốt cuộc (kết quả xấu)",
+   "en": "after (a long ~), in the end",
+   "zh": "…到最后（结果不好）"
+  },
+  "nuance": "Sau một quá trình kéo dài, mệt mỏi thì cuối cùng dẫn đến kết quả không mong muốn. Mang sắc thái tiêu cực, khác 〜末に (trung tính, thường là kết quả đạt được sau nỗ lực).",
+  "similar": [
+   "g051"
+  ],
+  "examples": [
+   {
+    "ja": "さんざん迷ったあげく、結局何も買わずに店を出た。",
+    "blank": "さんざん迷った＿＿、結局何も買わずに店を出た。",
+    "vi": "Phân vân mãi, rốt cuộc tôi chẳng mua gì mà rời cửa hàng.",
+    "en": "After dithering for ages, I ended up leaving the store without buying anything.",
+    "zh": "犹豫了半天，结果什么也没买就离开了商店。"
+   },
+   {
+    "ja": "何時間もの言い争いのあげく、計画そのものが中止になった。",
+    "blank": "何時間もの言い争いの＿＿、計画そのものが中止になった。",
+    "vi": "Sau nhiều giờ cãi vã, rốt cuộc kế hoạch bị hủy luôn.",
+    "en": "After hours of arguing, the plan itself ended up being cancelled.",
+    "zh": "争吵了好几个小时，最后整个计划都被取消了。"
+   },
+   {
+    "ja": "彼は転職を何度も繰り返したあげく、借金まで抱えてしまった。",
+    "blank": "彼は転職を何度も繰り返した＿＿、借金まで抱えてしまった。",
+    "vi": "Anh ta chuyển việc hết lần này đến lần khác, rốt cuộc còn mắc cả nợ.",
+    "en": "After changing jobs again and again, he even ended up in debt.",
+    "zh": "他一再换工作，到最后连债都背上了。"
+   }
+  ],
+  "order": [
+   {
+    "before": "弟は親と",
+    "pieces": [
+     "大げんかした",
+     "あげく",
+     "家を",
+     "出て"
+    ],
+    "after": "行ってしまった。",
+    "star": 1,
+    "vi": "Em trai tôi cãi nhau to với bố mẹ, rốt cuộc bỏ nhà đi mất.",
+    "en": "After a huge fight with our parents, my brother ended up leaving home.",
+    "zh": "弟弟和父母大吵一架，最后离家出走了。"
+   }
+  ]
+ },
+ {
+  "id": "g044",
+  "lesson": 104,
+  "pattern": "〜べき",
+  "connection": "V辞書形 + べきだ／べきではない（する→すべき）",
+  "meaning": {
+   "vi": "nên…, phải…",
+   "en": "should, ought to",
+   "zh": "应该…"
+  },
+  "nuance": "Nói về điều đúng đắn, nên làm theo lẽ thường hay đạo lý (ý kiến của người nói). Mạnh hơn 〜ほうがいい; không dùng cho quy định pháp luật (dùng 〜なければならない). Bổ nghĩa danh từ: 〜べき＋N.",
+  "similar": [
+   "g001"
+  ],
+  "examples": [
+   {
+    "ja": "約束の時間に遅れるときは、早めに連絡するべきだ。",
+    "blank": "約束の時間に遅れるときは、早めに連絡する＿＿だ。",
+    "vi": "Khi trễ giờ hẹn thì nên liên lạc sớm.",
+    "en": "When you're going to be late, you should let people know early.",
+    "zh": "约好的时间要迟到时，应该早点联系。"
+   },
+   {
+    "ja": "人がいないところで、その人の悪口を言うべきではない。",
+    "blank": "人がいないところで、その人の悪口を言う＿＿ではない。",
+    "vi": "Không nên nói xấu người khác sau lưng họ.",
+    "en": "You shouldn't speak ill of people behind their backs.",
+    "zh": "不应该在背后说别人的坏话。"
+   },
+   {
+    "ja": "若いうちに読んでおくべき本を、先生に何冊か教えてもらった。",
+    "blank": "若いうちに読んでおく＿＿本を、先生に何冊か教えてもらった。",
+    "vi": "Thầy đã giới thiệu cho tôi vài cuốn sách nên đọc khi còn trẻ.",
+    "en": "My teacher told me about several books one should read while young.",
+    "zh": "老师告诉了我几本年轻时应该读的书。"
+   }
+  ],
+  "order": [
+   {
+    "before": "自分の",
+    "pieces": [
+     "間違いは",
+     "素直に",
+     "認める",
+     "べきだ"
+    ],
+    "after": "と思う。",
+    "star": 2,
+    "vi": "Tôi nghĩ nên thành thật thừa nhận sai lầm của mình.",
+    "en": "I think we should honestly admit our own mistakes.",
+    "zh": "我认为应该坦率地承认自己的错误。"
+   }
+  ]
+ },
+ {
+  "id": "g045",
+  "lesson": 104,
+  "pattern": "〜というより",
+  "connection": "N / 普通形（Aな・N は だ が省略されることが多い）+ というより",
+  "meaning": {
+   "vi": "nói là… thì đúng hơn là…",
+   "en": "rather than ~ (it's more like)",
+   "zh": "与其说…不如说…"
+  },
+  "nuance": "So sánh hai cách diễn đạt, cho rằng cách sau phù hợp hơn. Hay đi với むしろ ở vế sau. Không phải so sánh hai sự vật khác nhau mà là đánh giá lại cùng một sự việc.",
+  "similar": [
+   "g104"
+  ],
+  "examples": [
+   {
+    "ja": "今日は涼しいというより、少し寒いくらいだ。",
+    "blank": "今日は涼しい＿＿、少し寒いくらいだ。",
+    "vi": "Hôm nay nói là mát thì đúng hơn là hơi lạnh.",
+    "en": "Today it's not so much cool as a bit cold.",
+    "zh": "今天与其说凉快，不如说有点冷。"
+   },
+   {
+    "ja": "彼は友達というより、家族のような存在だ。",
+    "blank": "彼は友達＿＿、家族のような存在だ。",
+    "vi": "Anh ấy không hẳn là bạn mà giống như người nhà hơn.",
+    "en": "He's more like family than a friend.",
+    "zh": "他与其说是朋友，不如说更像家人。"
+   },
+   {
+    "ja": "今回失敗したのは、運が悪かったというより、準備が足りなかったからだ。",
+    "blank": "今回失敗したのは、運が悪かった＿＿、準備が足りなかったからだ。",
+    "vi": "Lần này thất bại không hẳn là do xui mà đúng hơn là do chuẩn bị chưa đủ.",
+    "en": "This time we failed not so much because of bad luck as because we didn't prepare enough.",
+    "zh": "这次失败与其说是运气不好，不如说是准备不足。"
+   }
+  ],
+  "order": [
+   {
+    "before": "父が台所でやっていることは、",
+    "pieces": [
+     "料理",
+     "というより",
+     "むしろ",
+     "実験に近い"
+    ],
+    "after": "。",
+    "star": 2,
+    "vi": "Việc bố tôi làm trong bếp nói là nấu ăn thì đúng hơn là gần với thí nghiệm.",
+    "en": "What my dad does in the kitchen is less like cooking and more like an experiment.",
+    "zh": "爸爸在厨房里做的事，与其说是做饭，不如说更像做实验。"
+   }
+  ]
+ },
+ {
+  "id": "g046",
+  "lesson": 104,
+  "pattern": "〜にかかわらず／にかかわりなく",
+  "connection": "N + にかかわらず（V辞書形 + Vない形 + にかかわらず）",
+  "meaning": {
+   "vi": "bất kể, không liên quan đến",
+   "en": "regardless of",
+   "zh": "不论…，不管…"
+  },
+  "nuance": "Đi với danh từ chứa nhiều khả năng (天候, 年齢, 有無) hoặc cặp đối lập (晴雨, 行く行かない). Khác hẳn 〜にもかかわらず (mặc dù). Gần nghĩa 〜を問わず nhưng trợ từ khác (に / を).",
+  "similar": [
+   "g047",
+   "g053"
+  ],
+  "examples": [
+   {
+    "ja": "このイベントは天候にかかわらず、予定どおり行います。",
+    "blank": "このイベントは天候＿＿、予定どおり行います。",
+    "vi": "Sự kiện này sẽ diễn ra theo kế hoạch bất kể thời tiết.",
+    "en": "This event will be held as planned regardless of the weather.",
+    "zh": "这个活动不论天气如何，都将按计划举行。"
+   },
+   {
+    "ja": "経験の有無にかかわりなく、だれでも応募できます。",
+    "blank": "経験の有無＿＿、だれでも応募できます。",
+    "vi": "Bất kể có kinh nghiệm hay không, ai cũng có thể ứng tuyển.",
+    "en": "Anyone can apply, regardless of whether they have experience.",
+    "zh": "不论有无经验，任何人都可以报名。"
+   },
+   {
+    "ja": "参加するしないにかかわらず、来週までに返事をください。",
+    "blank": "参加するしない＿＿、来週までに返事をください。",
+    "vi": "Dù tham gia hay không, xin hãy trả lời trước tuần sau.",
+    "en": "Whether or not you'll take part, please reply by next week.",
+    "zh": "不管参加与否，请在下周之前回复。"
+   }
+  ],
+  "order": [
+   {
+    "before": "この駐車場は",
+    "pieces": [
+     "利用",
+     "時間の",
+     "長さに",
+     "かかわらず"
+    ],
+    "after": "、一回千円です。",
+    "star": 2,
+    "vi": "Bãi đỗ xe này bất kể thời gian sử dụng dài hay ngắn đều là một nghìn yên một lần.",
+    "en": "This parking lot costs 1,000 yen per visit, regardless of how long you use it.",
+    "zh": "这个停车场不论使用时间长短，每次都是一千日元。"
+   }
+  ]
+ },
+ {
+  "id": "g047",
+  "lesson": 104,
+  "pattern": "〜にもかかわらず",
+  "connection": "N / 普通形（Aな・N である）+ にもかかわらず",
+  "meaning": {
+   "vi": "mặc dù…, bất chấp…",
+   "en": "despite, even though",
+   "zh": "尽管…（却）"
+  },
+  "nuance": "Văn viết, trang trọng. Vế sau là kết quả trái với dự đoán, thường kèm ngạc nhiên hay bất mãn. Không dùng với vế sau là mệnh lệnh, ý chí. Đừng nhầm với 〜にかかわらず (bất kể).",
+  "similar": [
+   "g046",
+   "g015",
+   "g005"
+  ],
+  "examples": [
+   {
+    "ja": "熱があるにもかかわらず、彼は大事な会議に出席した。",
+    "blank": "熱がある＿＿、彼は大事な会議に出席した。",
+    "vi": "Mặc dù bị sốt, anh ấy vẫn dự cuộc họp quan trọng.",
+    "en": "Even though he had a fever, he attended the important meeting.",
+    "zh": "尽管发着烧，他还是出席了重要的会议。"
+   },
+   {
+    "ja": "何度も注意されたにもかかわらず、また同じミスをしてしまった。",
+    "blank": "何度も注意された＿＿、また同じミスをしてしまった。",
+    "vi": "Dù đã bị nhắc nhở nhiều lần, tôi lại mắc đúng lỗi đó.",
+    "en": "Despite being warned many times, I made the same mistake again.",
+    "zh": "尽管被提醒过好多次，我还是又犯了同样的错误。"
+   },
+   {
+    "ja": "平日にもかかわらず、遊園地はとても混んでいた。",
+    "blank": "平日＿＿、遊園地はとても混んでいた。",
+    "vi": "Dù là ngày thường, công viên giải trí vẫn rất đông.",
+    "en": "Even though it was a weekday, the amusement park was very crowded.",
+    "zh": "尽管是工作日，游乐园还是非常拥挤。"
+   }
+  ],
+  "order": [
+   {
+    "before": "彼女は",
+    "pieces": [
+     "忙しい",
+     "にもかかわらず",
+     "私の",
+     "引っ越しを"
+    ],
+    "after": "手伝ってくれた。",
+    "star": 2,
+    "vi": "Dù bận rộn, cô ấy vẫn giúp tôi chuyển nhà.",
+    "en": "Even though she was busy, she helped me move.",
+    "zh": "尽管她很忙，还是帮我搬了家。"
+   }
+  ]
+ },
+ {
+  "id": "g048",
+  "lesson": 104,
+  "pattern": "〜あまり（に）",
+  "connection": "Nの / Aな + な / V辞書形・Vた形 + あまり（に）",
+  "meaning": {
+   "vi": "vì quá… nên…",
+   "en": "so ~ that; out of excessive ~",
+   "zh": "由于过于…"
+  },
+  "nuance": "Mức độ cảm xúc/trạng thái quá cao dẫn đến kết quả không bình thường, thường là xấu. Hay dùng với danh từ cảm xúc (緊張のあまり, 喜びのあまり). Vế sau không dùng ý chí, mệnh lệnh.",
+  "similar": [
+   "g022"
+  ],
+  "examples": [
+   {
+    "ja": "緊張のあまり、面接で自分の名前を言い間違えてしまった。",
+    "blank": "緊張の＿＿、面接で自分の名前を言い間違えてしまった。",
+    "vi": "Vì quá căng thẳng, tôi nói nhầm cả tên mình trong buổi phỏng vấn.",
+    "en": "I was so nervous that I got my own name wrong in the interview.",
+    "zh": "由于太紧张，面试时连自己的名字都说错了。"
+   },
+   {
+    "ja": "子どもを心配するあまり、親が何でも決めてしまうのはよくない。",
+    "blank": "子どもを心配する＿＿、親が何でも決めてしまうのはよくない。",
+    "vi": "Vì quá lo cho con mà bố mẹ quyết định mọi thứ thay con thì không tốt.",
+    "en": "It's not good for parents to decide everything because they worry too much about their kids.",
+    "zh": "父母因为过于担心孩子而什么都替孩子决定，这样不好。"
+   },
+   {
+    "ja": "優勝したうれしさのあまり、選手たちは抱き合って泣いた。",
+    "blank": "優勝したうれしさの＿＿、選手たちは抱き合って泣いた。",
+    "vi": "Vì quá vui khi vô địch, các cầu thủ ôm nhau khóc.",
+    "en": "Overjoyed at winning the championship, the players hugged each other and cried.",
+    "zh": "由于夺冠太高兴，选手们抱在一起哭了。"
+   }
+  ],
+  "order": [
+   {
+    "before": "彼は",
+    "pieces": [
+     "仕事に",
+     "熱中する",
+     "あまり",
+     "食事を"
+    ],
+    "after": "とるのを忘れていた。",
+    "star": 2,
+    "vi": "Vì quá mải mê công việc, anh ấy quên cả ăn.",
+    "en": "He was so absorbed in his work that he forgot to eat.",
+    "zh": "他由于过于投入工作，连饭都忘了吃。"
+   }
+  ]
+ }
+]
