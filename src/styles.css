@@ -536,3 +536,18 @@ a.act{text-decoration:none;color:inherit;display:block}
 .inline-form .field{flex:1 1 220px;margin:0}
 .sync-s{font-size:12px;color:var(--mut)}
 .lrow-meta a{min-height:44px;display:inline-flex;align-items:center}
+/* ngữ pháp: danh sách bài thu gọn, bấm để mở */
+.units{display:flex;flex-direction:column;gap:12px;margin-top:10px}
+.unit{padding:0;overflow:hidden}
+.unit.done{border-left:5px solid var(--ok)}
+.unit.done .badge{background:var(--ok)}
+.unit-h{width:100%;display:flex;align-items:center;gap:12px;padding:14px 16px;background:none;border:0;text-align:left;min-height:64px}
+.unit-t{flex:1;display:flex;flex-direction:column;gap:2px;min-width:0}
+.unit-t b{font:700 19px "Zen Maru Gothic"}
+.unit-peek{font-size:14px;color:var(--pink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.unit.open .unit-peek{display:none}
+.chev{font-size:18px;color:var(--mut);transition:transform .2s}
+.unit.open .chev{transform:rotate(180deg)}
+.unit-b{padding:0 14px 16px;animation:fade .15s}
+.unit-b .gitem{background:var(--bg);border:1.5px solid var(--line);border-radius:14px}
+.unit-go{margin-top:12px}

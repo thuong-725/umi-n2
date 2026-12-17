@@ -11,7 +11,10 @@ export const MAX = 100;
 /** Số từ của mỗi bài (chưa tính chỗ cắt ưu tiên). */
 export function planSizes(n, min = MIN, max = MAX) {
   if (n < min) return { sizes: [], pending: n };
-  let k = Math.ceil(n / max);
+  // nhắm khoảng 92 từ/bài để còn chỗ dời điểm cắt về ranh giới loại từ / nhóm nghĩa
+  const target = Math.round(min + (max - min) * 0.6);
+  let k = Math.ceil(n / target);
+  if (min * k > n) k = Math.ceil(n / max);
   if (min * k <= n) {
     const base = Math.floor(n / k), extra = n % k;
     return { sizes: Array.from({ length: k }, (_, i) => base + (i < extra ? 1 : 0)), pending: 0 };

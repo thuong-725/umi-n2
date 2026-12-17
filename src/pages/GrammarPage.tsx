@@ -1,10 +1,10 @@
 import { useMemo } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import { ALL_GRAMMAR, GRAMMAR_BY_ID, LESSONS, lessonGrammar } from "../data";
-import { setKnown, useProgress } from "../lib/progressStore";
+import { isDone, setKnown, useProgress } from "../lib/progressStore";
 import type { GrammarPoint } from "../lib/types";
 import { EmptyState, PageHeader, SearchBox } from "../components/kit";
-import { Chips, Example, Speak, TriMeaning } from "../components/ui";
+import { Example, Speak, TriMeaning } from "../components/ui";
 import { ItemHistory } from "../components/History";
 import { useTitle } from "../layout/Layout";
 import { matchGrammar } from "./LessonDetail";
@@ -18,53 +18,73 @@ export function GrammarPage() {
   const p = useProgress();
   const [sp, setSp] = useSearchParams();
   const q = sp.get("q") ?? "";
-  const bai = sp.get("bai") ?? "all";
+  const open = new Set((sp.get("mo") ?? "").split(",").filter(Boolean).map(Number));
+  const searching = q.trim().length > 0;
   const upd = (k: string, v: string) => {
     const n = new URLSearchParams(sp);
-    if (!v || v === "all") n.delete(k);
+    if (!v) n.delete(k);
     else n.set(k, v);
     setSp(n, { replace: true });
   };
+  const toggle = (id: number) => {
+    const n = new Set(open);
+    if (n.has(id)) n.delete(id);
+    else n.add(id);
+    upd("mo", [...n].sort().join(","));
+  };
   const groups = useMemo(
-    () =>
-      GLESSONS.filter((l) => bai === "all" || String(l.id) === bai)
-        .map((l) => ({ l, items: lessonGrammar(l).filter((g) => matchGrammar(g, q.trim())) }))
-        .filter((x) => x.items.length),
-    [q, bai],
+    () => GLESSONS.map((l) => ({ l, all: lessonGrammar(l), items: lessonGrammar(l).filter((g) => matchGrammar(g, q.trim())) })),
+    [q],
   );
+  const shown = searching ? groups.filter((x) => x.items.length) : groups;
   const n = groups.reduce((s, g) => s + g.items.length, 0);
 
   return (
     <div className="wrap screen">
-      <PageHeader title="Ngữ pháp" sub={`${ALL_GRAMMAR.length} mẫu ngữ pháp N2, chia theo ${GLESSONS.length} bài. Câu ví dụ do Umi tự biên soạn.`} />
+      <PageHeader title="Ngữ pháp" sub={`${ALL_GRAMMAR.length} mẫu ngữ pháp N2, chia theo ${GLESSONS.length} bài. Bấm vào một bài để xem các mẫu.`} />
       <SearchBox value={q} onChange={(v) => upd("q", v)} placeholder="Tìm mẫu (〜わけ), nghĩa (mặc dù), cách nối…" />
-      <div className="filters">
-        <div className="f-row"><span className="f-l">Bài</span>
-          <Chips<string> items={[["all", "Tất cả"], ...GLESSONS.map((l) => [String(l.id), unitName(l.id)] as [string, string])]} value={bai} onChange={(v) => upd("bai", v)} />
+      {searching && <p className="mut sm" aria-live="polite">Tìm thấy {n} mẫu</p>}
+      {shown.length ? (
+        <div className="units">
+          {shown.map(({ l, all, items }) => {
+            const isOpen = searching || open.has(l.id);
+            const known = all.filter((g) => p.known[g.id]).length;
+            const done = isDone(l, p);
+            return (
+              <section key={l.id} className={"glass unit" + (isOpen ? " open" : "") + (done ? " done" : "")}>
+                <button className="unit-h" aria-expanded={isOpen} aria-controls={`u-${l.id}`} onClick={() => !searching && toggle(l.id)}>
+                  <span className="badge">NP{l.id - 100}</span>
+                  <span className="unit-t">
+                    <b>{unitName(l.id)}</b>
+                    <span className="mut sm">
+                      {searching ? `${items.length}/${all.length} mẫu khớp` : `${all.length} mẫu · đã thuộc ${known}/${all.length}`}
+                      {done && " · ✓ Đã xong"}
+                    </span>
+                    <span className="unit-peek">{all.slice(0, 4).map((g) => g.pattern).join("　")}{all.length > 4 ? "　…" : ""}</span>
+                  </span>
+                  {!searching && <span className="chev" aria-hidden="true">▾</span>}
+                </button>
+                {isOpen && (
+                  <div id={`u-${l.id}`} className="unit-b">
+                    <div className="glist">
+                      {items.map((g) => (
+                        <Link key={g.id} to={`/ngu-phap/${g.id}`} className="gitem">
+                          <b className="gp">{g.pattern}</b>
+                          <span className="gm">{g.meaning[p.settings.lang]}</span>
+                          {p.known[g.id] && <span className="st st-known">Đã thuộc</span>}
+                          {(p.weak[g.id] ?? 0) > 0 && <span className="st st-weak">Hay sai</span>}
+                        </Link>
+                      ))}
+                    </div>
+                    <Link className="btn sec unit-go" to={`/hoc-bai/${l.id}`}>Học bài NP{l.id - 100} →</Link>
+                  </div>
+                )}
+              </section>
+            );
+          })}
         </div>
-      </div>
-      <p className="mut sm" aria-live="polite">{n} mẫu</p>
-      {groups.length ? (
-        groups.map(({ l, items }) => (
-          <section key={l.id} className="gsec">
-            <div className="sh">
-              <h2>{unitName(l.id)}</h2>
-              <Link to={`/hoc-bai/${l.id}`} className="mut sm">Học bài NP{l.id - 100} →</Link>
-            </div>
-            <div className="glist">
-              {items.map((g) => (
-                <Link key={g.id} to={`/ngu-phap/${g.id}`} className="glass gitem">
-                  <b className="gp">{g.pattern}</b>
-                  <span className="gm">{g.meaning[p.settings.lang]}</span>
-                  {p.known[g.id] && <span className="st st-known">Đã thuộc</span>}
-                  {(p.weak[g.id] ?? 0) > 0 && <span className="st st-weak">Hay sai</span>}
-                </Link>
-              ))}
-            </div>
-          </section>
-        ))
       ) : (
-        <EmptyState icon="🔍" title="Không tìm thấy mẫu nào" />
+        <EmptyState icon="🔍" title="Không tìm thấy mẫu nào">Thử gõ nghĩa tiếng Việt không dấu, ví dụ “mac du”.</EmptyState>
       )}
     </div>
   );
