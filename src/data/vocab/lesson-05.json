@@ -1,0 +1,2004 @@
+[
+ {
+  "id": "w0343",
+  "lesson": 5,
+  "no": 343,
+  "word": "当選",
+  "reading": "とうせん",
+  "hanViet": "ĐƯƠNG TUYỂN",
+  "pos": "danh từ・する",
+  "group": "xa-hoi",
+  "meaning": {
+   "vi": "trúng cử, đắc cử; trúng giải",
+   "en": "being elected; winning (a prize)",
+   "zh": "当选；中选"
+  },
+  "example": {
+   "ja": "彼は二回目の選挙で初めて当選した。",
+   "blank": "彼は二回目の選挙で初めて＿＿した。",
+   "vi": "Anh ấy lần đầu đắc cử trong cuộc bầu cử thứ hai.",
+   "en": "He was elected for the first time in his second election.",
+   "zh": "他在第二次选举中首次当选。"
+  }
+ },
+ {
+  "id": "w0344",
+  "lesson": 5,
+  "no": 344,
+  "word": "抽選",
+  "reading": "ちゅうせん",
+  "hanViet": "TRỪU TUYỂN",
+  "pos": "danh từ・する",
+  "group": "xa-hoi",
+  "meaning": {
+   "vi": "bốc thăm, rút thăm",
+   "en": "lottery, drawing lots",
+   "zh": "抽签；抽奖"
+  },
+  "example": {
+   "ja": "コンサートのチケットは抽選で販売される。",
+   "blank": "コンサートのチケットは＿＿で販売される。",
+   "vi": "Vé buổi hòa nhạc được bán theo hình thức bốc thăm.",
+   "en": "Concert tickets will be sold by lottery.",
+   "zh": "演唱会的门票通过抽签方式销售。"
+  }
+ },
+ {
+  "id": "w0345",
+  "lesson": 5,
+  "no": 345,
+  "word": "配布",
+  "reading": "はいふ",
+  "hanViet": "PHỐI BỐ",
+  "pos": "danh từ・する",
+  "group": "xa-hoi",
+  "meaning": {
+   "vi": "phân phát, phát",
+   "en": "distribution; to hand out",
+   "zh": "分发"
+  },
+  "example": {
+   "ja": "駅前で新しい店のチラシを配布している。",
+   "blank": "駅前で新しい店のチラシを＿＿している。",
+   "vi": "Trước nhà ga người ta đang phát tờ rơi của cửa hàng mới.",
+   "en": "They are handing out flyers for a new shop in front of the station.",
+   "zh": "车站前在分发新店的传单。"
+  }
+ },
+ {
+  "id": "w0346",
+  "lesson": 5,
+  "no": 346,
+  "word": "失格",
+  "reading": "しっかく",
+  "hanViet": "THẤT CÁCH",
+  "pos": "danh từ・する",
+  "group": "xa-hoi",
+  "meaning": {
+   "vi": "mất tư cách, bị loại",
+   "en": "disqualification; to be disqualified",
+   "zh": "失去资格；取消资格"
+  },
+  "example": {
+   "ja": "その選手はルール違反で失格になった。",
+   "blank": "その選手はルール違反で＿＿になった。",
+   "vi": "Vận động viên đó bị loại vì vi phạm luật.",
+   "en": "That athlete was disqualified for breaking the rules.",
+   "zh": "那名选手因违规被取消了资格。"
+  }
+ },
+ {
+  "id": "w0347",
+  "lesson": 5,
+  "no": 347,
+  "word": "余暇",
+  "reading": "よか",
+  "hanViet": "DƯ HẠ",
+  "pos": "danh từ",
+  "group": "xa-hoi",
+  "meaning": {
+   "vi": "thời gian rảnh, thời gian rỗi",
+   "en": "leisure, spare time",
+   "zh": "业余时间；闲暇"
+  },
+  "example": {
+   "ja": "余暇を利用して、絵を習い始めた。",
+   "blank": "＿＿を利用して、絵を習い始めた。",
+   "vi": "Tôi tận dụng thời gian rảnh để bắt đầu học vẽ.",
+   "en": "I started learning to paint in my spare time.",
+   "zh": "我利用业余时间开始学画画。"
+  }
+ },
+ {
+  "id": "w0348",
+  "lesson": 5,
+  "no": 348,
+  "word": "行事",
+  "reading": "ぎょうじ",
+  "hanViet": "HÀNH SỰ",
+  "pos": "danh từ",
+  "group": "xa-hoi",
+  "meaning": {
+   "vi": "sự kiện, lễ hội (thường niên)",
+   "en": "event, (annual) function",
+   "zh": "活动；仪式"
+  },
+  "example": {
+   "ja": "この学校では一年を通していろいろな行事がある。",
+   "blank": "この学校では一年を通していろいろな＿＿がある。",
+   "vi": "Trường này có nhiều sự kiện suốt cả năm.",
+   "en": "This school has various events throughout the year.",
+   "zh": "这所学校一年中有各种各样的活动。"
+  }
+ },
+ {
+  "id": "w0349",
+  "lesson": 5,
+  "no": 349,
+  "word": "理想",
+  "reading": "りそう",
+  "hanViet": "LÝ TƯỞNG",
+  "pos": "danh từ",
+  "group": "tinh-than",
+  "meaning": {
+   "vi": "lý tưởng",
+   "en": "ideal",
+   "zh": "理想"
+  },
+  "example": {
+   "ja": "駅から近くて静かな、理想の部屋が見つかった。",
+   "blank": "駅から近くて静かな、＿＿の部屋が見つかった。",
+   "vi": "Tôi đã tìm được căn phòng lý tưởng, gần ga lại yên tĩnh.",
+   "en": "I found my ideal room, close to the station and quiet.",
+   "zh": "找到了离车站近又安静的理想房间。"
+  }
+ },
+ {
+  "id": "w0350",
+  "lesson": 5,
+  "no": 350,
+  "word": "現実",
+  "reading": "げんじつ",
+  "hanViet": "HIỆN THỰC",
+  "pos": "danh từ",
+  "group": "tinh-than",
+  "meaning": {
+   "vi": "hiện thực, thực tế",
+   "en": "reality",
+   "zh": "现实"
+  },
+  "example": {
+   "ja": "夢ばかり見ていないで、現実を見なさい。",
+   "blank": "夢ばかり見ていないで、＿＿を見なさい。",
+   "vi": "Đừng chỉ mơ mộng, hãy nhìn vào thực tế đi.",
+   "en": "Stop just dreaming and face reality.",
+   "zh": "别光做梦了，看看现实吧。"
+  }
+ },
+ {
+  "id": "w0351",
+  "lesson": 5,
+  "no": 351,
+  "word": "体験",
+  "reading": "たいけん",
+  "hanViet": "THỂ NGHIỆM",
+  "pos": "danh từ・する",
+  "group": "tinh-than",
+  "meaning": {
+   "vi": "trải nghiệm",
+   "en": "(personal) experience; to experience",
+   "zh": "体验"
+  },
+  "example": {
+   "ja": "農家に泊まって、米作りを体験した。",
+   "blank": "農家に泊まって、米作りを＿＿した。",
+   "vi": "Tôi ở lại nhà nông dân và trải nghiệm việc trồng lúa.",
+   "en": "I stayed at a farmhouse and experienced rice farming.",
+   "zh": "我住在农家，体验了种稻子。"
+  }
+ },
+ {
+  "id": "w0352",
+  "lesson": 5,
+  "no": 352,
+  "word": "空想",
+  "reading": "くうそう",
+  "hanViet": "KHÔNG TƯỞNG",
+  "pos": "danh từ・する",
+  "group": "tinh-than",
+  "meaning": {
+   "vi": "tưởng tượng, mộng tưởng",
+   "en": "fantasy, daydream; to imagine",
+   "zh": "空想；幻想"
+  },
+  "example": {
+   "ja": "子どものころは、空を飛ぶ自分をよく空想した。",
+   "blank": "子どものころは、空を飛ぶ自分をよく＿＿した。",
+   "vi": "Hồi nhỏ, tôi hay tưởng tượng mình bay trên bầu trời.",
+   "en": "As a child I often daydreamed about flying in the sky.",
+   "zh": "小时候，我经常幻想自己在天上飞。"
+  }
+ },
+ {
+  "id": "w0353",
+  "lesson": 5,
+  "no": 353,
+  "word": "実物",
+  "reading": "じつぶつ",
+  "hanViet": "THỰC VẬT",
+  "pos": "danh từ",
+  "group": "tinh-than",
+  "meaning": {
+   "vi": "đồ thật, vật thật",
+   "en": "the real thing, actual object",
+   "zh": "实物"
+  },
+  "example": {
+   "ja": "写真で見るより、実物のほうがずっと大きかった。",
+   "blank": "写真で見るより、＿＿のほうがずっと大きかった。",
+   "vi": "Đồ thật lớn hơn nhiều so với khi xem ảnh.",
+   "en": "The real thing was much bigger than in the photo.",
+   "zh": "实物比照片上看到的大得多。"
+  }
+ },
+ {
+  "id": "w0354",
+  "lesson": 5,
+  "no": 354,
+  "word": "実現",
+  "reading": "じつげん",
+  "hanViet": "THỰC HIỆN",
+  "pos": "danh từ・する",
+  "group": "tinh-than",
+  "meaning": {
+   "vi": "thực hiện, biến thành hiện thực",
+   "en": "realization; to come true, realize",
+   "zh": "实现"
+  },
+  "example": {
+   "ja": "十年かけて、ついに自分の店を持つ夢が実現した。",
+   "blank": "十年かけて、ついに自分の店を持つ夢が＿＿した。",
+   "vi": "Mất mười năm, cuối cùng giấc mơ có cửa hàng riêng của tôi đã thành hiện thực.",
+   "en": "After ten years, my dream of owning a shop finally came true.",
+   "zh": "花了十年，拥有自己店铺的梦想终于实现了。"
+  }
+ },
+ {
+  "id": "w0355",
+  "lesson": 5,
+  "no": 355,
+  "word": "実施",
+  "reading": "じっし",
+  "hanViet": "THỰC THI",
+  "pos": "danh từ・する",
+  "group": "tinh-than",
+  "meaning": {
+   "vi": "thi hành, tiến hành, tổ chức",
+   "en": "implementation; to carry out",
+   "zh": "实施"
+  },
+  "example": {
+   "ja": "来月から新しいルールが実施される。",
+   "blank": "来月から新しいルールが＿＿される。",
+   "vi": "Từ tháng sau quy định mới sẽ được thi hành.",
+   "en": "The new rules will be put into effect from next month.",
+   "zh": "从下个月开始实施新规定。"
+  }
+ },
+ {
+  "id": "w0356",
+  "lesson": 5,
+  "no": 356,
+  "word": "許可",
+  "reading": "きょか",
+  "hanViet": "HỨA KHẢ",
+  "pos": "danh từ・する",
+  "group": "tinh-than",
+  "meaning": {
+   "vi": "cho phép, giấy phép",
+   "en": "permission; to permit",
+   "zh": "许可"
+  },
+  "example": {
+   "ja": "ここに車を止めるには、管理人の許可が必要だ。",
+   "blank": "ここに車を止めるには、管理人の＿＿が必要だ。",
+   "vi": "Muốn đỗ xe ở đây cần có sự cho phép của người quản lý.",
+   "en": "You need the manager's permission to park here.",
+   "zh": "在这里停车需要管理员的许可。"
+  }
+ },
+ {
+  "id": "w0357",
+  "lesson": 5,
+  "no": 357,
+  "word": "全体",
+  "reading": "ぜんたい",
+  "hanViet": "TOÀN THỂ",
+  "pos": "danh từ",
+  "group": "muc-do",
+  "meaning": {
+   "vi": "toàn thể, toàn bộ",
+   "en": "the whole, entirety",
+   "zh": "全体"
+  },
+  "example": {
+   "ja": "高い所から見ると、町全体がよく見える。",
+   "blank": "高い所から見ると、町＿＿がよく見える。",
+   "vi": "Nhìn từ trên cao thì thấy rõ toàn bộ thị trấn.",
+   "en": "From a high place you can see the whole town clearly.",
+   "zh": "从高处看，整个城镇一览无余。"
+  }
+ },
+ {
+  "id": "w0358",
+  "lesson": 5,
+  "no": 358,
+  "word": "部分",
+  "reading": "ぶぶん",
+  "hanViet": "BỘ PHẬN",
+  "pos": "danh từ",
+  "group": "muc-do",
+  "meaning": {
+   "vi": "bộ phận, phần",
+   "en": "part, portion",
+   "zh": "部分"
+  },
+  "example": {
+   "ja": "この小説は、最後の部分が特におもしろい。",
+   "blank": "この小説は、最後の＿＿が特におもしろい。",
+   "vi": "Cuốn tiểu thuyết này đặc biệt thú vị ở phần cuối.",
+   "en": "The last part of this novel is especially interesting.",
+   "zh": "这本小说最后的部分特别有意思。"
+  }
+ },
+ {
+  "id": "w0359",
+  "lesson": 5,
+  "no": 359,
+  "word": "統一",
+  "reading": "とういつ",
+  "hanViet": "THỐNG NHẤT",
+  "pos": "danh từ・する",
+  "group": "muc-do",
+  "meaning": {
+   "vi": "thống nhất",
+   "en": "unification, standardization; to unify",
+   "zh": "统一"
+  },
+  "example": {
+   "ja": "資料の文字の大きさを統一してください。",
+   "blank": "資料の文字の大きさを＿＿してください。",
+   "vi": "Hãy thống nhất cỡ chữ của tài liệu.",
+   "en": "Please make the font size of the documents uniform.",
+   "zh": "请统一资料的字体大小。"
+  }
+ },
+ {
+  "id": "w0360",
+  "lesson": 5,
+  "no": 360,
+  "word": "拡大",
+  "reading": "かくだい",
+  "hanViet": "KHUẾCH ĐẠI",
+  "pos": "danh từ・する",
+  "group": "muc-do",
+  "meaning": {
+   "vi": "mở rộng, phóng to",
+   "en": "enlargement, expansion; to expand",
+   "zh": "扩大；放大"
+  },
+  "example": {
+   "ja": "地図を拡大してコピーした。",
+   "blank": "地図を＿＿してコピーした。",
+   "vi": "Tôi đã phóng to bản đồ rồi photo.",
+   "en": "I enlarged the map and copied it.",
+   "zh": "我把地图放大后复印了。"
+  }
+ },
+ {
+  "id": "w0361",
+  "lesson": 5,
+  "no": 361,
+  "word": "縮小",
+  "reading": "しゅくしょう",
+  "hanViet": "SÚC TIỂU",
+  "pos": "danh từ・する",
+  "group": "muc-do",
+  "meaning": {
+   "vi": "thu nhỏ, cắt giảm",
+   "en": "reduction, cutback; to reduce",
+   "zh": "缩小"
+  },
+  "example": {
+   "ja": "不景気で、会社は事業を縮小することになった。",
+   "blank": "不景気で、会社は事業を＿＿することになった。",
+   "vi": "Do kinh tế suy thoái, công ty quyết định thu hẹp hoạt động kinh doanh.",
+   "en": "Due to the recession, the company decided to scale down its business.",
+   "zh": "由于经济不景气，公司决定缩小业务规模。"
+  }
+ },
+ {
+  "id": "w0362",
+  "lesson": 5,
+  "no": 362,
+  "word": "集合",
+  "reading": "しゅうごう",
+  "hanViet": "TẬP HỢP",
+  "pos": "danh từ・する",
+  "group": "muc-do",
+  "meaning": {
+   "vi": "tập hợp, tập trung",
+   "en": "gathering, assembly; to gather",
+   "zh": "集合"
+  },
+  "example": {
+   "ja": "明日は朝八時に駅の前に集合してください。",
+   "blank": "明日は朝八時に駅の前に＿＿してください。",
+   "vi": "Ngày mai hãy tập trung trước nhà ga lúc 8 giờ sáng.",
+   "en": "Please gather in front of the station at 8 a.m. tomorrow.",
+   "zh": "明天早上八点请在车站前集合。"
+  }
+ },
+ {
+  "id": "w0363",
+  "lesson": 5,
+  "no": 363,
+  "word": "方向",
+  "reading": "ほうこう",
+  "hanViet": "PHƯƠNG HƯỚNG",
+  "pos": "danh từ",
+  "group": "di-chuyen",
+  "meaning": {
+   "vi": "phương hướng, hướng",
+   "en": "direction",
+   "zh": "方向"
+  },
+  "example": {
+   "ja": "道に迷って、駅の方向がわからなくなった。",
+   "blank": "道に迷って、駅の＿＿がわからなくなった。",
+   "vi": "Bị lạc đường nên tôi không biết hướng nhà ga nữa.",
+   "en": "I got lost and couldn't tell which direction the station was.",
+   "zh": "迷路了，搞不清车站的方向。"
+  }
+ },
+ {
+  "id": "w0364",
+  "lesson": 5,
+  "no": 364,
+  "word": "間隔",
+  "reading": "かんかく",
+  "hanViet": "GIAN CÁCH",
+  "pos": "danh từ",
+  "group": "di-chuyen",
+  "meaning": {
+   "vi": "khoảng cách, khoảng thời gian giữa",
+   "en": "interval, spacing",
+   "zh": "间隔"
+  },
+  "example": {
+   "ja": "このバスは十五分の間隔で運行している。",
+   "blank": "このバスは十五分の＿＿で運行している。",
+   "vi": "Xe buýt này chạy cách nhau 15 phút một chuyến.",
+   "en": "This bus runs at 15-minute intervals.",
+   "zh": "这路公交车每隔十五分钟一班。"
+  }
+ },
+ {
+  "id": "w0365",
+  "lesson": 5,
+  "no": 365,
+  "word": "脇",
+  "reading": "わき",
+  "hanViet": "HIẾP",
+  "pos": "danh từ",
+  "group": "di-chuyen",
+  "meaning": {
+   "vi": "nách; bên cạnh, mép",
+   "en": "armpit; side",
+   "zh": "腋下；旁边"
+  },
+  "example": {
+   "ja": "道の脇に自転車が止めてある。",
+   "blank": "道の＿＿に自転車が止めてある。",
+   "vi": "Có chiếc xe đạp đỗ ở bên lề đường.",
+   "en": "A bicycle is parked at the side of the road.",
+   "zh": "路边停着一辆自行车。"
+  }
+ },
+ {
+  "id": "w0366",
+  "lesson": 5,
+  "no": 366,
+  "word": "通過",
+  "reading": "つうか",
+  "hanViet": "THÔNG QUÁ",
+  "pos": "danh từ・する",
+  "group": "di-chuyen",
+  "meaning": {
+   "vi": "đi qua, chạy qua; (dự luật) thông qua",
+   "en": "passing through; to pass",
+   "zh": "通过；经过"
+  },
+  "example": {
+   "ja": "この電車は次の駅を通過します。",
+   "blank": "この電車は次の駅を＿＿します。",
+   "vi": "Chuyến tàu này sẽ chạy qua ga tiếp theo mà không dừng.",
+   "en": "This train will pass through the next station without stopping.",
+   "zh": "本次列车不停靠下一站。"
+  }
+ },
+ {
+  "id": "w0367",
+  "lesson": 5,
+  "no": 367,
+  "word": "移動",
+  "reading": "いどう",
+  "hanViet": "DI ĐỘNG",
+  "pos": "danh từ・する",
+  "group": "di-chuyen",
+  "meaning": {
+   "vi": "di chuyển",
+   "en": "movement, transfer; to move",
+   "zh": "移动"
+  },
+  "example": {
+   "ja": "会議室が変わったので、三階に移動してください。",
+   "blank": "会議室が変わったので、三階に＿＿してください。",
+   "vi": "Phòng họp đã thay đổi nên xin hãy di chuyển lên tầng ba.",
+   "en": "The meeting room has changed, so please move to the third floor.",
+   "zh": "会议室换了，请移步到三楼。"
+  }
+ },
+ {
+  "id": "w0368",
+  "lesson": 5,
+  "no": 368,
+  "word": "停止",
+  "reading": "ていし",
+  "hanViet": "ĐÌNH CHỈ",
+  "pos": "danh từ・する",
+  "group": "di-chuyen",
+  "meaning": {
+   "vi": "dừng, ngừng, đình chỉ",
+   "en": "stop, suspension; to stop",
+   "zh": "停止"
+  },
+  "example": {
+   "ja": "地震のため、すべての電車が運転を停止した。",
+   "blank": "地震のため、すべての電車が運転を＿＿した。",
+   "vi": "Do động đất, tất cả các chuyến tàu đã ngừng chạy.",
+   "en": "Because of the earthquake, all trains stopped running.",
+   "zh": "由于地震，所有电车都停止了运行。"
+  }
+ },
+ {
+  "id": "w0369",
+  "lesson": 5,
+  "no": 369,
+  "word": "低下",
+  "reading": "ていか",
+  "hanViet": "ĐÊ HẠ",
+  "pos": "danh từ・する",
+  "group": "di-chuyen",
+  "meaning": {
+   "vi": "giảm sút, đi xuống",
+   "en": "decline, drop; to decline",
+   "zh": "下降；降低"
+  },
+  "example": {
+   "ja": "年を取ると、体力が低下する。",
+   "blank": "年を取ると、体力が＿＿する。",
+   "vi": "Khi về già, thể lực sẽ giảm sút.",
+   "en": "As you age, your physical strength declines.",
+   "zh": "上了年纪，体力就会下降。"
+  }
+ },
+ {
+  "id": "w0370",
+  "lesson": 5,
+  "no": 370,
+  "word": "超過",
+  "reading": "ちょうか",
+  "hanViet": "SIÊU QUÁ",
+  "pos": "danh từ・する",
+  "group": "di-chuyen",
+  "meaning": {
+   "vi": "vượt quá",
+   "en": "excess; to exceed",
+   "zh": "超过；超出"
+  },
+  "example": {
+   "ja": "荷物の重さが制限を超過したので、追加料金を払った。",
+   "blank": "荷物の重さが制限を＿＿したので、追加料金を払った。",
+   "vi": "Hành lý vượt quá trọng lượng cho phép nên tôi đã trả thêm phí.",
+   "en": "My luggage exceeded the weight limit, so I paid an extra fee.",
+   "zh": "行李超重了，所以付了额外费用。"
+  }
+ },
+ {
+  "id": "w0371",
+  "lesson": 5,
+  "no": 371,
+  "word": "立ち上がる",
+  "reading": "たちあがる",
+  "hanViet": "LẬP THƯỢNG",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-agaru",
+  "meaning": {
+   "vi": "đứng dậy; vươn lên, đứng lên (hành động)",
+   "en": "to stand up; to rise up",
+   "zh": "站起来；奋起"
+  },
+  "example": {
+   "ja": "名前を呼ばれて、彼はいすから立ち上がった。",
+   "blank": "名前を呼ばれて、彼はいすから＿＿。",
+   "vi": "Được gọi tên, anh ấy đứng dậy khỏi ghế.",
+   "en": "When his name was called, he stood up from his chair.",
+   "zh": "被叫到名字，他从椅子上站了起来。"
+  }
+ },
+ {
+  "id": "w0372",
+  "lesson": 5,
+  "no": 372,
+  "word": "飛び上がる",
+  "reading": "とびあがる",
+  "hanViet": "PHI THƯỢNG",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-agaru",
+  "meaning": {
+   "vi": "nhảy cẫng lên, bật lên",
+   "en": "to jump up, leap up",
+   "zh": "跳起来"
+  },
+  "example": {
+   "ja": "合格の知らせを聞いて、思わず飛び上がった。",
+   "blank": "合格の知らせを聞いて、思わず＿＿。",
+   "vi": "Nghe tin đỗ, tôi bất giác nhảy cẫng lên.",
+   "en": "When I heard I had passed, I jumped up without thinking.",
+   "zh": "听到合格的消息，我不由得跳了起来。"
+  }
+ },
+ {
+  "id": "w0373",
+  "lesson": 5,
+  "no": 373,
+  "word": "浮かび上がる",
+  "reading": "うかびあがる",
+  "hanViet": "PHÙ THƯỢNG",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-agaru",
+  "meaning": {
+   "vi": "nổi lên; hiện ra, lộ ra",
+   "en": "to float up; to emerge, come to light",
+   "zh": "浮现；浮出"
+  },
+  "example": {
+   "ja": "調査が進むにつれて、新しい事実が浮かび上がってきた。",
+   "blank": "調査が進むにつれて、新しい事実が＿＿きた。",
+   "vi": "Khi cuộc điều tra tiến triển, những sự thật mới dần lộ ra.",
+   "en": "As the investigation progressed, new facts came to light.",
+   "zh": "随着调查的推进，新的事实浮出水面。"
+  }
+ },
+ {
+  "id": "w0374",
+  "lesson": 5,
+  "no": 374,
+  "word": "舞い上がる",
+  "reading": "まいあがる",
+  "hanViet": "VŨ THƯỢNG",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-agaru",
+  "meaning": {
+   "vi": "bay lên, tung lên; phấn khích, lâng lâng",
+   "en": "to fly up, soar; to be elated",
+   "zh": "飞扬；飘起；得意忘形"
+  },
+  "example": {
+   "ja": "強い風で、落ち葉が空に舞い上がった。",
+   "blank": "強い風で、落ち葉が空に＿＿。",
+   "vi": "Gió mạnh làm lá rụng bay tung lên trời.",
+   "en": "The strong wind sent fallen leaves swirling up into the sky.",
+   "zh": "大风把落叶吹得飞上了天空。"
+  }
+ },
+ {
+  "id": "w0375",
+  "lesson": 5,
+  "no": 375,
+  "word": "燃え上がる",
+  "reading": "もえあがる",
+  "hanViet": "NHIÊN THƯỢNG",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-agaru",
+  "meaning": {
+   "vi": "bốc cháy, bùng cháy",
+   "en": "to blaze up, burst into flames",
+   "zh": "燃烧起来"
+  },
+  "example": {
+   "ja": "古い木造の家は、あっという間に燃え上がった。",
+   "blank": "古い木造の家は、あっという間に＿＿。",
+   "vi": "Ngôi nhà gỗ cũ bốc cháy chỉ trong nháy mắt.",
+   "en": "The old wooden house burst into flames in an instant.",
+   "zh": "那座旧木房子转眼间就燃烧了起来。"
+  }
+ },
+ {
+  "id": "w0376",
+  "lesson": 5,
+  "no": 376,
+  "word": "盛り上がる",
+  "reading": "もりあがる",
+  "hanViet": "THỊNH THƯỢNG",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-agaru",
+  "meaning": {
+   "vi": "sôi nổi, náo nhiệt; nhô lên, phồng lên",
+   "en": "to liven up, get exciting; to swell",
+   "zh": "热烈起来；隆起"
+  },
+  "example": {
+   "ja": "彼の面白い話で、パーティーはとても盛り上がった。",
+   "blank": "彼の面白い話で、パーティーはとても＿＿。",
+   "vi": "Nhờ câu chuyện thú vị của anh ấy, bữa tiệc trở nên rất sôi nổi.",
+   "en": "His funny stories really livened up the party.",
+   "zh": "他有趣的话让派对气氛非常热烈。"
+  }
+ },
+ {
+  "id": "w0377",
+  "lesson": 5,
+  "no": 377,
+  "word": "沸き上がる",
+  "reading": "わきあがる",
+  "hanViet": "PHÍ THƯỢNG",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-agaru",
+  "meaning": {
+   "vi": "sôi lên; trào dâng (cảm xúc); vang lên (tiếng reo)",
+   "en": "to boil up; to well up; to erupt (cheers)",
+   "zh": "涌起；沸腾"
+  },
+  "example": {
+   "ja": "ゴールが決まると、観客席から大きな歓声が沸き上がった。",
+   "blank": "ゴールが決まると、観客席から大きな歓声が＿＿。",
+   "vi": "Khi bàn thắng được ghi, tiếng reo hò lớn vang lên từ khán đài.",
+   "en": "When the goal was scored, a great cheer erupted from the stands.",
+   "zh": "进球的那一刻，观众席上爆发出热烈的欢呼声。"
+  }
+ },
+ {
+  "id": "w0378",
+  "lesson": 5,
+  "no": 378,
+  "word": "晴れ上がる",
+  "reading": "はれあがる",
+  "hanViet": "TÌNH THƯỢNG",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-agaru",
+  "meaning": {
+   "vi": "trời quang đãng hoàn toàn",
+   "en": "to clear up completely (weather)",
+   "zh": "放晴；晴朗"
+  },
+  "example": {
+   "ja": "昨日の雨がうそのように、今日は空が晴れ上がった。",
+   "blank": "昨日の雨がうそのように、今日は空が＿＿。",
+   "vi": "Như thể cơn mưa hôm qua chưa từng có, hôm nay trời quang đãng hẳn.",
+   "en": "As if yesterday's rain had never happened, the sky cleared up completely today.",
+   "zh": "昨天的雨仿佛没下过一样，今天天空完全放晴了。"
+  }
+ },
+ {
+  "id": "w0379",
+  "lesson": 5,
+  "no": 379,
+  "word": "震え上がる",
+  "reading": "ふるえあがる",
+  "hanViet": "CHẤN THƯỢNG",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-agaru",
+  "meaning": {
+   "vi": "run bắn lên, sợ run cầm cập",
+   "en": "to shudder, tremble with fear",
+   "zh": "吓得发抖"
+  },
+  "example": {
+   "ja": "夜中に突然大きな音がして、震え上がった。",
+   "blank": "夜中に突然大きな音がして、＿＿。",
+   "vi": "Nửa đêm đột nhiên có tiếng động lớn khiến tôi run bắn lên.",
+   "en": "A sudden loud noise in the middle of the night made me tremble with fear.",
+   "zh": "半夜突然一声巨响，吓得我直发抖。"
+  }
+ },
+ {
+  "id": "w0380",
+  "lesson": 5,
+  "no": 380,
+  "word": "縮み上がる",
+  "reading": "ちぢみあがる",
+  "hanViet": "SÚC THƯỢNG",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-agaru",
+  "meaning": {
+   "vi": "co rúm lại (vì sợ, lạnh)",
+   "en": "to cower, shrink (from fear or cold)",
+   "zh": "吓得缩成一团；缩紧"
+  },
+  "example": {
+   "ja": "大きな犬にほえられて、弟は縮み上がった。",
+   "blank": "大きな犬にほえられて、弟は＿＿。",
+   "vi": "Bị con chó lớn sủa, em trai tôi co rúm người lại.",
+   "en": "Barked at by a big dog, my little brother cowered.",
+   "zh": "被大狗一叫，弟弟吓得缩成一团。"
+  }
+ },
+ {
+  "id": "w0381",
+  "lesson": 5,
+  "no": 381,
+  "word": "干上がる",
+  "reading": "ひあがる",
+  "hanViet": "CAN THƯỢNG",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-agaru",
+  "meaning": {
+   "vi": "khô cạn; (cuộc sống) túng quẫn",
+   "en": "to dry up; to be destitute",
+   "zh": "干涸"
+  },
+  "example": {
+   "ja": "雨が一か月も降らず、池が干上がってしまった。",
+   "blank": "雨が一か月も降らず、池が＿＿しまった。",
+   "vi": "Cả tháng trời không mưa nên cái ao đã khô cạn.",
+   "en": "It hadn't rained for a whole month, so the pond dried up.",
+   "zh": "一个月都没下雨，池塘都干涸了。"
+  }
+ },
+ {
+  "id": "w0382",
+  "lesson": 5,
+  "no": 382,
+  "word": "でき上がる",
+  "reading": "できあがる",
+  "hanViet": "THƯỢNG",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-agaru",
+  "meaning": {
+   "vi": "làm xong, hoàn thành",
+   "en": "to be completed, be finished",
+   "zh": "完成；做好"
+  },
+  "example": {
+   "ja": "三か月かかって、やっと新しい家ができ上がった。",
+   "blank": "三か月かかって、やっと新しい家が＿＿。",
+   "vi": "Mất ba tháng, cuối cùng ngôi nhà mới cũng đã hoàn thành.",
+   "en": "After three months, the new house was finally completed.",
+   "zh": "花了三个月，新房子终于建好了。"
+  }
+ },
+ {
+  "id": "w0383",
+  "lesson": 5,
+  "no": 383,
+  "word": "持ち上げる",
+  "reading": "もちあげる",
+  "hanViet": "TRÌ THƯỢNG",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-ageru",
+  "meaning": {
+   "vi": "nâng lên, nhấc lên; tâng bốc",
+   "en": "to lift, raise; to flatter",
+   "zh": "举起；抬起；吹捧"
+  },
+  "example": {
+   "ja": "この箱は重すぎて、一人では持ち上げられない。",
+   "blank": "この箱は重すぎて、一人では＿＿。",
+   "vi": "Cái hộp này nặng quá, một mình không nhấc lên nổi.",
+   "en": "This box is too heavy to lift by myself.",
+   "zh": "这个箱子太重了，一个人举不起来。"
+  }
+ },
+ {
+  "id": "w0384",
+  "lesson": 5,
+  "no": 384,
+  "word": "見上げる",
+  "reading": "みあげる",
+  "hanViet": "KIẾN THƯỢNG",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-ageru",
+  "meaning": {
+   "vi": "ngước nhìn lên; ngưỡng mộ",
+   "en": "to look up (at); to admire",
+   "zh": "仰望；钦佩"
+  },
+  "example": {
+   "ja": "夜空を見上げると、星がたくさん光っていた。",
+   "blank": "夜空を＿＿と、星がたくさん光っていた。",
+   "vi": "Ngước nhìn lên bầu trời đêm, tôi thấy rất nhiều sao đang lấp lánh.",
+   "en": "When I looked up at the night sky, many stars were shining.",
+   "zh": "仰望夜空，满天星星在闪烁。"
+  }
+ },
+ {
+  "id": "w0385",
+  "lesson": 5,
+  "no": 385,
+  "word": "積み上げる",
+  "reading": "つみあげる",
+  "hanViet": "TÍCH THƯỢNG",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-ageru",
+  "meaning": {
+   "vi": "chất đống, xếp chồng; tích lũy",
+   "en": "to pile up, stack; to accumulate",
+   "zh": "堆积；积累"
+  },
+  "example": {
+   "ja": "机の上に本が積み上げてあって、何も置けない。",
+   "blank": "机の上に本が＿＿あって、何も置けない。",
+   "vi": "Sách chất đống trên bàn nên không đặt được gì nữa.",
+   "en": "Books are piled up on the desk, so I can't put anything else there.",
+   "zh": "桌子上堆满了书，什么都放不下。"
+  }
+ },
+ {
+  "id": "w0386",
+  "lesson": 5,
+  "no": 386,
+  "word": "打ち上げる",
+  "reading": "うちあげる",
+  "hanViet": "ĐẢ THƯỢNG",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-ageru",
+  "meaning": {
+   "vi": "phóng (tên lửa, pháo hoa); bắn lên",
+   "en": "to launch, shoot up (fireworks, rockets)",
+   "zh": "发射；放（烟花）"
+  },
+  "example": {
+   "ja": "夏祭りの夜、たくさんの花火が打ち上げられた。",
+   "blank": "夏祭りの夜、たくさんの花火が＿＿。",
+   "vi": "Vào đêm lễ hội mùa hè, rất nhiều pháo hoa đã được bắn lên.",
+   "en": "On the night of the summer festival, many fireworks were set off.",
+   "zh": "夏日祭的夜晚，燃放了许多烟花。"
+  }
+ },
+ {
+  "id": "w0387",
+  "lesson": 5,
+  "no": 387,
+  "word": "立ち上げる",
+  "reading": "たちあげる",
+  "hanViet": "LẬP THƯỢNG",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-ageru",
+  "meaning": {
+   "vi": "khởi động (máy tính); thành lập, khởi xướng",
+   "en": "to boot up; to launch, set up",
+   "zh": "启动；创立"
+  },
+  "example": {
+   "ja": "友人と二人で新しい会社を立ち上げた。",
+   "blank": "友人と二人で新しい会社を＿＿。",
+   "vi": "Tôi đã cùng một người bạn thành lập công ty mới.",
+   "en": "I set up a new company with a friend.",
+   "zh": "我和朋友两个人创立了一家新公司。"
+  }
+ },
+ {
+  "id": "w0388",
+  "lesson": 5,
+  "no": 388,
+  "word": "切り上げる",
+  "reading": "きりあげる",
+  "hanViet": "THIẾT THƯỢNG",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-ageru",
+  "meaning": {
+   "vi": "kết thúc sớm, dừng lại; làm tròn lên",
+   "en": "to wrap up, end early; to round up",
+   "zh": "结束；（数）进位"
+  },
+  "example": {
+   "ja": "雨が強くなってきたので、練習を早めに切り上げた。",
+   "blank": "雨が強くなってきたので、練習を早めに＿＿。",
+   "vi": "Vì mưa nặng hạt hơn nên chúng tôi kết thúc buổi tập sớm.",
+   "en": "As the rain grew heavier, we wrapped up practice early.",
+   "zh": "雨越下越大，所以提早结束了练习。"
+  }
+ },
+ {
+  "id": "w0389",
+  "lesson": 5,
+  "no": 389,
+  "word": "繰り上げる",
+  "reading": "くりあげる",
+  "hanViet": "TÁO THƯỢNG",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-ageru",
+  "meaning": {
+   "vi": "dời lên sớm hơn, đẩy lên",
+   "en": "to move up, advance (a schedule)",
+   "zh": "提前"
+  },
+  "example": {
+   "ja": "会議の予定が一時間繰り上げられた。",
+   "blank": "会議の予定が一時間＿＿。",
+   "vi": "Lịch họp đã được dời sớm lên một tiếng.",
+   "en": "The meeting was moved up by an hour.",
+   "zh": "会议的时间提前了一个小时。"
+  }
+ },
+ {
+  "id": "w0390",
+  "lesson": 5,
+  "no": 390,
+  "word": "磨き上げる",
+  "reading": "みがきあげる",
+  "hanViet": "MA THƯỢNG",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-ageru",
+  "meaning": {
+   "vi": "đánh bóng, mài kỹ; trau dồi",
+   "en": "to polish up; to refine",
+   "zh": "擦亮；磨练"
+  },
+  "example": {
+   "ja": "大掃除で、窓をぴかぴかに磨き上げた。",
+   "blank": "大掃除で、窓をぴかぴかに＿＿。",
+   "vi": "Trong buổi tổng vệ sinh, tôi đã lau cửa sổ sáng bóng.",
+   "en": "During the big clean-up, I polished the windows until they shone.",
+   "zh": "大扫除时，我把窗户擦得锃亮。"
+  }
+ },
+ {
+  "id": "w0391",
+  "lesson": 5,
+  "no": 391,
+  "word": "鍛え上げる",
+  "reading": "きたえあげる",
+  "hanViet": "ĐOÁN THƯỢNG",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-ageru",
+  "meaning": {
+   "vi": "rèn luyện kỹ, tôi luyện",
+   "en": "to train thoroughly, forge",
+   "zh": "锻炼；锤炼"
+  },
+  "example": {
+   "ja": "毎日の厳しい練習で、選手たちは体を鍛え上げた。",
+   "blank": "毎日の厳しい練習で、選手たちは体を＿＿。",
+   "vi": "Qua những buổi tập khắc nghiệt mỗi ngày, các tuyển thủ đã rèn luyện cơ thể cường tráng.",
+   "en": "Through tough daily practice, the athletes built up their bodies.",
+   "zh": "通过每天的严格训练，选手们锻炼出了强健的体魄。"
+  }
+ },
+ {
+  "id": "w0392",
+  "lesson": 5,
+  "no": 392,
+  "word": "書き上げる",
+  "reading": "かきあげる",
+  "hanViet": "THƯ THƯỢNG",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-ageru",
+  "meaning": {
+   "vi": "viết xong",
+   "en": "to finish writing",
+   "zh": "写完"
+  },
+  "example": {
+   "ja": "締め切りの前日に、やっと論文を書き上げた。",
+   "blank": "締め切りの前日に、やっと論文を＿＿。",
+   "vi": "Ngày trước hạn chót, cuối cùng tôi cũng viết xong luận văn.",
+   "en": "I finally finished writing my thesis the day before the deadline.",
+   "zh": "在截止日期前一天，终于写完了论文。"
+  }
+ },
+ {
+  "id": "w0393",
+  "lesson": 5,
+  "no": 393,
+  "word": "育て上げる",
+  "reading": "そだてあげる",
+  "hanViet": "DỤC THƯỢNG",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-ageru",
+  "meaning": {
+   "vi": "nuôi dạy đến khi trưởng thành",
+   "en": "to raise, bring up (fully)",
+   "zh": "抚养成人；培养"
+  },
+  "example": {
+   "ja": "母は一人で三人の子どもを育て上げた。",
+   "blank": "母は一人で三人の子どもを＿＿。",
+   "vi": "Mẹ tôi một mình nuôi dạy ba người con khôn lớn.",
+   "en": "My mother raised three children on her own.",
+   "zh": "母亲独自把三个孩子抚养成人。"
+  }
+ },
+ {
+  "id": "w0394",
+  "lesson": 5,
+  "no": 394,
+  "word": "読み上げる",
+  "reading": "よみあげる",
+  "hanViet": "ĐỘC THƯỢNG",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-ageru",
+  "meaning": {
+   "vi": "đọc to, đọc lên",
+   "en": "to read aloud",
+   "zh": "宣读；朗读"
+  },
+  "example": {
+   "ja": "先生が合格者の名前を一人ずつ読み上げた。",
+   "blank": "先生が合格者の名前を一人ずつ＿＿。",
+   "vi": "Thầy giáo đọc to tên từng người đỗ.",
+   "en": "The teacher read aloud the names of those who passed, one by one.",
+   "zh": "老师逐一宣读了合格者的名字。"
+  }
+ },
+ {
+  "id": "w0395",
+  "lesson": 5,
+  "no": 395,
+  "word": "数え上げる",
+  "reading": "かぞえあげる",
+  "hanViet": "SỐ THƯỢNG",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-ageru",
+  "meaning": {
+   "vi": "đếm hết, liệt kê ra",
+   "en": "to count up, enumerate",
+   "zh": "列举；数出"
+  },
+  "example": {
+   "ja": "彼の悪いところを数え上げたらきりがない。",
+   "blank": "彼の悪いところを＿＿きりがない。",
+   "vi": "Nếu kể ra hết những điểm xấu của anh ta thì không bao giờ hết.",
+   "en": "If I listed all his faults, there'd be no end to it.",
+   "zh": "要列举他的缺点，那是数不完的。"
+  }
+ },
+ {
+  "id": "w0396",
+  "lesson": 5,
+  "no": 396,
+  "word": "投げ出す",
+  "reading": "なげだす",
+  "hanViet": "ĐẦU XUẤT",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-dasu",
+  "meaning": {
+   "vi": "ném ra, quăng ra; từ bỏ giữa chừng",
+   "en": "to throw out; to give up, abandon",
+   "zh": "扔出；放弃"
+  },
+  "example": {
+   "ja": "彼は難しい仕事を途中で投げ出してしまった。",
+   "blank": "彼は難しい仕事を途中で＿＿しまった。",
+   "vi": "Anh ta đã bỏ dở công việc khó khăn giữa chừng.",
+   "en": "He abandoned the difficult job halfway through.",
+   "zh": "他把困难的工作半途而废了。"
+  }
+ },
+ {
+  "id": "w0397",
+  "lesson": 5,
+  "no": 397,
+  "word": "持ち出す",
+  "reading": "もちだす",
+  "hanViet": "TRÌ XUẤT",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-dasu",
+  "meaning": {
+   "vi": "mang ra ngoài; đưa ra, nêu ra (chuyện)",
+   "en": "to take out; to bring up (a topic)",
+   "zh": "带出；提出"
+  },
+  "example": {
+   "ja": "図書館の本を勝手に持ち出してはいけない。",
+   "blank": "図書館の本を勝手に＿＿はいけない。",
+   "vi": "Không được tự ý mang sách thư viện ra ngoài.",
+   "en": "You must not take library books out without permission.",
+   "zh": "不能擅自把图书馆的书带出去。"
+  }
+ },
+ {
+  "id": "w0398",
+  "lesson": 5,
+  "no": 398,
+  "word": "追い出す",
+  "reading": "おいだす",
+  "hanViet": "TRUY XUẤT",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-dasu",
+  "meaning": {
+   "vi": "đuổi ra, đuổi đi",
+   "en": "to drive out, kick out",
+   "zh": "赶出去"
+  },
+  "example": {
+   "ja": "部屋に入ってきたハチを窓から追い出した。",
+   "blank": "部屋に入ってきたハチを窓から＿＿。",
+   "vi": "Tôi đã đuổi con ong bay vào phòng ra qua cửa sổ.",
+   "en": "I chased the bee that came into the room out the window.",
+   "zh": "我把飞进房间的蜜蜂从窗户赶了出去。"
+  }
+ },
+ {
+  "id": "w0399",
+  "lesson": 5,
+  "no": 399,
+  "word": "放り出す",
+  "reading": "ほうりだす",
+  "hanViet": "PHÓNG XUẤT",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-dasu",
+  "meaning": {
+   "vi": "vứt ra, quăng ra; bỏ dở",
+   "en": "to throw out; to abandon",
+   "zh": "抛出；撂下"
+  },
+  "example": {
+   "ja": "急ブレーキで、乗客が座席から放り出された。",
+   "blank": "急ブレーキで、乗客が座席から＿＿。",
+   "vi": "Do phanh gấp, hành khách bị văng ra khỏi ghế.",
+   "en": "The sudden braking threw the passengers out of their seats.",
+   "zh": "急刹车把乘客从座位上甩了出去。"
+  }
+ },
+ {
+  "id": "w0400",
+  "lesson": 5,
+  "no": 400,
+  "word": "貸し出す",
+  "reading": "かしだす",
+  "hanViet": "THẢI XUẤT",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-dasu",
+  "meaning": {
+   "vi": "cho mượn",
+   "en": "to lend out, rent out",
+   "zh": "出借；借出"
+  },
+  "example": {
+   "ja": "この図書館では、DVDも貸し出している。",
+   "blank": "この図書館では、DVDも＿＿いる。",
+   "vi": "Thư viện này cũng cho mượn cả DVD.",
+   "en": "This library also lends out DVDs.",
+   "zh": "这个图书馆也出借DVD。"
+  }
+ },
+ {
+  "id": "w0401",
+  "lesson": 5,
+  "no": 401,
+  "word": "聞き出す",
+  "reading": "ききだす",
+  "hanViet": "VĂN XUẤT",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-dasu",
+  "meaning": {
+   "vi": "dò hỏi, moi thông tin",
+   "en": "to find out by asking, draw out (information)",
+   "zh": "打听出；问出"
+  },
+  "example": {
+   "ja": "警察は男から事件の詳しい情報を聞き出した。",
+   "blank": "警察は男から事件の詳しい情報を＿＿。",
+   "vi": "Cảnh sát đã moi được thông tin chi tiết về vụ án từ người đàn ông.",
+   "en": "The police drew out detailed information about the case from the man.",
+   "zh": "警察从那个男人口中问出了案件的详细情况。"
+  }
+ },
+ {
+  "id": "w0402",
+  "lesson": 5,
+  "no": 402,
+  "word": "連れ出す",
+  "reading": "つれだす",
+  "hanViet": "LIÊN XUẤT",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-dasu",
+  "meaning": {
+   "vi": "dẫn ra ngoài, đưa đi",
+   "en": "to take (someone) out",
+   "zh": "带出去"
+  },
+  "example": {
+   "ja": "天気がいいので、祖母を散歩に連れ出した。",
+   "blank": "天気がいいので、祖母を散歩に＿＿。",
+   "vi": "Trời đẹp nên tôi dẫn bà ra ngoài đi dạo.",
+   "en": "The weather was nice, so I took my grandmother out for a walk.",
+   "zh": "天气很好，我带奶奶出去散步了。"
+  }
+ },
+ {
+  "id": "w0403",
+  "lesson": 5,
+  "no": 403,
+  "word": "引っ張り出す",
+  "reading": "ひっぱりだす",
+  "hanViet": "DẪN TRƯƠNG XUẤT",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-dasu",
+  "meaning": {
+   "vi": "lôi ra, kéo ra",
+   "en": "to pull out, drag out",
+   "zh": "拽出来；翻出来"
+  },
+  "example": {
+   "ja": "押し入れの奥から、古いアルバムを引っ張り出した。",
+   "blank": "押し入れの奥から、古いアルバムを＿＿。",
+   "vi": "Tôi lôi cuốn album cũ ra từ sâu trong tủ âm tường.",
+   "en": "I dragged an old photo album out from the back of the closet.",
+   "zh": "我从壁橱深处翻出了旧相册。"
+  }
+ },
+ {
+  "id": "w0404",
+  "lesson": 5,
+  "no": 404,
+  "word": "逃げ出す",
+  "reading": "にげだす",
+  "hanViet": "ĐÀO XUẤT",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-dasu",
+  "meaning": {
+   "vi": "bỏ chạy, chạy trốn; bỏ cuộc giữa chừng",
+   "en": "to run away, flee",
+   "zh": "逃走；逃跑"
+  },
+  "example": {
+   "ja": "犬は首輪を外して、家から逃げ出した。",
+   "blank": "犬は首輪を外して、家から＿＿。",
+   "vi": "Con chó tuột vòng cổ và chạy trốn khỏi nhà.",
+   "en": "The dog slipped its collar and ran away from home.",
+   "zh": "狗挣脱了项圈，从家里逃了出去。"
+  }
+ },
+ {
+  "id": "w0405",
+  "lesson": 5,
+  "no": 405,
+  "word": "飛び出す",
+  "reading": "とびだす",
+  "hanViet": "PHI XUẤT",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-dasu",
+  "meaning": {
+   "vi": "lao ra, chạy vụt ra; nhô ra",
+   "en": "to rush out, jump out; to stick out",
+   "zh": "冲出；跳出"
+  },
+  "example": {
+   "ja": "子どもが急に道路に飛び出してきて、慌ててブレーキを踏んだ。",
+   "blank": "子どもが急に道路に＿＿きて、慌ててブレーキを踏んだ。",
+   "vi": "Một đứa trẻ đột nhiên lao ra đường, tôi vội vàng đạp phanh.",
+   "en": "A child suddenly ran out into the road, and I hit the brakes in a panic.",
+   "zh": "一个孩子突然冲到马路上，我慌忙踩了刹车。"
+  }
+ },
+ {
+  "id": "w0406",
+  "lesson": 5,
+  "no": 406,
+  "word": "見つけ出す",
+  "reading": "みつけだす",
+  "hanViet": "KIẾN XUẤT",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-dasu",
+  "meaning": {
+   "vi": "tìm ra, phát hiện ra",
+   "en": "to find out, discover",
+   "zh": "找出；发现"
+  },
+  "example": {
+   "ja": "たくさんの写真の中から、自分が写っているものを見つけ出した。",
+   "blank": "たくさんの写真の中から、自分が写っているものを＿＿。",
+   "vi": "Tôi đã tìm ra tấm có mình trong số rất nhiều ảnh.",
+   "en": "I found the ones with me in them among lots of photos.",
+   "zh": "我从很多照片里找出了有自己的那几张。"
+  }
+ },
+ {
+  "id": "w0407",
+  "lesson": 5,
+  "no": 407,
+  "word": "探し出す",
+  "reading": "さがしだす",
+  "hanViet": "THAM XUẤT",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-dasu",
+  "meaning": {
+   "vi": "tìm ra, lục tìm ra",
+   "en": "to search out, track down",
+   "zh": "找出；搜寻到"
+  },
+  "example": {
+   "ja": "警察は三日かけて、行方不明の子どもを探し出した。",
+   "blank": "警察は三日かけて、行方不明の子どもを＿＿。",
+   "vi": "Cảnh sát mất ba ngày để tìm ra đứa trẻ mất tích.",
+   "en": "The police spent three days tracking down the missing child.",
+   "zh": "警察花了三天找到了失踪的孩子。"
+  }
+ },
+ {
+  "id": "w0408",
+  "lesson": 5,
+  "no": 408,
+  "word": "書き出す",
+  "reading": "かきだす",
+  "hanViet": "THƯ XUẤT",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-dasu",
+  "meaning": {
+   "vi": "bắt đầu viết; viết ra, liệt kê",
+   "en": "to start writing; to write out, list",
+   "zh": "开始写；写出来"
+  },
+  "example": {
+   "ja": "やるべきことを紙に書き出すと、頭が整理できる。",
+   "blank": "やるべきことを紙に＿＿と、頭が整理できる。",
+   "vi": "Viết ra giấy những việc cần làm sẽ giúp đầu óc được sắp xếp gọn gàng.",
+   "en": "Writing out what you need to do on paper helps organize your thoughts.",
+   "zh": "把要做的事写在纸上，脑子就能理清楚。"
+  }
+ },
+ {
+  "id": "w0409",
+  "lesson": 5,
+  "no": 409,
+  "word": "飛び込む",
+  "reading": "とびこむ",
+  "hanViet": "PHI",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-komu",
+  "meaning": {
+   "vi": "nhảy vào, lao vào",
+   "en": "to jump into, dive into",
+   "zh": "跳进；冲进"
+  },
+  "example": {
+   "ja": "暑かったので、プールに飛び込んだ。",
+   "blank": "暑かったので、プールに＿＿。",
+   "vi": "Trời nóng nên tôi nhảy ùm vào bể bơi.",
+   "en": "It was hot, so I jumped into the pool.",
+   "zh": "天太热了，我跳进了游泳池。"
+  }
+ },
+ {
+  "id": "w0410",
+  "lesson": 5,
+  "no": 410,
+  "word": "駆け込む",
+  "reading": "かけこむ",
+  "hanViet": "KHU",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-komu",
+  "meaning": {
+   "vi": "chạy vội vào",
+   "en": "to rush into",
+   "zh": "跑进；冲进"
+  },
+  "example": {
+   "ja": "発車ベルが鳴っている電車に駆け込んだ。",
+   "blank": "発車ベルが鳴っている電車に＿＿。",
+   "vi": "Tôi chạy vội lên chuyến tàu đang rung chuông xuất phát.",
+   "en": "I rushed onto the train as the departure bell was ringing.",
+   "zh": "我冲上了正在响发车铃的电车。"
+  }
+ },
+ {
+  "id": "w0411",
+  "lesson": 5,
+  "no": 411,
+  "word": "割り込む",
+  "reading": "わりこむ",
+  "hanViet": "CÁT",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-komu",
+  "meaning": {
+   "vi": "chen ngang, chen vào",
+   "en": "to cut in, interrupt",
+   "zh": "插队；插嘴"
+  },
+  "example": {
+   "ja": "列に割り込む人がいて、みんな怒っていた。",
+   "blank": "列に＿＿人がいて、みんな怒っていた。",
+   "vi": "Có người chen ngang vào hàng nên ai cũng tức giận.",
+   "en": "Someone cut in line and everyone was angry.",
+   "zh": "有人插队，大家都很生气。"
+  }
+ },
+ {
+  "id": "w0412",
+  "lesson": 5,
+  "no": 412,
+  "word": "差し込む",
+  "reading": "さしこむ",
+  "hanViet": "SAI",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-komu",
+  "meaning": {
+   "vi": "cắm vào; (ánh sáng) chiếu vào",
+   "en": "to insert, plug in; to shine in",
+   "zh": "插入；（光）照进"
+  },
+  "example": {
+   "ja": "朝になると、窓から明るい日が差し込んでくる。",
+   "blank": "朝になると、窓から明るい日が＿＿くる。",
+   "vi": "Trời sáng, ánh nắng rực rỡ chiếu vào qua cửa sổ.",
+   "en": "In the morning, bright sunlight shines in through the window.",
+   "zh": "一到早上，明亮的阳光就从窗户照进来。"
+  }
+ },
+ {
+  "id": "w0413",
+  "lesson": 5,
+  "no": 413,
+  "word": "染み込む",
+  "reading": "しみこむ",
+  "hanViet": "NHIỄM",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-komu",
+  "meaning": {
+   "vi": "thấm vào, ngấm vào",
+   "en": "to soak into, permeate",
+   "zh": "渗入；渗透"
+  },
+  "example": {
+   "ja": "煮物は一晩置くと、味がよく染み込んでおいしくなる。",
+   "blank": "煮物は一晩置くと、味がよく＿＿おいしくなる。",
+   "vi": "Món hầm để qua một đêm thì vị sẽ ngấm đều và ngon hơn.",
+   "en": "If you leave simmered dishes overnight, the flavor soaks in and they taste better.",
+   "zh": "炖菜放一晚上，味道充分渗进去，会更好吃。"
+  }
+ },
+ {
+  "id": "w0414",
+  "lesson": 5,
+  "no": 414,
+  "word": "引っ込む",
+  "reading": "ひっこむ",
+  "hanViet": "DẪN",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-komu",
+  "meaning": {
+   "vi": "rút vào, lùi vào; thụt vào; ở lì trong nhà",
+   "en": "to withdraw, retire; to be set back",
+   "zh": "缩回；退居；凹进"
+  },
+  "example": {
+   "ja": "彼は会議で反対されると、すぐ引っ込んでしまう。",
+   "blank": "彼は会議で反対されると、すぐ＿＿しまう。",
+   "vi": "Hễ bị phản đối trong cuộc họp là anh ấy rút lui ngay.",
+   "en": "Whenever he is opposed in a meeting, he backs down immediately.",
+   "zh": "他在会上一遭到反对，就马上退缩了。"
+  }
+ },
+ {
+  "id": "w0415",
+  "lesson": 5,
+  "no": 415,
+  "word": "詰め込む",
+  "reading": "つめこむ",
+  "hanViet": "CẬT",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-komu",
+  "meaning": {
+   "vi": "nhồi nhét, nhét đầy",
+   "en": "to cram, stuff",
+   "zh": "塞进；填满"
+  },
+  "example": {
+   "ja": "旅行かばんに服を詰め込んだら、閉まらなくなった。",
+   "blank": "旅行かばんに服を＿＿、閉まらなくなった。",
+   "vi": "Nhét đầy quần áo vào vali thì không đóng lại được nữa.",
+   "en": "I crammed clothes into my suitcase and now it won't close.",
+   "zh": "往旅行箱里塞满了衣服，结果关不上了。"
+  }
+ },
+ {
+  "id": "w0416",
+  "lesson": 5,
+  "no": 416,
+  "word": "飲み込む",
+  "reading": "のみこむ",
+  "hanViet": "ẨM",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-komu",
+  "meaning": {
+   "vi": "nuốt; hiểu, nắm được",
+   "en": "to swallow; to grasp, understand",
+   "zh": "吞下；领会"
+  },
+  "example": {
+   "ja": "薬が大きくて、なかなか飲み込めない。",
+   "blank": "薬が大きくて、なかなか＿＿。",
+   "vi": "Viên thuốc to quá, mãi mà không nuốt được.",
+   "en": "The pill is so big that I can hardly swallow it.",
+   "zh": "药片太大了，怎么也咽不下去。"
+  }
+ },
+ {
+  "id": "w0417",
+  "lesson": 5,
+  "no": 417,
+  "word": "運び込む",
+  "reading": "はこびこむ",
+  "hanViet": "VẬN",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-komu",
+  "meaning": {
+   "vi": "chuyển vào, khiêng vào",
+   "en": "to carry in",
+   "zh": "搬进"
+  },
+  "example": {
+   "ja": "引っ越し業者が新しい家に家具を運び込んだ。",
+   "blank": "引っ越し業者が新しい家に家具を＿＿。",
+   "vi": "Nhân viên chuyển nhà đã khiêng đồ đạc vào nhà mới.",
+   "en": "The movers carried the furniture into the new house.",
+   "zh": "搬家公司把家具搬进了新家。"
+  }
+ },
+ {
+  "id": "w0418",
+  "lesson": 5,
+  "no": 418,
+  "word": "打ち込む",
+  "reading": "うちこむ",
+  "hanViet": "ĐẢ",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-komu",
+  "meaning": {
+   "vi": "đóng vào, nhập liệu; dồn hết tâm sức vào",
+   "en": "to drive in; to input; to devote oneself to",
+   "zh": "打入；输入；专心致志"
+  },
+  "example": {
+   "ja": "彼は高校時代、野球に打ち込んでいた。",
+   "blank": "彼は高校時代、野球に＿＿いた。",
+   "vi": "Thời cấp ba, anh ấy dồn hết tâm sức vào bóng chày.",
+   "en": "In high school, he devoted himself to baseball.",
+   "zh": "他高中时代专心致志地打棒球。"
+  }
+ },
+ {
+  "id": "w0419",
+  "lesson": 5,
+  "no": 419,
+  "word": "注ぎ込む",
+  "reading": "そそぎこむ",
+  "hanViet": "CHÚ",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-komu",
+  "meaning": {
+   "vi": "rót vào, đổ vào; dồn (tiền, công sức) vào",
+   "en": "to pour into; to invest (money, effort)",
+   "zh": "注入；倾注"
+  },
+  "example": {
+   "ja": "彼は貯金のすべてを新しい事業に注ぎ込んだ。",
+   "blank": "彼は貯金のすべてを新しい事業に＿＿。",
+   "vi": "Anh ấy đã dồn toàn bộ tiền tiết kiệm vào công việc kinh doanh mới.",
+   "en": "He poured all his savings into the new business.",
+   "zh": "他把全部积蓄都投入了新的事业。"
+  }
+ },
+ {
+  "id": "w0420",
+  "lesson": 5,
+  "no": 420,
+  "word": "引き込む",
+  "reading": "ひきこむ",
+  "hanViet": "DẪN",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-komu",
+  "meaning": {
+   "vi": "kéo vào, lôi cuốn; dẫn (nước, điện) vào",
+   "en": "to draw in, pull in; to captivate",
+   "zh": "拉进；吸引"
+  },
+  "example": {
+   "ja": "物語が面白くて、すぐに話の世界に引き込まれた。",
+   "blank": "物語が面白くて、すぐに話の世界に＿＿。",
+   "vi": "Câu chuyện hấp dẫn quá nên tôi bị cuốn ngay vào thế giới của nó.",
+   "en": "The story was so interesting that I was immediately drawn into its world.",
+   "zh": "故事很有趣，我立刻被吸引进了故事的世界。"
+  }
+ },
+ {
+  "id": "w0421",
+  "lesson": 5,
+  "no": 421,
+  "word": "書き込む",
+  "reading": "かきこむ",
+  "hanViet": "THƯ",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-komu",
+  "meaning": {
+   "vi": "viết vào, điền vào",
+   "en": "to write in, fill in; to post (online)",
+   "zh": "写入；填写"
+  },
+  "example": {
+   "ja": "カレンダーに来週の予定を書き込んだ。",
+   "blank": "カレンダーに来週の予定を＿＿。",
+   "vi": "Tôi đã ghi lịch trình tuần sau vào tờ lịch.",
+   "en": "I wrote next week's plans on the calendar.",
+   "zh": "我把下周的安排写在了日历上。"
+  }
+ },
+ {
+  "id": "w0422",
+  "lesson": 5,
+  "no": 422,
+  "word": "巻き込む",
+  "reading": "まきこむ",
+  "hanViet": "QUYỂN",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-komu",
+  "meaning": {
+   "vi": "cuốn vào, lôi kéo vào (rắc rối)",
+   "en": "to involve, drag into; to entangle",
+   "zh": "卷入；牵连"
+  },
+  "example": {
+   "ja": "友達のけんかに巻き込まれて、先生に怒られた。",
+   "blank": "友達のけんかに＿＿、先生に怒られた。",
+   "vi": "Bị lôi vào vụ cãi nhau của bạn bè nên tôi bị thầy giáo mắng.",
+   "en": "I got dragged into my friends' fight and was scolded by the teacher.",
+   "zh": "被卷进朋友的吵架里，挨了老师的骂。"
+  }
+ },
+ {
+  "id": "w0423",
+  "lesson": 5,
+  "no": 423,
+  "word": "追い込む",
+  "reading": "おいこむ",
+  "hanViet": "TRUY",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-komu",
+  "meaning": {
+   "vi": "dồn vào (đường cùng); nước rút, tăng tốc giai đoạn cuối",
+   "en": "to corner, drive into; to make a final push",
+   "zh": "逼入；最后冲刺"
+  },
+  "example": {
+   "ja": "試験まであと一週間なので、最後の追い込みをかけている。",
+   "blank": "試験まであと一週間なので、最後の＿＿をかけている。",
+   "vi": "Chỉ còn một tuần nữa là thi nên tôi đang tăng tốc nước rút.",
+   "en": "There's only a week until the exam, so I'm making my final push.",
+   "zh": "离考试只剩一周了，我正在做最后冲刺。"
+  }
+ },
+ {
+  "id": "w0424",
+  "lesson": 5,
+  "no": 424,
+  "word": "呼び込む",
+  "reading": "よびこむ",
+  "hanViet": "HÔ",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-komu",
+  "meaning": {
+   "vi": "mời gọi (khách) vào, lôi kéo",
+   "en": "to call in, attract (customers)",
+   "zh": "招揽；吸引"
+  },
+  "example": {
+   "ja": "店員が大きな声で客を呼び込んでいる。",
+   "blank": "店員が大きな声で客を＿＿いる。",
+   "vi": "Nhân viên cửa hàng đang lớn tiếng mời gọi khách vào.",
+   "en": "The shop clerk is calling out loudly to draw in customers.",
+   "zh": "店员在大声招揽顾客。"
+  }
+ },
+ {
+  "id": "w0425",
+  "lesson": 5,
+  "no": 425,
+  "word": "座り込む",
+  "reading": "すわりこむ",
+  "hanViet": "TỌA",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-komu",
+  "meaning": {
+   "vi": "ngồi bệt xuống, ngồi lì",
+   "en": "to sit down (and stay), plop down",
+   "zh": "坐下不动；瘫坐"
+  },
+  "example": {
+   "ja": "疲れ果てて、道の端に座り込んでしまった。",
+   "blank": "疲れ果てて、道の端に＿＿しまった。",
+   "vi": "Mệt rã rời, tôi ngồi bệt xuống bên lề đường.",
+   "en": "Completely exhausted, I plopped down at the side of the road.",
+   "zh": "累得精疲力竭，我一屁股坐在了路边。"
+  }
+ },
+ {
+  "id": "w0426",
+  "lesson": 5,
+  "no": 426,
+  "word": "寝込む",
+  "reading": "ねこむ",
+  "hanViet": "TẨM",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-komu",
+  "meaning": {
+   "vi": "nằm liệt giường (vì ốm); ngủ say",
+   "en": "to be laid up in bed (sick); to fall fast asleep",
+   "zh": "卧病；卧床不起"
+  },
+  "example": {
+   "ja": "ひどい風邪で、一週間も寝込んでしまった。",
+   "blank": "ひどい風邪で、一週間も＿＿しまった。",
+   "vi": "Bị cảm nặng, tôi nằm liệt giường suốt một tuần.",
+   "en": "I had a bad cold and was laid up in bed for a whole week.",
+   "zh": "得了重感冒，卧床了整整一个星期。"
+  }
+ },
+ {
+  "id": "w0427",
+  "lesson": 5,
+  "no": 427,
+  "word": "話し込む",
+  "reading": "はなしこむ",
+  "hanViet": "THOẠI",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-komu",
+  "meaning": {
+   "vi": "mải mê nói chuyện",
+   "en": "to be deep in conversation, talk at length",
+   "zh": "聊得入迷；长谈"
+  },
+  "example": {
+   "ja": "久しぶりに会った友達と、夜遅くまで話し込んだ。",
+   "blank": "久しぶりに会った友達と、夜遅くまで＿＿。",
+   "vi": "Gặp lại người bạn lâu ngày, chúng tôi mải mê trò chuyện đến tận khuya.",
+   "en": "I got deep in conversation until late at night with a friend I hadn't seen in ages.",
+   "zh": "和久别重逢的朋友一直聊到深夜。"
+  }
+ },
+ {
+  "id": "w0428",
+  "lesson": 5,
+  "no": 428,
+  "word": "黙り込む",
+  "reading": "だまりこむ",
+  "hanViet": "MẶC",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-komu",
+  "meaning": {
+   "vi": "im bặt, lặng thinh",
+   "en": "to fall silent",
+   "zh": "沉默不语"
+  },
+  "example": {
+   "ja": "理由を聞かれると、彼は急に黙り込んだ。",
+   "blank": "理由を聞かれると、彼は急に＿＿。",
+   "vi": "Bị hỏi lý do, anh ấy đột nhiên im bặt.",
+   "en": "When asked for the reason, he suddenly fell silent.",
+   "zh": "被问到理由时，他突然沉默了。"
+  }
+ },
+ {
+  "id": "w0429",
+  "lesson": 5,
+  "no": 429,
+  "word": "泊まり込む",
+  "reading": "とまりこむ",
+  "hanViet": "BẠC",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-komu",
+  "meaning": {
+   "vi": "ở lại qua đêm (để làm việc, chăm sóc)",
+   "en": "to stay overnight (for work, etc.)",
+   "zh": "留宿；住在（工作地点）"
+  },
+  "example": {
+   "ja": "締め切り前は、会社に泊まり込んで仕事をすることもある。",
+   "blank": "締め切り前は、会社に＿＿仕事をすることもある。",
+   "vi": "Trước hạn chót, có khi tôi ở lại công ty qua đêm để làm việc.",
+   "en": "Before deadlines, I sometimes stay overnight at the office to work.",
+   "zh": "截止日期前，有时会住在公司加班。"
+  }
+ },
+ {
+  "id": "w0430",
+  "lesson": 5,
+  "no": 430,
+  "word": "住み込む",
+  "reading": "すみこむ",
+  "hanViet": "TRÚ",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-komu",
+  "meaning": {
+   "vi": "ở lại làm việc (ăn ở tại chỗ làm)",
+   "en": "to live in (at one's workplace)",
+   "zh": "住在雇主家里干活"
+  },
+  "example": {
+   "ja": "彼は若いころ、旅館に住み込んで働いていた。",
+   "blank": "彼は若いころ、旅館に＿＿働いていた。",
+   "vi": "Hồi trẻ, anh ấy ăn ở luôn tại một nhà trọ để làm việc.",
+   "en": "When he was young, he lived in and worked at a Japanese inn.",
+   "zh": "他年轻时住在旅馆里打工。"
+  }
+ },
+ {
+  "id": "w0431",
+  "lesson": 5,
+  "no": 431,
+  "word": "煮込む",
+  "reading": "にこむ",
+  "hanViet": "CHỬ",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-komu",
+  "meaning": {
+   "vi": "hầm, ninh kỹ",
+   "en": "to stew, simmer for a long time",
+   "zh": "炖；煮透"
+  },
+  "example": {
+   "ja": "牛肉を赤ワインで三時間煮込んだ。",
+   "blank": "牛肉を赤ワインで三時間＿＿。",
+   "vi": "Tôi đã hầm thịt bò với rượu vang đỏ trong ba tiếng.",
+   "en": "I stewed the beef in red wine for three hours.",
+   "zh": "我用红酒把牛肉炖了三个小时。"
+  }
+ },
+ {
+  "id": "w0432",
+  "lesson": 5,
+  "no": 432,
+  "word": "売り込む",
+  "reading": "うりこむ",
+  "hanViet": "MẠI",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-komu",
+  "meaning": {
+   "vi": "chào hàng, quảng bá; tự giới thiệu, PR bản thân",
+   "en": "to promote, sell (aggressively); to market oneself",
+   "zh": "推销；自我推荐"
+  },
+  "example": {
+   "ja": "面接では、自分の長所をしっかり売り込むことが大切だ。",
+   "blank": "面接では、自分の長所をしっかり＿＿ことが大切だ。",
+   "vi": "Trong buổi phỏng vấn, điều quan trọng là quảng bá rõ ràng điểm mạnh của bản thân.",
+   "en": "In an interview, it's important to sell your strengths well.",
+   "zh": "面试时，好好推销自己的长处很重要。"
+  }
+ },
+ {
+  "id": "w0433",
+  "lesson": 5,
+  "no": 433,
+  "word": "頼み込む",
+  "reading": "たのみこむ",
+  "hanViet": "LẠI",
+  "pos": "động từ",
+  "group": "dong-tu-ghep-komu",
+  "meaning": {
+   "vi": "van nài, nài nỉ",
+   "en": "to plead, earnestly beg",
+   "zh": "恳求；再三请求"
+  },
+  "example": {
+   "ja": "父に頼み込んで、やっと留学を許してもらった。",
+   "blank": "父に＿＿、やっと留学を許してもらった。",
+   "vi": "Tôi nài nỉ bố mãi, cuối cùng cũng được cho phép đi du học.",
+   "en": "I pleaded with my father and he finally let me study abroad.",
+   "zh": "我再三恳求父亲，他终于答应让我去留学了。"
+  }
+ }
+]

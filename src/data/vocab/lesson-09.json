@@ -1,0 +1,1850 @@
+[
+ {
+  "id": "w0707",
+  "lesson": 9,
+  "no": 707,
+  "word": "加わる",
+  "reading": "くわわる",
+  "hanViet": "GIA",
+  "pos": "động từ",
+  "group": "bien-doi",
+  "meaning": {
+   "vi": "tham gia, gia nhập; được thêm vào",
+   "en": "to join; to be added",
+   "zh": "加入；增加"
+  },
+  "example": {
+   "ja": "今年から新しいメンバーが二人チームに加わった。",
+   "blank": "今年から新しいメンバーが二人チームに＿＿。",
+   "vi": "Từ năm nay có thêm hai thành viên mới gia nhập đội.",
+   "en": "Two new members joined the team this year.",
+   "zh": "今年有两名新成员加入了团队。"
+  }
+ },
+ {
+  "id": "w0708",
+  "lesson": 9,
+  "no": 708,
+  "word": "加える",
+  "reading": "くわえる",
+  "hanViet": "GIA",
+  "pos": "động từ",
+  "group": "bien-doi",
+  "meaning": {
+   "vi": "thêm vào, cộng vào; gây (thiệt hại)",
+   "en": "to add; to inflict",
+   "zh": "加，添加"
+  },
+  "example": {
+   "ja": "スープに少し塩を加えると、味がよくなった。",
+   "blank": "スープに少し塩を＿＿と、味がよくなった。",
+   "vi": "Khi thêm một chút muối vào súp, vị ngon hơn hẳn.",
+   "en": "Adding a little salt to the soup improved the flavor.",
+   "zh": "在汤里加一点盐，味道就变好了。"
+  }
+ },
+ {
+  "id": "w0709",
+  "lesson": 9,
+  "no": 709,
+  "word": "仕上がる",
+  "reading": "しあがる",
+  "hanViet": "SĨ THƯỢNG",
+  "pos": "động từ",
+  "group": "bien-doi",
+  "meaning": {
+   "vi": "được hoàn thành, xong (sản phẩm)",
+   "en": "to be finished, to be completed",
+   "zh": "完成，做好"
+  },
+  "example": {
+   "ja": "注文していたスーツが、ようやく仕上がった。",
+   "blank": "注文していたスーツが、ようやく＿＿。",
+   "vi": "Bộ vest tôi đặt may cuối cùng cũng đã xong.",
+   "en": "The suit I ordered has finally been finished.",
+   "zh": "我定做的西装终于做好了。"
+  }
+ },
+ {
+  "id": "w0710",
+  "lesson": 9,
+  "no": 710,
+  "word": "仕上げる",
+  "reading": "しあげる",
+  "hanViet": "SĨ THƯỢNG",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "hoàn thành, làm xong (khâu cuối)",
+   "en": "to finish, to complete",
+   "zh": "完成，做完"
+  },
+  "example": {
+   "ja": "締め切りまでに、なんとかレポートを仕上げた。",
+   "blank": "締め切りまでに、なんとかレポートを＿＿。",
+   "vi": "Tôi đã kịp hoàn thành bản báo cáo trước hạn chót.",
+   "en": "I somehow finished the report before the deadline.",
+   "zh": "我总算在截止日期前完成了报告。"
+  }
+ },
+ {
+  "id": "w0711",
+  "lesson": 9,
+  "no": 711,
+  "word": "通り掛かる",
+  "reading": "とおりかかる",
+  "hanViet": "THÔNG QUẢI",
+  "pos": "động từ",
+  "group": "di-chuyen",
+  "meaning": {
+   "vi": "tình cờ đi ngang qua",
+   "en": "to happen to pass by",
+   "zh": "恰好路过"
+  },
+  "example": {
+   "ja": "事故の現場を通り掛かった人が、救急車を呼んでくれた。",
+   "blank": "事故の現場を＿＿人が、救急車を呼んでくれた。",
+   "vi": "Một người tình cờ đi ngang hiện trường tai nạn đã gọi xe cấp cứu giúp.",
+   "en": "Someone who happened to pass by the accident scene called an ambulance.",
+   "zh": "恰好路过事故现场的人帮忙叫了救护车。"
+  }
+ },
+ {
+  "id": "w0712",
+  "lesson": 9,
+  "no": 712,
+  "word": "飛び回る",
+  "reading": "とびまわる",
+  "hanViet": "PHI HỒI",
+  "pos": "động từ",
+  "group": "di-chuyen",
+  "meaning": {
+   "vi": "bay lượn khắp nơi; chạy ngược xuôi",
+   "en": "to fly about; to rush around",
+   "zh": "到处飞；四处奔走"
+  },
+  "example": {
+   "ja": "営業の仕事で、毎日あちこち飛び回っている。",
+   "blank": "営業の仕事で、毎日あちこち＿＿いる。",
+   "vi": "Vì làm kinh doanh, ngày nào tôi cũng chạy ngược xuôi khắp nơi.",
+   "en": "With my sales job, I'm rushing around all over the place every day.",
+   "zh": "因为做销售，我每天四处奔波。"
+  }
+ },
+ {
+  "id": "w0713",
+  "lesson": 9,
+  "no": 713,
+  "word": "巡る",
+  "reading": "めぐる",
+  "hanViet": "TUẦN",
+  "pos": "động từ",
+  "group": "di-chuyen",
+  "meaning": {
+   "vi": "đi vòng quanh, tuần hoàn; xoay quanh (vấn đề)",
+   "en": "to go around, to tour; to concern",
+   "zh": "巡游；循环；围绕"
+  },
+  "example": {
+   "ja": "休みを取って、京都のお寺を巡る旅をした。",
+   "blank": "休みを取って、京都のお寺を＿＿旅をした。",
+   "vi": "Tôi xin nghỉ và đi một chuyến tham quan vòng quanh các ngôi chùa ở Kyoto.",
+   "en": "I took time off and went on a trip touring the temples of Kyoto.",
+   "zh": "我请了假，去京都巡游了各座寺庙。"
+  }
+ },
+ {
+  "id": "w0714",
+  "lesson": 9,
+  "no": 714,
+  "word": "補う",
+  "reading": "おぎなう",
+  "hanViet": "BỔ",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "bù đắp, bổ sung",
+   "en": "to make up for, to supplement",
+   "zh": "弥补，补充"
+  },
+  "example": {
+   "ja": "睡眠不足を補うために、昼休みに少し寝ている。",
+   "blank": "睡眠不足を＿＿ために、昼休みに少し寝ている。",
+   "vi": "Để bù cho việc thiếu ngủ, tôi ngủ một chút vào giờ nghỉ trưa.",
+   "en": "To make up for lack of sleep, I take a short nap at lunch.",
+   "zh": "为了弥补睡眠不足，我午休时睡一会儿。"
+  }
+ },
+ {
+  "id": "w0715",
+  "lesson": 9,
+  "no": 715,
+  "word": "防ぐ",
+  "reading": "ふせぐ",
+  "hanViet": "PHÒNG",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "phòng ngừa, ngăn chặn",
+   "en": "to prevent, to protect against",
+   "zh": "防止，预防"
+  },
+  "example": {
+   "ja": "かぜを防ぐために、帰ったらすぐ手を洗っている。",
+   "blank": "かぜを＿＿ために、帰ったらすぐ手を洗っている。",
+   "vi": "Để phòng cảm, về nhà là tôi rửa tay ngay.",
+   "en": "To prevent colds, I wash my hands as soon as I get home.",
+   "zh": "为了预防感冒，我一回家就洗手。"
+  }
+ },
+ {
+  "id": "w0716",
+  "lesson": 9,
+  "no": 716,
+  "word": "救う",
+  "reading": "すくう",
+  "hanViet": "CỨU",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "cứu, giúp đỡ",
+   "en": "to save, to rescue",
+   "zh": "救，拯救"
+  },
+  "example": {
+   "ja": "川でおぼれていた子どもを、通りがかりの男性が救った。",
+   "blank": "川でおぼれていた子どもを、通りがかりの男性が＿＿。",
+   "vi": "Một người đàn ông đi ngang đã cứu đứa trẻ đang đuối nước dưới sông.",
+   "en": "A passing man saved a child who was drowning in the river.",
+   "zh": "一位路过的男子救了在河里溺水的孩子。"
+  }
+ },
+ {
+  "id": "w0717",
+  "lesson": 9,
+  "no": 717,
+  "word": "除く",
+  "reading": "のぞく",
+  "hanViet": "TRỪ",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "loại bỏ, trừ ra",
+   "en": "to remove; to exclude",
+   "zh": "除去；除外"
+  },
+  "example": {
+   "ja": "日曜日を除いて、毎日店を開けている。",
+   "blank": "日曜日を＿＿、毎日店を開けている。",
+   "vi": "Trừ chủ nhật, ngày nào cửa hàng cũng mở cửa.",
+   "en": "The shop is open every day except Sunday.",
+   "zh": "除了星期天，店每天都开门。"
+  }
+ },
+ {
+  "id": "w0718",
+  "lesson": 9,
+  "no": 718,
+  "word": "省く",
+  "reading": "はぶく",
+  "hanViet": "TỈNH",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "lược bỏ, bỏ bớt; tiết kiệm (công sức)",
+   "en": "to omit, to cut out; to save (effort)",
+   "zh": "省略，节省"
+  },
+  "example": {
+   "ja": "時間がないので、細かい説明は省いて結論だけ話します。",
+   "blank": "時間がないので、細かい説明は＿＿結論だけ話します。",
+   "vi": "Vì không có thời gian, tôi xin lược bỏ phần giải thích chi tiết và chỉ nói kết luận.",
+   "en": "Since there's no time, I'll skip the details and just give the conclusion.",
+   "zh": "因为没时间，我省略详细说明，只说结论。"
+  }
+ },
+ {
+  "id": "w0719",
+  "lesson": 9,
+  "no": 719,
+  "word": "誤る",
+  "reading": "あやまる",
+  "hanViet": "NGỘ",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "nhầm, sai lầm",
+   "en": "to make a mistake, to err",
+   "zh": "弄错，搞错"
+  },
+  "example": {
+   "ja": "操作を誤って、大切なデータを消してしまった。",
+   "blank": "操作を＿＿、大切なデータを消してしまった。",
+   "vi": "Tôi thao tác nhầm và đã xóa mất dữ liệu quan trọng.",
+   "en": "I made an error in operation and deleted important data.",
+   "zh": "我操作失误，把重要的数据删掉了。"
+  }
+ },
+ {
+  "id": "w0720",
+  "lesson": 9,
+  "no": 720,
+  "word": "奪う",
+  "reading": "うばう",
+  "hanViet": "ĐOẠT",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "cướp, đoạt; lấy mất (sự chú ý, thời gian)",
+   "en": "to rob, to take away",
+   "zh": "夺取，抢夺"
+  },
+  "example": {
+   "ja": "強盗にかばんを奪われたが、けがはなかった。",
+   "blank": "強盗にかばんを＿＿が、けがはなかった。",
+   "vi": "Tôi bị kẻ cướp giật mất túi xách nhưng không bị thương.",
+   "en": "A robber snatched my bag, but I wasn't hurt.",
+   "zh": "我的包被强盗抢走了，但没有受伤。"
+  }
+ },
+ {
+  "id": "w0721",
+  "lesson": 9,
+  "no": 721,
+  "word": "しまう",
+  "reading": "しまう",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "cất đi; kết thúc, xong (〜てしまう)",
+   "en": "to put away; to finish",
+   "zh": "收起来；（〜てしまう）完了"
+  },
+  "example": {
+   "ja": "使い終わったはさみは、引き出しにしまってください。",
+   "blank": "使い終わったはさみは、引き出しに＿＿ください。",
+   "vi": "Dùng xong kéo thì hãy cất vào ngăn kéo nhé.",
+   "en": "Please put the scissors back in the drawer when you're done with them.",
+   "zh": "剪刀用完后请收进抽屉里。"
+  }
+ },
+ {
+  "id": "w0722",
+  "lesson": 9,
+  "no": 722,
+  "word": "怠ける",
+  "reading": "なまける",
+  "hanViet": "ĐÃI",
+  "pos": "động từ",
+  "group": "thai-do",
+  "meaning": {
+   "vi": "lười biếng, chểnh mảng",
+   "en": "to be lazy, to neglect",
+   "zh": "懒惰，偷懒"
+  },
+  "example": {
+   "ja": "練習を怠けていたので、試合で全然勝てなかった。",
+   "blank": "練習を＿＿いたので、試合で全然勝てなかった。",
+   "vi": "Vì lười tập luyện nên tôi chẳng thắng nổi trận nào.",
+   "en": "I had been slacking off on practice, so I couldn't win a single match.",
+   "zh": "因为偷懒没练习，比赛一场也没赢。"
+  }
+ },
+ {
+  "id": "w0723",
+  "lesson": 9,
+  "no": 723,
+  "word": "失う",
+  "reading": "うしなう",
+  "hanViet": "THẤT",
+  "pos": "động từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "đánh mất, mất",
+   "en": "to lose",
+   "zh": "失去，丧失"
+  },
+  "example": {
+   "ja": "地震で家を失った人々が、体育館で生活している。",
+   "blank": "地震で家を＿＿人々が、体育館で生活している。",
+   "vi": "Những người mất nhà vì động đất đang sống trong nhà thi đấu.",
+   "en": "People who lost their homes in the earthquake are living in a gymnasium.",
+   "zh": "在地震中失去家园的人们住在体育馆里。"
+  }
+ },
+ {
+  "id": "w0724",
+  "lesson": 9,
+  "no": 724,
+  "word": "攻める",
+  "reading": "せめる",
+  "hanViet": "CÔNG",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "tấn công",
+   "en": "to attack",
+   "zh": "进攻，攻打"
+  },
+  "example": {
+   "ja": "後半になると、相手チームは一気に攻めてきた。",
+   "blank": "後半になると、相手チームは一気に＿＿きた。",
+   "vi": "Sang hiệp hai, đội đối phương dồn dập tấn công.",
+   "en": "In the second half, the opposing team launched an all-out attack.",
+   "zh": "到了下半场，对方球队一下子发起了进攻。"
+  }
+ },
+ {
+  "id": "w0725",
+  "lesson": 9,
+  "no": 725,
+  "word": "にらむ",
+  "reading": "にらむ",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "lườm, trừng mắt; để ý, theo dõi",
+   "en": "to glare; to keep an eye on",
+   "zh": "瞪，怒视；盯上"
+  },
+  "example": {
+   "ja": "電車で大声で話していたら、隣の人ににらまれた。",
+   "blank": "電車で大声で話していたら、隣の人に＿＿。",
+   "vi": "Tôi nói to trên tàu thì bị người bên cạnh lườm.",
+   "en": "I was talking loudly on the train and the person next to me glared at me.",
+   "zh": "我在电车里大声说话，被旁边的人瞪了一眼。"
+  }
+ },
+ {
+  "id": "w0726",
+  "lesson": 9,
+  "no": 726,
+  "word": "責める",
+  "reading": "せめる",
+  "hanViet": "TRÁCH",
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "trách móc, đổ lỗi",
+   "en": "to blame, to reproach",
+   "zh": "责备，责怪"
+  },
+  "example": {
+   "ja": "失敗したのは君だけのせいじゃないから、自分を責めないで。",
+   "blank": "失敗したのは君だけのせいじゃないから、自分を＿＿で。",
+   "vi": "Thất bại không phải chỉ tại cậu, nên đừng tự trách mình nữa.",
+   "en": "The failure isn't only your fault, so don't blame yourself.",
+   "zh": "失败不全是你的错，别再责怪自己了。"
+  }
+ },
+ {
+  "id": "w0727",
+  "lesson": 9,
+  "no": 727,
+  "word": "裏切る",
+  "reading": "うらぎる",
+  "hanViet": "LÝ THIẾT",
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "phản bội; trái với (kỳ vọng)",
+   "en": "to betray; to go against (expectations)",
+   "zh": "背叛；辜负"
+  },
+  "example": {
+   "ja": "信じていた友人に裏切られて、とてもショックだった。",
+   "blank": "信じていた友人に＿＿、とてもショックだった。",
+   "vi": "Bị người bạn mình tin tưởng phản bội, tôi rất sốc.",
+   "en": "I was really shocked to be betrayed by a friend I trusted.",
+   "zh": "被我信任的朋友背叛，我非常震惊。"
+  }
+ },
+ {
+  "id": "w0728",
+  "lesson": 9,
+  "no": 728,
+  "word": "頼る",
+  "reading": "たよる",
+  "hanViet": "LẠI",
+  "pos": "động từ",
+  "group": "thai-do",
+  "meaning": {
+   "vi": "dựa vào, nhờ cậy",
+   "en": "to rely on, to depend on",
+   "zh": "依靠，依赖"
+  },
+  "example": {
+   "ja": "いつまでも親に頼らず、自分で生活したい。",
+   "blank": "いつまでも親に＿＿、自分で生活したい。",
+   "vi": "Tôi muốn tự lập cuộc sống chứ không dựa dẫm vào bố mẹ mãi.",
+   "en": "I want to live on my own instead of depending on my parents forever.",
+   "zh": "我不想一直依靠父母，想自己生活。"
+  }
+ },
+ {
+  "id": "w0729",
+  "lesson": 9,
+  "no": 729,
+  "word": "遭う",
+  "reading": "あう",
+  "hanViet": "TAO",
+  "pos": "động từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "gặp phải (tai nạn, chuyện không hay)",
+   "en": "to encounter (misfortune)",
+   "zh": "遭遇"
+  },
+  "example": {
+   "ja": "旅行中にどろぼうに遭って、パスポートを盗まれた。",
+   "blank": "旅行中にどろぼうに＿＿、パスポートを盗まれた。",
+   "vi": "Trong chuyến du lịch tôi gặp phải trộm và bị lấy mất hộ chiếu.",
+   "en": "During my trip I was robbed, and my passport was stolen.",
+   "zh": "旅行中遇到了小偷，护照被偷了。"
+  }
+ },
+ {
+  "id": "w0730",
+  "lesson": 9,
+  "no": 730,
+  "word": "招く",
+  "reading": "まねく",
+  "hanViet": "CHIÊU",
+  "pos": "động từ",
+  "group": "giao-tiep",
+  "meaning": {
+   "vi": "mời; gây ra, dẫn đến",
+   "en": "to invite; to bring about",
+   "zh": "邀请；招致"
+  },
+  "example": {
+   "ja": "不注意な一言が、大きな誤解を招いてしまった。",
+   "blank": "不注意な一言が、大きな誤解を＿＿しまった。",
+   "vi": "Một câu nói thiếu cẩn trọng đã gây ra hiểu lầm lớn.",
+   "en": "One careless remark led to a big misunderstanding.",
+   "zh": "一句不小心的话招致了很大的误会。"
+  }
+ },
+ {
+  "id": "w0731",
+  "lesson": 9,
+  "no": 731,
+  "word": "引っ掛かる",
+  "reading": "ひっかかる",
+  "hanViet": "DẪN QUẢI",
+  "pos": "động từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "bị mắc, vướng; bị lừa; vướng bận (trong lòng)",
+   "en": "to get caught; to be tricked; to bother",
+   "zh": "挂住；上当；（心里）放不下"
+  },
+  "example": {
+   "ja": "たこが木の枝に引っ掛かって、取れなくなった。",
+   "blank": "たこが木の枝に＿＿、取れなくなった。",
+   "vi": "Con diều bị mắc vào cành cây, không gỡ xuống được.",
+   "en": "The kite got caught on a tree branch and I couldn't get it down.",
+   "zh": "风筝挂在树枝上，取不下来了。"
+  }
+ },
+ {
+  "id": "w0732",
+  "lesson": 9,
+  "no": 732,
+  "word": "引っ掛ける",
+  "reading": "ひっかける",
+  "hanViet": "DẪN QUẢI",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "móc, treo; vướng vào; lừa",
+   "en": "to hang; to catch on; to trick",
+   "zh": "挂；钩住；欺骗"
+  },
+  "example": {
+   "ja": "急いでいて、ドアの取っ手に袖を引っ掛けてしまった。",
+   "blank": "急いでいて、ドアの取っ手に袖を＿＿しまった。",
+   "vi": "Vì vội nên tôi bị vướng tay áo vào tay nắm cửa.",
+   "en": "I was in a hurry and caught my sleeve on the door handle.",
+   "zh": "我太着急了，袖子被门把手挂住了。"
+  }
+ },
+ {
+  "id": "w0733",
+  "lesson": 9,
+  "no": 733,
+  "word": "ひっくり返る",
+  "reading": "ひっくりかえる",
+  "hanViet": "PHẢN",
+  "pos": "động từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "bị lật, đổ nhào; đảo ngược",
+   "en": "to fall over, to be overturned",
+   "zh": "翻倒；颠倒"
+  },
+  "example": {
+   "ja": "強い風で、自転車がひっくり返っていた。",
+   "blank": "強い風で、自転車が＿＿いた。",
+   "vi": "Gió mạnh làm chiếc xe đạp bị lật nhào.",
+   "en": "The bicycle had been knocked over by the strong wind.",
+   "zh": "自行车被大风刮翻了。"
+  }
+ },
+ {
+  "id": "w0734",
+  "lesson": 9,
+  "no": 734,
+  "word": "ひっくり返す",
+  "reading": "ひっくりかえす",
+  "hanViet": "PHẢN",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "lật ngược, đảo lại; làm đổ",
+   "en": "to turn over, to overturn",
+   "zh": "翻过来；打翻"
+  },
+  "example": {
+   "ja": "ハンバーグの片面が焼けたら、ひっくり返してください。",
+   "blank": "ハンバーグの片面が焼けたら、＿＿ください。",
+   "vi": "Khi một mặt thịt băm nướng chín thì hãy lật lại.",
+   "en": "Once one side of the hamburger steak is cooked, flip it over.",
+   "zh": "汉堡肉一面煎好后，请翻过来。"
+  }
+ },
+ {
+  "id": "w0735",
+  "lesson": 9,
+  "no": 735,
+  "word": "ずれる",
+  "reading": "ずれる",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "bị lệch, xê dịch; lệch (ý kiến, thời gian)",
+   "en": "to slip out of place; to deviate",
+   "zh": "错位，偏离"
+  },
+  "example": {
+   "ja": "眼鏡がずれていますよ。",
+   "blank": "眼鏡が＿＿いますよ。",
+   "vi": "Kính của bạn bị lệch rồi kìa.",
+   "en": "Your glasses have slipped out of place.",
+   "zh": "你的眼镜歪了。"
+  }
+ },
+ {
+  "id": "w0736",
+  "lesson": 9,
+  "no": 736,
+  "word": "ずらす",
+  "reading": "ずらす",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "xê dịch, dời; lùi (thời gian)",
+   "en": "to shift, to move slightly; to stagger",
+   "zh": "挪动；错开"
+  },
+  "example": {
+   "ja": "混雑を避けるために、出勤の時間を一時間ずらした。",
+   "blank": "混雑を避けるために、出勤の時間を一時間＿＿。",
+   "vi": "Để tránh giờ cao điểm, tôi dời giờ đi làm đi một tiếng.",
+   "en": "To avoid the crowds, I shifted my commuting time by an hour.",
+   "zh": "为了避开拥挤，我把上班时间错开了一个小时。"
+  }
+ },
+ {
+  "id": "w0737",
+  "lesson": 9,
+  "no": 737,
+  "word": "崩れる",
+  "reading": "くずれる",
+  "hanViet": "BĂNG",
+  "pos": "động từ",
+  "group": "bien-doi",
+  "meaning": {
+   "vi": "sụp đổ, sạt lở; bị rối loạn (tư thế, thời tiết)",
+   "en": "to collapse, to crumble; to break down",
+   "zh": "崩塌；变坏"
+  },
+  "example": {
+   "ja": "大雨で山の斜面が崩れて、道路がふさがった。",
+   "blank": "大雨で山の斜面が＿＿、道路がふさがった。",
+   "vi": "Mưa lớn làm sườn núi sạt lở, chặn mất con đường.",
+   "en": "Heavy rain caused the mountainside to collapse and block the road.",
+   "zh": "大雨导致山坡塌方，道路被堵住了。"
+  }
+ },
+ {
+  "id": "w0738",
+  "lesson": 9,
+  "no": 738,
+  "word": "崩す",
+  "reading": "くずす",
+  "hanViet": "BĂNG",
+  "pos": "động từ",
+  "group": "bien-doi",
+  "meaning": {
+   "vi": "phá đổ; làm hỏng (sức khỏe); đổi (tiền lẻ)",
+   "en": "to knock down; to ruin (health); to break (money)",
+   "zh": "拆毁；搞坏（身体）；换零钱"
+  },
+  "example": {
+   "ja": "働きすぎて体調を崩し、一週間入院した。",
+   "blank": "働きすぎて体調を＿＿、一週間入院した。",
+   "vi": "Làm việc quá sức nên tôi đổ bệnh và phải nằm viện một tuần.",
+   "en": "I overworked, ruined my health, and was hospitalized for a week.",
+   "zh": "工作过度把身体搞垮了，住了一周院。"
+  }
+ },
+ {
+  "id": "w0739",
+  "lesson": 9,
+  "no": 739,
+  "word": "荒れる",
+  "reading": "あれる",
+  "hanViet": "HOANG",
+  "pos": "động từ",
+  "group": "tu-nhien",
+  "meaning": {
+   "vi": "(thời tiết, biển) động, xấu; (da) sần sùi; hỗn loạn",
+   "en": "to be rough, to be stormy; to get chapped",
+   "zh": "（天气、海）恶劣；（皮肤）粗糙"
+  },
+  "example": {
+   "ja": "台風が近づいて、海がひどく荒れている。",
+   "blank": "台風が近づいて、海がひどく＿＿いる。",
+   "vi": "Bão đến gần nên biển động dữ dội.",
+   "en": "With the typhoon approaching, the sea is very rough.",
+   "zh": "台风临近，海上风浪很大。"
+  }
+ },
+ {
+  "id": "w0740",
+  "lesson": 9,
+  "no": 740,
+  "word": "荒らす",
+  "reading": "あらす",
+  "hanViet": "HOANG",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "tàn phá, phá phách; lục lọi",
+   "en": "to damage, to ravage",
+   "zh": "使荒芜，糟蹋；捣乱"
+  },
+  "example": {
+   "ja": "イノシシに畑を荒らされて、野菜がほとんどだめになった。",
+   "blank": "イノシシに畑を＿＿、野菜がほとんどだめになった。",
+   "vi": "Ruộng bị lợn rừng phá, rau gần như hỏng hết.",
+   "en": "Wild boars ravaged the field, and most of the vegetables were ruined.",
+   "zh": "田地被野猪糟蹋，蔬菜几乎全毁了。"
+  }
+ },
+ {
+  "id": "w0741",
+  "lesson": 9,
+  "no": 741,
+  "word": "認める",
+  "reading": "みとめる",
+  "hanViet": "NHẬN",
+  "pos": "động từ",
+  "group": "thai-do",
+  "meaning": {
+   "vi": "thừa nhận, công nhận; cho phép",
+   "en": "to admit, to recognize; to permit",
+   "zh": "承认，认可；允许"
+  },
+  "example": {
+   "ja": "彼は自分のミスを素直に認めて、謝った。",
+   "blank": "彼は自分のミスを素直に＿＿、謝った。",
+   "vi": "Anh ấy thẳng thắn thừa nhận lỗi của mình và xin lỗi.",
+   "en": "He honestly admitted his mistake and apologized.",
+   "zh": "他坦率地承认了自己的错误并道了歉。"
+  }
+ },
+ {
+  "id": "w0742",
+  "lesson": 9,
+  "no": 742,
+  "word": "見直す",
+  "reading": "みなおす",
+  "hanViet": "KIẾN TRỰC",
+  "pos": "động từ",
+  "group": "thai-do",
+  "meaning": {
+   "vi": "xem lại, rà soát; nhìn nhận lại (đánh giá cao hơn)",
+   "en": "to look over again, to review; to reassess",
+   "zh": "重新看，重新审视；重新评价"
+  },
+  "example": {
+   "ja": "提出する前に、答案をもう一度見直した。",
+   "blank": "提出する前に、答案をもう一度＿＿。",
+   "vi": "Trước khi nộp, tôi đã xem lại bài làm thêm một lần.",
+   "en": "Before handing it in, I looked over my answers once more.",
+   "zh": "交卷之前，我又检查了一遍答案。"
+  }
+ },
+ {
+  "id": "w0743",
+  "lesson": 9,
+  "no": 743,
+  "word": "見慣れる",
+  "reading": "みなれる",
+  "hanViet": "KIẾN QUÁN",
+  "pos": "động từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "quen mắt, nhìn quen",
+   "en": "to get used to seeing",
+   "zh": "看惯，眼熟"
+  },
+  "example": {
+   "ja": "引っ越したばかりで、まだ見慣れない景色ばかりだ。",
+   "blank": "引っ越したばかりで、まだ＿＿景色ばかりだ。",
+   "vi": "Tôi mới chuyển nhà nên cảnh vật xung quanh vẫn còn lạ mắt.",
+   "en": "I've just moved, so the scenery is still unfamiliar.",
+   "zh": "刚搬家，周围的景色还都不熟悉。"
+  }
+ },
+ {
+  "id": "w0744",
+  "lesson": 9,
+  "no": 744,
+  "word": "求める",
+  "reading": "もとめる",
+  "hanViet": "CẦU",
+  "pos": "động từ",
+  "group": "giao-tiep",
+  "meaning": {
+   "vi": "yêu cầu, đòi hỏi; tìm kiếm, mong muốn",
+   "en": "to request, to demand; to seek",
+   "zh": "要求；寻求"
+  },
+  "example": {
+   "ja": "住民は市に、公園の整備を求めている。",
+   "blank": "住民は市に、公園の整備を＿＿いる。",
+   "vi": "Cư dân đang yêu cầu thành phố tu sửa công viên.",
+   "en": "Residents are calling on the city to renovate the park.",
+   "zh": "居民们要求市政府整修公园。"
+  }
+ },
+ {
+  "id": "w0745",
+  "lesson": 9,
+  "no": 745,
+  "word": "漏れる",
+  "reading": "もれる",
+  "hanViet": "LẬU",
+  "pos": "động từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "bị rò rỉ, lọt ra (ánh sáng, nước, bí mật)",
+   "en": "to leak, to escape",
+   "zh": "漏，泄露"
+  },
+  "example": {
+   "ja": "会社の秘密がどこからか外に漏れたらしい。",
+   "blank": "会社の秘密がどこからか外に＿＿らしい。",
+   "vi": "Hình như bí mật công ty đã bị lọt ra ngoài từ đâu đó.",
+   "en": "It seems the company's secret leaked out from somewhere.",
+   "zh": "公司的秘密好像从哪儿泄露出去了。"
+  }
+ },
+ {
+  "id": "w0746",
+  "lesson": 9,
+  "no": 746,
+  "word": "漏らす",
+  "reading": "もらす",
+  "hanViet": "LẬU",
+  "pos": "động từ",
+  "group": "giao-tiep",
+  "meaning": {
+   "vi": "làm rò rỉ; tiết lộ; thốt ra",
+   "en": "to leak, to let slip; to let out",
+   "zh": "泄露；流露"
+  },
+  "example": {
+   "ja": "この話は誰にも漏らさないでください。",
+   "blank": "この話は誰にも＿＿でください。",
+   "vi": "Chuyện này xin đừng tiết lộ cho ai biết.",
+   "en": "Please don't let this story slip to anyone.",
+   "zh": "这件事请不要泄露给任何人。"
+  }
+ },
+ {
+  "id": "w0747",
+  "lesson": 9,
+  "no": 747,
+  "word": "なる",
+  "reading": "なる",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "tu-nhien",
+  "meaning": {
+   "vi": "ra (quả), kết trái",
+   "en": "to bear (fruit)",
+   "zh": "结（果实）"
+  },
+  "example": {
+   "ja": "庭の柿の木に、今年はたくさん実がなった。",
+   "blank": "庭の柿の木に、今年はたくさん実が＿＿。",
+   "vi": "Năm nay cây hồng trong vườn ra rất nhiều quả.",
+   "en": "The persimmon tree in the garden bore a lot of fruit this year.",
+   "zh": "院子里的柿子树今年结了很多果实。"
+  }
+ },
+ {
+  "id": "w0748",
+  "lesson": 9,
+  "no": 748,
+  "word": "焦げる",
+  "reading": "こげる",
+  "hanViet": "TIÊU",
+  "pos": "động từ",
+  "group": "bien-doi",
+  "meaning": {
+   "vi": "bị cháy, khét",
+   "en": "to burn, to scorch",
+   "zh": "烧焦，烤糊"
+  },
+  "example": {
+   "ja": "電話に出ている間に、魚が焦げてしまった。",
+   "blank": "電話に出ている間に、魚が＿＿しまった。",
+   "vi": "Trong lúc nghe điện thoại, con cá đã bị cháy khét.",
+   "en": "While I was on the phone, the fish got burned.",
+   "zh": "接电话的时候，鱼烤焦了。"
+  }
+ },
+ {
+  "id": "w0749",
+  "lesson": 9,
+  "no": 749,
+  "word": "反する",
+  "reading": "はんする",
+  "hanViet": "PHẢN",
+  "pos": "động từ",
+  "group": "thai-do",
+  "meaning": {
+   "vi": "trái với, ngược với",
+   "en": "to be contrary to, to violate",
+   "zh": "违反，违背"
+  },
+  "example": {
+   "ja": "試合の結果は、大方の予想に反するものだった。",
+   "blank": "試合の結果は、大方の予想に＿＿ものだった。",
+   "vi": "Kết quả trận đấu trái ngược với dự đoán của phần đông mọi người.",
+   "en": "The result of the match was contrary to most people's predictions.",
+   "zh": "比赛结果与大多数人的预想相反。"
+  }
+ },
+ {
+  "id": "w0750",
+  "lesson": 9,
+  "no": 750,
+  "word": "膨れる",
+  "reading": "ふくれる",
+  "hanViet": "BÀNH",
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "phồng lên; phụng phịu, giận dỗi",
+   "en": "to swell; to sulk",
+   "zh": "鼓起，膨胀；噘嘴生气"
+  },
+  "example": {
+   "ja": "おもちゃを買ってもらえず、子どもはぷうっと膨れた。",
+   "blank": "おもちゃを買ってもらえず、子どもはぷうっと＿＿。",
+   "vi": "Không được mua đồ chơi, đứa bé phụng phịu giận dỗi.",
+   "en": "When it didn't get a toy, the child puffed up its cheeks and sulked.",
+   "zh": "没给买玩具，孩子噘着嘴生气了。"
+  }
+ },
+ {
+  "id": "w0751",
+  "lesson": 9,
+  "no": 751,
+  "word": "膨らむ",
+  "reading": "ふくらむ",
+  "hanViet": "BÀNH",
+  "pos": "động từ",
+  "group": "bien-doi",
+  "meaning": {
+   "vi": "phồng lên, căng ra; (dự định, kỳ vọng) lớn dần",
+   "en": "to swell, to expand",
+   "zh": "鼓起，膨胀"
+  },
+  "example": {
+   "ja": "春になって、桜のつぼみが膨らんできた。",
+   "blank": "春になって、桜のつぼみが＿＿きた。",
+   "vi": "Sang xuân, nụ hoa anh đào bắt đầu căng phồng.",
+   "en": "Spring has come, and the cherry blossom buds have begun to swell.",
+   "zh": "到了春天，樱花的花苞渐渐鼓了起来。"
+  }
+ },
+ {
+  "id": "w0752",
+  "lesson": 9,
+  "no": 752,
+  "word": "膨らます",
+  "reading": "ふくらます",
+  "hanViet": "BÀNH",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "thổi phồng, làm phồng",
+   "en": "to inflate, to puff up",
+   "zh": "使鼓起，吹胀"
+  },
+  "example": {
+   "ja": "子どもの誕生日パーティーのために、風船をたくさん膨らました。",
+   "blank": "子どもの誕生日パーティーのために、風船をたくさん＿＿。",
+   "vi": "Tôi thổi thật nhiều bóng bay cho bữa tiệc sinh nhật của con.",
+   "en": "I blew up lots of balloons for my child's birthday party.",
+   "zh": "为了孩子的生日派对，我吹了很多气球。"
+  }
+ },
+ {
+  "id": "w0753",
+  "lesson": 9,
+  "no": 753,
+  "word": "とがる",
+  "reading": "とがる",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "nhọn, nhọn hoắt; (giọng) gay gắt",
+   "en": "to be pointed, to be sharp; to be edgy",
+   "zh": "尖；（语气）尖刻"
+  },
+  "example": {
+   "ja": "先のとがった物は、子どもの手の届かない所に置いてください。",
+   "blank": "先の＿＿物は、子どもの手の届かない所に置いてください。",
+   "vi": "Hãy để những đồ vật có đầu nhọn ở nơi trẻ em không với tới.",
+   "en": "Please keep sharp-pointed objects out of children's reach.",
+   "zh": "请把尖头的东西放在孩子够不着的地方。"
+  }
+ },
+ {
+  "id": "w0754",
+  "lesson": 9,
+  "no": 754,
+  "word": "当てはまる",
+  "reading": "あてはまる",
+  "hanViet": "ĐƯƠNG",
+  "pos": "động từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "phù hợp, áp dụng được",
+   "en": "to apply to, to fit",
+   "zh": "适用，符合"
+  },
+  "example": {
+   "ja": "次の条件に当てはまる人は、申し込みができます。",
+   "blank": "次の条件に＿＿人は、申し込みができます。",
+   "vi": "Người phù hợp với các điều kiện sau có thể đăng ký.",
+   "en": "People who meet the following conditions may apply.",
+   "zh": "符合以下条件的人可以报名。"
+  }
+ },
+ {
+  "id": "w0755",
+  "lesson": 9,
+  "no": 755,
+  "word": "就く",
+  "reading": "つく",
+  "hanViet": "TỰU",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "đảm nhận (chức vụ), bắt đầu (nghề)",
+   "en": "to take (a post), to engage in (work)",
+   "zh": "就（职），从事"
+  },
+  "example": {
+   "ja": "将来は、人の役に立つ仕事に就きたい。",
+   "blank": "将来は、人の役に立つ仕事に＿＿。",
+   "vi": "Sau này tôi muốn làm một công việc có ích cho người khác.",
+   "en": "In the future, I want to have a job that helps people.",
+   "zh": "将来我想从事对别人有帮助的工作。"
+  }
+ },
+ {
+  "id": "w0756",
+  "lesson": 9,
+  "no": 756,
+  "word": "受け持つ",
+  "reading": "うけもつ",
+  "hanViet": "THỤ TRÌ",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "đảm nhiệm, phụ trách",
+   "en": "to take charge of",
+   "zh": "担任，负责"
+  },
+  "example": {
+   "ja": "山田先生は、二年生のクラスを受け持っている。",
+   "blank": "山田先生は、二年生のクラスを＿＿いる。",
+   "vi": "Thầy Yamada đang phụ trách lớp năm hai.",
+   "en": "Mr. Yamada is in charge of a second-year class.",
+   "zh": "山田老师负责二年级的一个班。"
+  }
+ },
+ {
+  "id": "w0757",
+  "lesson": 9,
+  "no": 757,
+  "word": "従う",
+  "reading": "したがう",
+  "hanViet": "TÒNG",
+  "pos": "động từ",
+  "group": "thai-do",
+  "meaning": {
+   "vi": "tuân theo, làm theo; đi theo",
+   "en": "to follow, to obey",
+   "zh": "服从，遵从；跟随"
+  },
+  "example": {
+   "ja": "地震のときは、係員の指示に従って避難してください。",
+   "blank": "地震のときは、係員の指示に＿＿避難してください。",
+   "vi": "Khi có động đất, hãy sơ tán theo hướng dẫn của nhân viên.",
+   "en": "In the event of an earthquake, please evacuate following the staff's instructions.",
+   "zh": "发生地震时，请按照工作人员的指示避难。"
+  }
+ },
+ {
+  "id": "w0758",
+  "lesson": 9,
+  "no": 758,
+  "word": "つぶやく",
+  "reading": "つぶやく",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "giao-tiep",
+  "meaning": {
+   "vi": "lẩm bẩm, lầm bầm",
+   "en": "to murmur, to mutter",
+   "zh": "嘟囔，自言自语"
+  },
+  "example": {
+   "ja": "彼は「疲れたなあ」と小さな声でつぶやいた。",
+   "blank": "彼は「疲れたなあ」と小さな声で＿＿。",
+   "vi": "Anh ấy lẩm bẩm khẽ: \"Mệt quá đi mất\".",
+   "en": "He muttered in a low voice, \"I'm so tired.\"",
+   "zh": "他小声嘟囔了一句：\"好累啊。\""
+  }
+ },
+ {
+  "id": "w0759",
+  "lesson": 9,
+  "no": 759,
+  "word": "述べる",
+  "reading": "のべる",
+  "hanViet": "THUẬT",
+  "pos": "động từ",
+  "group": "giao-tiep",
+  "meaning": {
+   "vi": "trình bày, phát biểu",
+   "en": "to state, to express",
+   "zh": "陈述，叙述"
+  },
+  "example": {
+   "ja": "会議では、一人ずつ自分の意見を述べた。",
+   "blank": "会議では、一人ずつ自分の意見を＿＿。",
+   "vi": "Trong cuộc họp, từng người lần lượt trình bày ý kiến của mình.",
+   "en": "At the meeting, each person stated their own opinion in turn.",
+   "zh": "会上每个人依次陈述了自己的意见。"
+  }
+ },
+ {
+  "id": "w0760",
+  "lesson": 9,
+  "no": 760,
+  "word": "目覚める",
+  "reading": "めざめる",
+  "hanViet": "MỤC GIÁC",
+  "pos": "động từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "thức giấc, tỉnh dậy; thức tỉnh",
+   "en": "to wake up; to awaken",
+   "zh": "睡醒；觉醒"
+  },
+  "example": {
+   "ja": "今朝は鳥の鳴き声で目覚めた。",
+   "blank": "今朝は鳥の鳴き声で＿＿。",
+   "vi": "Sáng nay tôi thức giấc vì tiếng chim hót.",
+   "en": "This morning I woke up to the sound of birds singing.",
+   "zh": "今天早上我被鸟叫声唤醒了。"
+  }
+ },
+ {
+  "id": "w0761",
+  "lesson": 9,
+  "no": 761,
+  "word": "限る",
+  "reading": "かぎる",
+  "hanViet": "HẠN",
+  "pos": "động từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "giới hạn, hạn chế; chỉ (là)",
+   "en": "to limit, to restrict",
+   "zh": "限于，限定"
+  },
+  "example": {
+   "ja": "このセールは、会員の方に限ります。",
+   "blank": "このセールは、会員の方に＿＿。",
+   "vi": "Đợt giảm giá này chỉ dành cho hội viên.",
+   "en": "This sale is limited to members only.",
+   "zh": "此次促销仅限会员。"
+  }
+ },
+ {
+  "id": "w0762",
+  "lesson": 9,
+  "no": 762,
+  "word": "片寄る",
+  "reading": "かたよる",
+  "hanViet": "PHIẾN KÝ",
+  "pos": "động từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "lệch về một bên, thiên lệch",
+   "en": "to lean to one side; to be biased",
+   "zh": "偏向一边，偏"
+  },
+  "example": {
+   "ja": "栄養が片寄らないように、いろいろな野菜を食べている。",
+   "blank": "栄養が＿＿ように、いろいろな野菜を食べている。",
+   "vi": "Để dinh dưỡng không bị thiên lệch, tôi ăn nhiều loại rau khác nhau.",
+   "en": "I eat various vegetables so my nutrition doesn't get unbalanced.",
+   "zh": "为了营养不偏，我吃各种各样的蔬菜。"
+  }
+ },
+ {
+  "id": "w0763",
+  "lesson": 9,
+  "no": 763,
+  "word": "薄まる",
+  "reading": "うすまる",
+  "hanViet": "BẠC",
+  "pos": "động từ",
+  "group": "bien-doi",
+  "meaning": {
+   "vi": "loãng ra, nhạt đi",
+   "en": "to become thin, to weaken",
+   "zh": "变淡，变稀"
+  },
+  "example": {
+   "ja": "氷が溶けて、ジュースの味が薄まってしまった。",
+   "blank": "氷が溶けて、ジュースの味が＿＿しまった。",
+   "vi": "Đá tan làm nước trái cây bị nhạt đi.",
+   "en": "The ice melted and the juice got watered down.",
+   "zh": "冰化了，果汁的味道变淡了。"
+  }
+ },
+ {
+  "id": "w0764",
+  "lesson": 9,
+  "no": 764,
+  "word": "薄める",
+  "reading": "うすめる",
+  "hanViet": "BẠC",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "pha loãng",
+   "en": "to dilute, to thin",
+   "zh": "稀释，冲淡"
+  },
+  "example": {
+   "ja": "この洗剤は、水で十倍に薄めて使ってください。",
+   "blank": "この洗剤は、水で十倍に＿＿使ってください。",
+   "vi": "Loại nước tẩy này hãy pha loãng gấp mười lần với nước rồi dùng.",
+   "en": "Please dilute this detergent tenfold with water before use.",
+   "zh": "这种洗涤剂请用水稀释十倍后使用。"
+  }
+ },
+ {
+  "id": "w0765",
+  "lesson": 9,
+  "no": 765,
+  "word": "薄れる",
+  "reading": "うすれる",
+  "hanViet": "BẠC",
+  "pos": "động từ",
+  "group": "bien-doi",
+  "meaning": {
+   "vi": "phai nhạt, mờ đi",
+   "en": "to fade, to wane",
+   "zh": "淡薄，减弱"
+  },
+  "example": {
+   "ja": "時間がたつにつれて、その日の記憶も薄れてきた。",
+   "blank": "時間がたつにつれて、その日の記憶も＿＿きた。",
+   "vi": "Thời gian trôi qua, ký ức về ngày hôm ấy cũng dần phai nhạt.",
+   "en": "As time passed, my memories of that day began to fade.",
+   "zh": "随着时间流逝，那天的记忆也渐渐淡了。"
+  }
+ },
+ {
+  "id": "w0766",
+  "lesson": 9,
+  "no": 766,
+  "word": "透き通る",
+  "reading": "すきとおる",
+  "hanViet": "THẤU THÔNG",
+  "pos": "động từ",
+  "group": "tu-nhien",
+  "meaning": {
+   "vi": "trong suốt, trong vắt; (giọng) trong trẻo",
+   "en": "to be transparent, to be clear",
+   "zh": "透明，清澈"
+  },
+  "example": {
+   "ja": "この川の水は透き通っていて、底の石まで見える。",
+   "blank": "この川の水は＿＿いて、底の石まで見える。",
+   "vi": "Nước sông này trong vắt, nhìn thấy cả đá dưới đáy.",
+   "en": "The water of this river is so clear you can see the stones on the bottom.",
+   "zh": "这条河的水清澈见底，连河底的石头都看得见。"
+  }
+ },
+ {
+  "id": "w0767",
+  "lesson": 9,
+  "no": 767,
+  "word": "静まる",
+  "reading": "しずまる",
+  "hanViet": "TĨNH",
+  "pos": "động từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "lặng đi, yên tĩnh lại; dịu đi",
+   "en": "to become quiet, to calm down",
+   "zh": "安静下来，平息"
+  },
+  "example": {
+   "ja": "先生が教室に入ると、騒がしかった生徒たちがすっと静まった。",
+   "blank": "先生が教室に入ると、騒がしかった生徒たちがすっと＿＿。",
+   "vi": "Thầy giáo vừa bước vào lớp, đám học sinh ồn ào lập tức im lặng.",
+   "en": "When the teacher entered, the noisy students quickly fell silent.",
+   "zh": "老师一进教室，吵闹的学生们一下子安静下来了。"
+  }
+ },
+ {
+  "id": "w0768",
+  "lesson": 9,
+  "no": 768,
+  "word": "静める",
+  "reading": "しずめる",
+  "hanViet": "TĨNH",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "làm yên lặng, làm dịu, trấn tĩnh",
+   "en": "to calm, to quiet, to soothe",
+   "zh": "使安静，平息"
+  },
+  "example": {
+   "ja": "深呼吸をして、緊張した気持ちを静めた。",
+   "blank": "深呼吸をして、緊張した気持ちを＿＿。",
+   "vi": "Tôi hít thở sâu để trấn tĩnh tâm trạng căng thẳng.",
+   "en": "I took a deep breath to calm my nerves.",
+   "zh": "我深呼吸，平复了紧张的心情。"
+  }
+ },
+ {
+  "id": "w0769",
+  "lesson": 9,
+  "no": 769,
+  "word": "優れる",
+  "reading": "すぐれる",
+  "hanViet": "ƯU",
+  "pos": "động từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "xuất sắc, vượt trội; (sức khỏe) tốt",
+   "en": "to excel, to be superior",
+   "zh": "优秀，出色"
+  },
+  "example": {
+   "ja": "このカメラは、性能が優れているうえに軽い。",
+   "blank": "このカメラは、性能が＿＿いるうえに軽い。",
+   "vi": "Chiếc máy ảnh này vừa có tính năng vượt trội lại vừa nhẹ.",
+   "en": "This camera has excellent performance and is light as well.",
+   "zh": "这台相机不但性能优越，而且很轻。"
+  }
+ },
+ {
+  "id": "w0770",
+  "lesson": 9,
+  "no": 770,
+  "word": "落ち着く",
+  "reading": "おちつく",
+  "hanViet": "LẠC TRỨ",
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "bình tĩnh; ổn định, yên ổn",
+   "en": "to calm down; to settle down",
+   "zh": "镇静；安定下来"
+  },
+  "example": {
+   "ja": "新しい生活が落ち着いたら、家に遊びに来てください。",
+   "blank": "新しい生活が＿＿、家に遊びに来てください。",
+   "vi": "Khi cuộc sống mới ổn định rồi, mời bạn đến nhà chơi nhé.",
+   "en": "Once things settle down in my new life, please come visit.",
+   "zh": "等新生活安定下来了，请来家里玩。"
+  }
+ },
+ {
+  "id": "w0771",
+  "lesson": 9,
+  "no": 771,
+  "word": "長引く",
+  "reading": "ながびく",
+  "hanViet": "TRƯỜNG DẪN",
+  "pos": "động từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "kéo dài (hơn dự kiến)",
+   "en": "to drag on, to be prolonged",
+   "zh": "拖延，拖长"
+  },
+  "example": {
+   "ja": "会議が長引いて、帰りが遅くなった。",
+   "blank": "会議が＿＿、帰りが遅くなった。",
+   "vi": "Cuộc họp kéo dài nên tôi về muộn.",
+   "en": "The meeting dragged on, so I got home late.",
+   "zh": "会议拖长了，我回家晚了。"
+  }
+ },
+ {
+  "id": "w0772",
+  "lesson": 9,
+  "no": 772,
+  "word": "衰える",
+  "reading": "おとろえる",
+  "hanViet": "SUY",
+  "pos": "động từ",
+  "group": "bien-doi",
+  "meaning": {
+   "vi": "suy yếu, suy giảm",
+   "en": "to decline, to weaken",
+   "zh": "衰退，衰弱"
+  },
+  "example": {
+   "ja": "年をとって、足の力が衰えてきた。",
+   "blank": "年をとって、足の力が＿＿きた。",
+   "vi": "Có tuổi rồi, sức chân tôi dần yếu đi.",
+   "en": "As I've gotten older, my legs have grown weaker.",
+   "zh": "上了年纪，腿脚的力气衰退了。"
+  }
+ },
+ {
+  "id": "w0773",
+  "lesson": 9,
+  "no": 773,
+  "word": "備わる",
+  "reading": "そなわる",
+  "hanViet": "BỊ",
+  "pos": "động từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "được trang bị, có sẵn",
+   "en": "to be equipped with; to be endowed with",
+   "zh": "具备，备有"
+  },
+  "example": {
+   "ja": "このホテルの部屋には、小さな台所が備わっている。",
+   "blank": "このホテルの部屋には、小さな台所が＿＿いる。",
+   "vi": "Phòng của khách sạn này có sẵn một gian bếp nhỏ.",
+   "en": "The rooms in this hotel are equipped with a small kitchen.",
+   "zh": "这家酒店的房间里配有一个小厨房。"
+  }
+ },
+ {
+  "id": "w0774",
+  "lesson": 9,
+  "no": 774,
+  "word": "備える",
+  "reading": "そなえる",
+  "hanViet": "BỊ",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "chuẩn bị, phòng bị; trang bị",
+   "en": "to prepare for; to equip",
+   "zh": "防备，准备；配备"
+  },
+  "example": {
+   "ja": "地震に備えて、水と食料を用意している。",
+   "blank": "地震に＿＿、水と食料を用意している。",
+   "vi": "Để phòng động đất, tôi chuẩn bị sẵn nước và lương thực.",
+   "en": "I keep water and food ready in preparation for an earthquake.",
+   "zh": "为防备地震，我准备了水和食物。"
+  }
+ },
+ {
+  "id": "w0775",
+  "lesson": 9,
+  "no": 775,
+  "word": "蓄える",
+  "reading": "たくわえる",
+  "hanViet": "SÚC",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "tích trữ, dành dụm; tích lũy",
+   "en": "to store, to save up",
+   "zh": "储存，积蓄"
+  },
+  "example": {
+   "ja": "冬に備えて、リスは木の実を巣に蓄える。",
+   "blank": "冬に備えて、リスは木の実を巣に＿＿。",
+   "vi": "Để chuẩn bị cho mùa đông, sóc tích trữ hạt trong tổ.",
+   "en": "To prepare for winter, squirrels store nuts in their nests.",
+   "zh": "为了过冬，松鼠把果实储存在窝里。"
+  }
+ },
+ {
+  "id": "w0776",
+  "lesson": 9,
+  "no": 776,
+  "word": "整う",
+  "reading": "ととのう",
+  "hanViet": "CHỈNH",
+  "pos": "động từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "được chuẩn bị đầy đủ, chỉnh tề, ngăn nắp",
+   "en": "to be ready; to be in order",
+   "zh": "齐备，就绪；整齐"
+  },
+  "example": {
+   "ja": "出発の準備が整ったら、声をかけてください。",
+   "blank": "出発の準備が＿＿ら、声をかけてください。",
+   "vi": "Khi đã chuẩn bị xong để xuất phát, hãy gọi tôi nhé.",
+   "en": "When you're all ready to leave, let me know.",
+   "zh": "出发的准备就绪后，请叫我一声。"
+  }
+ },
+ {
+  "id": "w0777",
+  "lesson": 9,
+  "no": 777,
+  "word": "整える",
+  "reading": "ととのえる",
+  "hanViet": "CHỈNH",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "sửa sang, chỉnh lại; chuẩn bị",
+   "en": "to arrange, to tidy; to prepare",
+   "zh": "整理，调整；准备"
+  },
+  "example": {
+   "ja": "面接の前に、トイレで髪と服装を整えた。",
+   "blank": "面接の前に、トイレで髪と服装を＿＿。",
+   "vi": "Trước buổi phỏng vấn, tôi vào nhà vệ sinh chỉnh lại tóc và trang phục.",
+   "en": "Before the interview, I tidied my hair and clothes in the restroom.",
+   "zh": "面试前，我在洗手间整理了头发和衣着。"
+  }
+ },
+ {
+  "id": "w0778",
+  "lesson": 9,
+  "no": 778,
+  "word": "覆う",
+  "reading": "おおう",
+  "hanViet": "PHÚC",
+  "pos": "động từ",
+  "group": "tu-nhien",
+  "meaning": {
+   "vi": "che phủ, bao phủ",
+   "en": "to cover",
+   "zh": "覆盖，遮盖"
+  },
+  "example": {
+   "ja": "朝起きると、町が一面雪に覆われていた。",
+   "blank": "朝起きると、町が一面雪に＿＿いた。",
+   "vi": "Sáng thức dậy, cả thị trấn đã bị tuyết phủ trắng.",
+   "en": "When I woke up in the morning, the whole town was covered in snow.",
+   "zh": "早上起来，整个小镇被大雪覆盖了。"
+  }
+ },
+ {
+  "id": "w0779",
+  "lesson": 9,
+  "no": 779,
+  "word": "照る",
+  "reading": "てる",
+  "hanViet": "CHIẾU",
+  "pos": "động từ",
+  "group": "tu-nhien",
+  "meaning": {
+   "vi": "(mặt trời) chiếu sáng, chiếu rọi",
+   "en": "to shine",
+   "zh": "照耀"
+  },
+  "example": {
+   "ja": "夏の強い日が照る中、子どもたちは元気に遊んでいた。",
+   "blank": "夏の強い日が＿＿中、子どもたちは元気に遊んでいた。",
+   "vi": "Dưới cái nắng hè chói chang, bọn trẻ vẫn chơi đùa hăng hái.",
+   "en": "Under the blazing summer sun, the children played energetically.",
+   "zh": "在夏日的烈日照耀下，孩子们玩得很欢。"
+  }
+ },
+ {
+  "id": "w0780",
+  "lesson": 9,
+  "no": 780,
+  "word": "照らす",
+  "reading": "てらす",
+  "hanViet": "CHIẾU",
+  "pos": "động từ",
+  "group": "tu-nhien",
+  "meaning": {
+   "vi": "chiếu sáng, soi; đối chiếu",
+   "en": "to illuminate; to compare with",
+   "zh": "照亮；对照"
+  },
+  "example": {
+   "ja": "懐中電灯で足元を照らしながら、暗い山道を歩いた。",
+   "blank": "懐中電灯で足元を＿＿ながら、暗い山道を歩いた。",
+   "vi": "Tôi vừa soi đèn pin dưới chân vừa đi trên con đường núi tối.",
+   "en": "I walked the dark mountain path, lighting my steps with a flashlight.",
+   "zh": "我一边用手电筒照着脚下，一边走在漆黑的山路上。"
+  }
+ },
+ {
+  "id": "w0781",
+  "lesson": 9,
+  "no": 781,
+  "word": "染まる",
+  "reading": "そまる",
+  "hanViet": "NHIỄM",
+  "pos": "động từ",
+  "group": "tu-nhien",
+  "meaning": {
+   "vi": "được nhuộm, nhuốm màu; bị ảnh hưởng",
+   "en": "to be dyed, to be tinged",
+   "zh": "染上，被染"
+  },
+  "example": {
+   "ja": "夕日で、空が赤く染まっている。",
+   "blank": "夕日で、空が赤く＿＿いる。",
+   "vi": "Bầu trời nhuộm đỏ bởi ánh hoàng hôn.",
+   "en": "The sky is dyed red by the setting sun.",
+   "zh": "天空被夕阳染成了红色。"
+  }
+ },
+ {
+  "id": "w0782",
+  "lesson": 9,
+  "no": 782,
+  "word": "染める",
+  "reading": "そめる",
+  "hanViet": "NHIỄM",
+  "pos": "động từ",
+  "group": "hanh-dong",
+  "meaning": {
+   "vi": "nhuộm",
+   "en": "to dye, to color",
+   "zh": "染，染色"
+  },
+  "example": {
+   "ja": "気分を変えたくて、髪を明るい茶色に染めた。",
+   "blank": "気分を変えたくて、髪を明るい茶色に＿＿。",
+   "vi": "Muốn thay đổi tâm trạng nên tôi nhuộm tóc màu nâu sáng.",
+   "en": "I wanted a change, so I dyed my hair light brown.",
+   "zh": "想换换心情，我把头发染成了浅棕色。"
+  }
+ },
+ {
+  "id": "w0783",
+  "lesson": 9,
+  "no": 783,
+  "word": "ダブる",
+  "reading": "ダブる",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "bị trùng lặp, chồng lên",
+   "en": "to overlap, to be duplicated",
+   "zh": "重复，重叠"
+  },
+  "example": {
+   "ja": "うっかりして、同じ本をダブって買ってしまった。",
+   "blank": "うっかりして、同じ本を＿＿買ってしまった。",
+   "vi": "Vì sơ ý mà tôi lại mua trùng cuốn sách giống hệt.",
+   "en": "I carelessly bought the same book twice.",
+   "zh": "我一不小心，同一本书买重了。"
+  }
+ },
+ {
+  "id": "w0784",
+  "lesson": 9,
+  "no": 784,
+  "word": "あこがれる",
+  "reading": "あこがれる",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "ngưỡng mộ, khao khát, mơ ước",
+   "en": "to long for, to admire",
+   "zh": "憧憬，向往"
+  },
+  "example": {
+   "ja": "子どものころから、パイロットの仕事にあこがれていた。",
+   "blank": "子どものころから、パイロットの仕事に＿＿いた。",
+   "vi": "Từ nhỏ tôi đã ao ước được làm phi công.",
+   "en": "Since childhood I've longed to work as a pilot.",
+   "zh": "我从小就向往飞行员的工作。"
+  }
+ },
+ {
+  "id": "w0785",
+  "lesson": 9,
+  "no": 785,
+  "word": "うらやむ",
+  "reading": "うらやむ",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "ghen tị, thèm muốn",
+   "en": "to envy",
+   "zh": "羡慕"
+  },
+  "example": {
+   "ja": "人をうらやむより、自分にできることを頑張ろう。",
+   "blank": "人を＿＿より、自分にできることを頑張ろう。",
+   "vi": "Thay vì ghen tị với người khác, hãy cố gắng làm những gì mình có thể.",
+   "en": "Instead of envying others, let's work hard at what we can do.",
+   "zh": "与其羡慕别人，不如努力做自己能做的事。"
+  }
+ },
+ {
+  "id": "w0786",
+  "lesson": 9,
+  "no": 786,
+  "word": "あきらめる",
+  "reading": "あきらめる",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "từ bỏ, bỏ cuộc",
+   "en": "to give up",
+   "zh": "放弃，死心"
+  },
+  "example": {
+   "ja": "けがのため、彼は大会への出場をあきらめた。",
+   "blank": "けがのため、彼は大会への出場を＿＿。",
+   "vi": "Vì bị thương nên anh ấy đã từ bỏ việc tham gia giải đấu.",
+   "en": "Because of an injury, he gave up on competing in the tournament.",
+   "zh": "因为受伤，他放弃了参加比赛。"
+  }
+ },
+ {
+  "id": "w0787",
+  "lesson": 9,
+  "no": 787,
+  "word": "あきれる",
+  "reading": "あきれる",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "sửng sốt, chán ngán (vì quá đáng)",
+   "en": "to be appalled, to be dumbfounded",
+   "zh": "吃惊，惊讶；（因过分而）无语"
+  },
+  "example": {
+   "ja": "何度注意しても遅刻する彼には、もうあきれてしまった。",
+   "blank": "何度注意しても遅刻する彼には、もう＿＿しまった。",
+   "vi": "Nhắc bao nhiêu lần anh ta vẫn đi muộn, tôi thật hết nói nổi.",
+   "en": "He's late no matter how many times I warn him; I'm just fed up.",
+   "zh": "提醒了多少次他还迟到，我已经无语了。"
+  }
+ },
+ {
+  "id": "w0788",
+  "lesson": 9,
+  "no": 788,
+  "word": "恐れる",
+  "reading": "おそれる",
+  "hanViet": "KHỦNG",
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "sợ, e sợ; lo ngại",
+   "en": "to fear, to be afraid of",
+   "zh": "害怕，畏惧；担心"
+  },
+  "example": {
+   "ja": "失敗を恐れていては、新しいことに挑戦できない。",
+   "blank": "失敗を＿＿いては、新しいことに挑戦できない。",
+   "vi": "Nếu cứ sợ thất bại thì không thể thử thách điều mới.",
+   "en": "If you're afraid of failure, you can't take on new challenges.",
+   "zh": "如果害怕失败，就无法挑战新事物。"
+  }
+ },
+ {
+  "id": "w0789",
+  "lesson": 9,
+  "no": 789,
+  "word": "恨む",
+  "reading": "うらむ",
+  "hanViet": "HẬN",
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "oán hận, căm ghét",
+   "en": "to resent, to hold a grudge",
+   "zh": "怨恨，憎恨"
+  },
+  "example": {
+   "ja": "彼は自分を裏切った友人を、今でも恨んでいる。",
+   "blank": "彼は自分を裏切った友人を、今でも＿＿いる。",
+   "vi": "Đến giờ anh ấy vẫn oán hận người bạn đã phản bội mình.",
+   "en": "He still resents the friend who betrayed him.",
+   "zh": "他至今仍怨恨那个背叛自己的朋友。"
+  }
+ },
+ {
+  "id": "w0790",
+  "lesson": 9,
+  "no": 790,
+  "word": "慰める",
+  "reading": "なぐさめる",
+  "hanViet": "ÚY",
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "an ủi, vỗ về",
+   "en": "to comfort, to console",
+   "zh": "安慰"
+  },
+  "example": {
+   "ja": "試合に負けて泣いている後輩を、みんなで慰めた。",
+   "blank": "試合に負けて泣いている後輩を、みんなで＿＿。",
+   "vi": "Mọi người cùng an ủi đàn em đang khóc vì thua trận.",
+   "en": "Everyone comforted the junior who was crying after losing the match.",
+   "zh": "大家一起安慰了因输掉比赛而哭泣的后辈。"
+  }
+ }
+]

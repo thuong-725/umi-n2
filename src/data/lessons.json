@@ -3,7 +3,7 @@
   "id": 1,
   "title": "Con người, sinh hoạt, thủ tục",
   "range": [
-   11,
+   1,
    79
   ],
   "defaultDone": true,
@@ -15,6 +15,116 @@
   "range": [
    80,
    160
+  ],
+  "defaultDone": false,
+  "kind": "vocab"
+ },
+ {
+  "id": 3,
+  "title": "Trạng thái, hành động, cảm xúc",
+  "range": [
+   161,
+   251
+  ],
+  "defaultDone": false,
+  "kind": "vocab"
+ },
+ {
+  "id": 4,
+  "title": "Tính chất, tinh thần, xã hội",
+  "range": [
+   252,
+   342
+  ],
+  "defaultDone": false,
+  "kind": "vocab"
+ },
+ {
+  "id": 5,
+  "title": "Xã hội & động từ ghép (〜上がる・〜出す・〜込む)",
+  "range": [
+   343,
+   433
+  ],
+  "defaultDone": false,
+  "kind": "vocab"
+ },
+ {
+  "id": 6,
+  "title": "Thể thao, giải trí, giao tiếp",
+  "range": [
+   434,
+   524
+  ],
+  "defaultDone": false,
+  "kind": "vocab"
+ },
+ {
+  "id": 7,
+  "title": "Thời gian, từ nối, công việc",
+  "range": [
+   525,
+   615
+  ],
+  "defaultDone": false,
+  "kind": "vocab"
+ },
+ {
+  "id": 8,
+  "title": "Đánh giá, biến đổi, hành động",
+  "range": [
+   616,
+   706
+  ],
+  "defaultDone": false,
+  "kind": "vocab"
+ },
+ {
+  "id": 9,
+  "title": "Trạng thái, cảm xúc, thái độ",
+  "range": [
+   707,
+   790
+  ],
+  "defaultDone": false,
+  "kind": "vocab"
+ },
+ {
+  "id": 10,
+  "title": "Kinh doanh, tính cách, tính chất",
+  "range": [
+   791,
+   890
+  ],
+  "defaultDone": false,
+  "kind": "vocab"
+ },
+ {
+  "id": 11,
+  "title": "Con người, tư duy, xã hội",
+  "range": [
+   891,
+   980
+  ],
+  "defaultDone": false,
+  "kind": "vocab"
+ },
+ {
+  "id": 12,
+  "title": "Động từ: thao tác, quan hệ, giao tiếp",
+  "range": [
+   981,
+   1070
+  ],
+  "defaultDone": false,
+  "kind": "vocab"
+ },
+ {
+  "id": 13,
+  "title": "Phó từ: cách thức, mức độ, thời gian",
+  "range": [
+   1071,
+   1162
   ],
   "defaultDone": false,
   "kind": "vocab"

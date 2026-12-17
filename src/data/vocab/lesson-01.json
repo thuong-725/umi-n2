@@ -1,5 +1,225 @@
 [
  {
+  "id": "w0001",
+  "lesson": 1,
+  "no": 1,
+  "word": "人生",
+  "reading": "じんせい",
+  "hanViet": "NHÂN SINH",
+  "pos": "danh từ",
+  "group": "con-nguoi",
+  "meaning": {
+   "vi": "cuộc đời, đời người",
+   "en": "life (one's lifetime)",
+   "zh": "人生"
+  },
+  "example": {
+   "ja": "一度きりの人生だから、やりたいことに挑戦したい。",
+   "blank": "一度きりの＿＿だから、やりたいことに挑戦したい。",
+   "vi": "Vì cuộc đời chỉ có một lần nên tôi muốn thử thách những điều mình muốn làm.",
+   "en": "Since you only live once, I want to try the things I want to do.",
+   "zh": "人生只有一次，所以我想挑战自己想做的事。"
+  }
+ },
+ {
+  "id": "w0002",
+  "lesson": 1,
+  "no": 2,
+  "word": "人間",
+  "reading": "にんげん",
+  "hanViet": "NHÂN GIAN",
+  "pos": "danh từ",
+  "group": "con-nguoi",
+  "meaning": {
+   "vi": "con người, loài người; nhân cách",
+   "en": "human being; person (character)",
+   "zh": "人类；人；人品"
+  },
+  "example": {
+   "ja": "失敗しない人間なんて、この世にいないよ。",
+   "blank": "失敗しない＿＿なんて、この世にいないよ。",
+   "vi": "Trên đời này không có con người nào không bao giờ thất bại đâu.",
+   "en": "There's no human being in this world who never fails.",
+   "zh": "这世上没有不失败的人。"
+  }
+ },
+ {
+  "id": "w0003",
+  "lesson": 1,
+  "no": 3,
+  "word": "人",
+  "reading": "ひと",
+  "hanViet": "NHÂN",
+  "pos": "danh từ",
+  "group": "con-nguoi",
+  "meaning": {
+   "vi": "người; người khác",
+   "en": "person; other people",
+   "zh": "人；别人"
+  },
+  "example": {
+   "ja": "駅前はいつも人が多くて歩きにくい。",
+   "blank": "駅前はいつも＿＿が多くて歩きにくい。",
+   "vi": "Trước nhà ga lúc nào cũng đông người nên khó đi lại.",
+   "en": "The area in front of the station is always crowded with people and hard to walk through.",
+   "zh": "车站前总是人很多，很难走。"
+  }
+ },
+ {
+  "id": "w0004",
+  "lesson": 1,
+  "no": 4,
+  "word": "祖先",
+  "reading": "そせん",
+  "hanViet": "TỔ TIÊN",
+  "pos": "danh từ",
+  "group": "gia-dinh",
+  "meaning": {
+   "vi": "tổ tiên",
+   "en": "ancestor",
+   "zh": "祖先"
+  },
+  "example": {
+   "ja": "お盆には、祖先の霊を迎えて供養する習慣がある。",
+   "blank": "お盆には、＿＿の霊を迎えて供養する習慣がある。",
+   "vi": "Vào dịp lễ Obon có tập quán đón linh hồn tổ tiên về và cúng viếng.",
+   "en": "During Obon, there is a custom of welcoming and honoring the spirits of one's ancestors.",
+   "zh": "盂兰盆节有迎接并供奉祖先之灵的习俗。"
+  }
+ },
+ {
+  "id": "w0005",
+  "lesson": 1,
+  "no": 5,
+  "word": "親戚",
+  "reading": "しんせき",
+  "hanViet": "THÂN THÍCH",
+  "pos": "danh từ",
+  "group": "gia-dinh",
+  "meaning": {
+   "vi": "họ hàng, bà con",
+   "en": "relative(s)",
+   "zh": "亲戚"
+  },
+  "example": {
+   "ja": "正月には親戚が集まって、にぎやかに食事をする。",
+   "blank": "正月には＿＿が集まって、にぎやかに食事をする。",
+   "vi": "Vào dịp Tết, họ hàng tụ tập lại và ăn uống rộn ràng.",
+   "en": "At New Year, relatives gather and have a lively meal together.",
+   "zh": "正月时亲戚们聚在一起热热闹闹地吃饭。"
+  }
+ },
+ {
+  "id": "w0006",
+  "lesson": 1,
+  "no": 6,
+  "word": "夫婦",
+  "reading": "ふうふ",
+  "hanViet": "PHU PHỤ",
+  "pos": "danh từ",
+  "group": "gia-dinh",
+  "meaning": {
+   "vi": "vợ chồng",
+   "en": "married couple; husband and wife",
+   "zh": "夫妇"
+  },
+  "example": {
+   "ja": "隣の夫婦はいつも仲良く散歩している。",
+   "blank": "隣の＿＿はいつも仲良く散歩している。",
+   "vi": "Cặp vợ chồng nhà bên lúc nào cũng đi dạo cùng nhau rất hòa thuận.",
+   "en": "The couple next door always take walks together happily.",
+   "zh": "隔壁的夫妇总是和和睦睦地一起散步。"
+  }
+ },
+ {
+  "id": "w0007",
+  "lesson": 1,
+  "no": 7,
+  "word": "長男",
+  "reading": "ちょうなん",
+  "hanViet": "TRƯỞNG NAM",
+  "pos": "danh từ",
+  "group": "gia-dinh",
+  "meaning": {
+   "vi": "con trai cả",
+   "en": "eldest son",
+   "zh": "长子"
+  },
+  "example": {
+   "ja": "彼は三人兄弟の長男で、弟たちの面倒をよく見ている。",
+   "blank": "彼は三人兄弟の＿＿で、弟たちの面倒をよく見ている。",
+   "vi": "Anh ấy là con trai cả trong ba anh em và thường chăm sóc các em.",
+   "en": "He is the eldest of three brothers and takes good care of his younger brothers.",
+   "zh": "他是三兄弟中的长子，经常照顾弟弟们。"
+  }
+ },
+ {
+  "id": "w0008",
+  "lesson": 1,
+  "no": 8,
+  "word": "主人",
+  "reading": "しゅじん",
+  "hanViet": "CHỦ NHÂN",
+  "pos": "danh từ",
+  "group": "gia-dinh",
+  "meaning": {
+   "vi": "chồng (tôi); chủ nhà, chủ tiệm",
+   "en": "(my) husband; master; shop owner",
+   "zh": "（我的）丈夫；主人；店主"
+  },
+  "example": {
+   "ja": "主人は今出かけておりますが、夕方には戻ります。",
+   "blank": "＿＿は今出かけておりますが、夕方には戻ります。",
+   "vi": "Chồng tôi hiện đang ra ngoài nhưng chiều tối sẽ về.",
+   "en": "My husband is out right now, but he'll be back in the evening.",
+   "zh": "我丈夫现在出去了，傍晚会回来。"
+  }
+ },
+ {
+  "id": "w0009",
+  "lesson": 1,
+  "no": 9,
+  "word": "双子",
+  "reading": "ふたご",
+  "hanViet": "SONG TỬ",
+  "pos": "danh từ",
+  "group": "gia-dinh",
+  "meaning": {
+   "vi": "cặp song sinh",
+   "en": "twins",
+   "zh": "双胞胎"
+  },
+  "example": {
+   "ja": "あの二人は双子なので、顔がそっくりだ。",
+   "blank": "あの二人は＿＿なので、顔がそっくりだ。",
+   "vi": "Hai người đó là song sinh nên mặt giống hệt nhau.",
+   "en": "Those two are twins, so their faces look exactly alike.",
+   "zh": "那两个人是双胞胎，所以长得一模一样。"
+  }
+ },
+ {
+  "id": "w0010",
+  "lesson": 1,
+  "no": 10,
+  "word": "迷子",
+  "reading": "まいご",
+  "hanViet": "MÊ TỬ",
+  "pos": "danh từ",
+  "group": "con-nguoi",
+  "meaning": {
+   "vi": "trẻ bị lạc, người bị lạc",
+   "en": "lost child; getting lost",
+   "zh": "迷路的孩子；走失"
+  },
+  "example": {
+   "ja": "遊園地で子どもが迷子になり、放送で呼び出してもらった。",
+   "blank": "遊園地で子どもが＿＿になり、放送で呼び出してもらった。",
+   "vi": "Đứa trẻ bị lạc ở công viên giải trí nên tôi đã nhờ phát loa gọi.",
+   "en": "My child got lost at the amusement park, so I had them make an announcement.",
+   "zh": "孩子在游乐园走丢了，我请工作人员广播寻人。"
+  }
+ },
+ {
   "id": "w0011",
   "lesson": 1,
   "no": 11,

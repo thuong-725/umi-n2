@@ -1,0 +1,2004 @@
+[
+ {
+  "id": "w0525",
+  "lesson": 7,
+  "no": 525,
+  "word": "一段と",
+  "reading": "いちだんと",
+  "hanViet": "NHẤT ĐOẠN",
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "hơn hẳn, rõ rệt hơn",
+   "en": "noticeably more, all the more",
+   "zh": "更加，格外"
+  },
+  "example": {
+   "ja": "雪が降り始めて、寒さが一段と厳しくなった。",
+   "blank": "雪が降り始めて、寒さが＿＿厳しくなった。",
+   "vi": "Tuyết bắt đầu rơi, cái lạnh càng trở nên khắc nghiệt hơn hẳn.",
+   "en": "Snow began to fall and the cold became noticeably harsher.",
+   "zh": "开始下雪后，寒冷更加严酷了。"
+  }
+ },
+ {
+  "id": "w0526",
+  "lesson": 7,
+  "no": 526,
+  "word": "より",
+  "reading": "より",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "hơn (nữa)",
+   "en": "more, further",
+   "zh": "更，更加"
+  },
+  "example": {
+   "ja": "お客様により快適に過ごしていただけるよう、部屋を改装しました。",
+   "blank": "お客様に＿＿快適に過ごしていただけるよう、部屋を改装しました。",
+   "vi": "Chúng tôi đã sửa sang phòng để quý khách có thể nghỉ ngơi thoải mái hơn.",
+   "en": "We renovated the rooms so that guests can stay more comfortably.",
+   "zh": "为了让客人住得更舒适，我们重新装修了房间。"
+  }
+ },
+ {
+  "id": "w0527",
+  "lesson": 7,
+  "no": 527,
+  "word": "結局",
+  "reading": "けっきょく",
+  "hanViet": "KẾT CỤC",
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "rốt cuộc, cuối cùng",
+   "en": "in the end, after all",
+   "zh": "结果，最终"
+  },
+  "example": {
+   "ja": "何時間も悩んだが、結局何も買わずに店を出た。",
+   "blank": "何時間も悩んだが、＿＿何も買わずに店を出た。",
+   "vi": "Phân vân mấy tiếng đồng hồ, rốt cuộc tôi rời cửa hàng mà không mua gì.",
+   "en": "I agonized for hours, but in the end left the store without buying anything.",
+   "zh": "犹豫了好几个小时，结果什么也没买就离开了商店。"
+  }
+ },
+ {
+  "id": "w0528",
+  "lesson": 7,
+  "no": 528,
+  "word": "ようやく",
+  "reading": "ようやく",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "cuối cùng thì, mãi mới",
+   "en": "finally, at last",
+   "zh": "终于，好不容易"
+  },
+  "example": {
+   "ja": "3時間並んで、ようやく店に入ることができた。",
+   "blank": "3時間並んで、＿＿店に入ることができた。",
+   "vi": "Xếp hàng 3 tiếng, cuối cùng tôi mới vào được quán.",
+   "en": "After queuing for three hours, I was finally able to get into the shop.",
+   "zh": "排了三个小时队，终于进到了店里。"
+  }
+ },
+ {
+  "id": "w0529",
+  "lesson": 7,
+  "no": 529,
+  "word": "再び",
+  "reading": "ふたたび",
+  "hanViet": "TÁI",
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "lại, lần nữa",
+   "en": "again, once more",
+   "zh": "再次，又"
+  },
+  "example": {
+   "ja": "10年後、二人は同じ駅で再び出会った。",
+   "blank": "10年後、二人は同じ駅で＿＿出会った。",
+   "vi": "10 năm sau, hai người lại gặp nhau ở cùng nhà ga.",
+   "en": "Ten years later, the two met again at the same station.",
+   "zh": "十年后，两人在同一个车站再次相遇。"
+  }
+ },
+ {
+  "id": "w0530",
+  "lesson": 7,
+  "no": 530,
+  "word": "たちまち",
+  "reading": "たちまち",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "ngay lập tức, trong chốc lát",
+   "en": "instantly, in no time",
+   "zh": "立刻，转眼间"
+  },
+  "example": {
+   "ja": "新しいゲームは発売されるとたちまち売り切れた。",
+   "blank": "新しいゲームは発売されると＿＿売り切れた。",
+   "vi": "Trò chơi mới vừa phát hành đã bán hết ngay lập tức.",
+   "en": "The new game sold out instantly as soon as it was released.",
+   "zh": "新游戏一上市转眼间就卖光了。"
+  }
+ },
+ {
+  "id": "w0531",
+  "lesson": 7,
+  "no": 531,
+  "word": "今度",
+  "reading": "こんど",
+  "hanViet": "KIM ĐỘ",
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "lần này; lần tới",
+   "en": "this time; next time",
+   "zh": "这次；下次"
+  },
+  "example": {
+   "ja": "今度の日曜日、一緒に映画を見に行かない？",
+   "blank": "＿＿の日曜日、一緒に映画を見に行かない？",
+   "vi": "Chủ nhật tới đi xem phim cùng nhau không?",
+   "en": "Want to go see a movie together this coming Sunday?",
+   "zh": "这个星期天一起去看电影吗？"
+  }
+ },
+ {
+  "id": "w0532",
+  "lesson": 7,
+  "no": 532,
+  "word": "今後",
+  "reading": "こんご",
+  "hanViet": "KIM HẬU",
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "từ nay về sau",
+   "en": "from now on, in the future",
+   "zh": "今后，以后"
+  },
+  "example": {
+   "ja": "今後このようなミスがないよう、十分注意いたします。",
+   "blank": "＿＿このようなミスがないよう、十分注意いたします。",
+   "vi": "Từ nay về sau chúng tôi sẽ hết sức chú ý để không xảy ra sai sót như thế này.",
+   "en": "We will take great care so that such mistakes do not happen from now on.",
+   "zh": "今后我们会十分注意，避免再出现这样的错误。"
+  }
+ },
+ {
+  "id": "w0533",
+  "lesson": 7,
+  "no": 533,
+  "word": "後に",
+  "reading": "のちに",
+  "hanViet": "HẬU",
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "về sau, sau này",
+   "en": "later, afterwards",
+   "zh": "后来，以后"
+  },
+  "example": {
+   "ja": "その少年は、後に世界的な科学者となった。",
+   "blank": "その少年は、＿＿世界的な科学者となった。",
+   "vi": "Cậu bé ấy về sau đã trở thành nhà khoa học nổi tiếng thế giới.",
+   "en": "That boy later became a world-renowned scientist.",
+   "zh": "那个少年后来成为了世界著名的科学家。"
+  }
+ },
+ {
+  "id": "w0534",
+  "lesson": 7,
+  "no": 534,
+  "word": "まもなく",
+  "reading": "まもなく",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "sắp, chẳng mấy chốc",
+   "en": "soon, shortly",
+   "zh": "马上，不久"
+  },
+  "example": {
+   "ja": "まもなく2番線に電車がまいります。",
+   "blank": "＿＿2番線に電車がまいります。",
+   "vi": "Tàu sắp vào sân ga số 2.",
+   "en": "A train will shortly arrive at platform 2.",
+   "zh": "列车即将进入2号站台。"
+  }
+ },
+ {
+  "id": "w0535",
+  "lesson": 7,
+  "no": 535,
+  "word": "そのうち",
+  "reading": "そのうち",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "một ngày nào đó gần đây, rồi sẽ",
+   "en": "sometime soon, before long",
+   "zh": "过几天，不久"
+  },
+  "example": {
+   "ja": "今は忙しいけど、そのうち時間ができたら遊びに行くよ。",
+   "blank": "今は忙しいけど、＿＿時間ができたら遊びに行くよ。",
+   "vi": "Giờ thì bận nhưng ít hôm nữa rảnh tôi sẽ đến chơi.",
+   "en": "I'm busy now, but I'll come visit sometime when I have time.",
+   "zh": "现在虽然忙，过些日子有空了就去玩。"
+  }
+ },
+ {
+  "id": "w0536",
+  "lesson": 7,
+  "no": 536,
+  "word": "やがて",
+  "reading": "やがて",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "chẳng bao lâu sau, rồi thì",
+   "en": "before long, eventually",
+   "zh": "不久，终将"
+  },
+  "example": {
+   "ja": "雨はやがて雪に変わり、町は真っ白になった。",
+   "blank": "雨は＿＿雪に変わり、町は真っ白になった。",
+   "vi": "Mưa chẳng bao lâu chuyển thành tuyết, thị trấn phủ trắng xóa.",
+   "en": "Before long the rain turned to snow and the town became pure white.",
+   "zh": "雨不久就变成了雪，小镇一片雪白。"
+  }
+ },
+ {
+  "id": "w0537",
+  "lesson": 7,
+  "no": 537,
+  "word": "いずれ",
+  "reading": "いずれ",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "sớm muộn gì, một lúc nào đó",
+   "en": "sooner or later, someday",
+   "zh": "迟早，早晚"
+  },
+  "example": {
+   "ja": "隠していても、いずれ本当のことは分かってしまう。",
+   "blank": "隠していても、＿＿本当のことは分かってしまう。",
+   "vi": "Dù có giấu thì sớm muộn gì sự thật cũng lộ ra.",
+   "en": "Even if you hide it, the truth will come out sooner or later.",
+   "zh": "即使隐瞒，真相迟早也会被发现。"
+  }
+ },
+ {
+  "id": "w0538",
+  "lesson": 7,
+  "no": 538,
+  "word": "先ほど",
+  "reading": "さきほど",
+  "hanViet": "TIÊN",
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "lúc nãy, vừa rồi (lịch sự)",
+   "en": "a little while ago",
+   "zh": "刚才"
+  },
+  "example": {
+   "ja": "先ほどお電話した山田ですが、課長はお戻りでしょうか。",
+   "blank": "＿＿お電話した山田ですが、課長はお戻りでしょうか。",
+   "vi": "Tôi là Yamada, người vừa gọi điện lúc nãy, trưởng phòng đã về chưa ạ?",
+   "en": "This is Yamada, who called a little while ago. Has the section chief returned?",
+   "zh": "我是刚才打过电话的山田，科长回来了吗？"
+  }
+ },
+ {
+  "id": "w0539",
+  "lesson": 7,
+  "no": 539,
+  "word": "とっくに",
+  "reading": "とっくに",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "từ lâu rồi",
+   "en": "long ago, already",
+   "zh": "早就"
+  },
+  "example": {
+   "ja": "急いで駅に着いたが、最終電車はとっくに出てしまっていた。",
+   "blank": "急いで駅に着いたが、最終電車は＿＿出てしまっていた。",
+   "vi": "Tôi vội vã đến ga nhưng chuyến tàu cuối đã chạy từ lâu rồi.",
+   "en": "I hurried to the station, but the last train had long since left.",
+   "zh": "我急忙赶到车站，但末班车早就开走了。"
+  }
+ },
+ {
+  "id": "w0540",
+  "lesson": 7,
+  "no": 540,
+  "word": "すでに",
+  "reading": "すでに",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "đã, rồi",
+   "en": "already",
+   "zh": "已经"
+  },
+  "example": {
+   "ja": "会場に着いたときには、会議はすでに始まっていた。",
+   "blank": "会場に着いたときには、会議は＿＿始まっていた。",
+   "vi": "Khi tôi đến hội trường thì cuộc họp đã bắt đầu rồi.",
+   "en": "By the time I arrived at the venue, the meeting had already started.",
+   "zh": "我到会场时，会议已经开始了。"
+  }
+ },
+ {
+  "id": "w0541",
+  "lesson": 7,
+  "no": 541,
+  "word": "事前に",
+  "reading": "じぜんに",
+  "hanViet": "SỰ TIỀN",
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "trước, sẵn từ trước",
+   "en": "in advance, beforehand",
+   "zh": "事先"
+  },
+  "example": {
+   "ja": "見学を希望する方は、事前に電話で予約してください。",
+   "blank": "見学を希望する方は、＿＿電話で予約してください。",
+   "vi": "Ai muốn tham quan xin vui lòng đặt chỗ trước qua điện thoại.",
+   "en": "Those wishing to visit should make a reservation by phone in advance.",
+   "zh": "希望参观的人请事先电话预约。"
+  }
+ },
+ {
+  "id": "w0542",
+  "lesson": 7,
+  "no": 542,
+  "word": "当日",
+  "reading": "とうじつ",
+  "hanViet": "ĐƯƠNG NHẬT",
+  "pos": "danh từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "ngày hôm đó (ngày diễn ra)",
+   "en": "the day (of an event)",
+   "zh": "当天"
+  },
+  "example": {
+   "ja": "チケットは当日、会場の窓口でも買えます。",
+   "blank": "チケットは＿＿、会場の窓口でも買えます。",
+   "vi": "Vé cũng có thể mua tại quầy ở hội trường vào ngày diễn ra.",
+   "en": "Tickets can also be bought at the venue window on the day.",
+   "zh": "门票当天在会场窗口也可以买。"
+  }
+ },
+ {
+  "id": "w0543",
+  "lesson": 7,
+  "no": 543,
+  "word": "当時",
+  "reading": "とうじ",
+  "hanViet": "ĐƯƠNG THỜI",
+  "pos": "danh từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "thời đó, hồi đó",
+   "en": "at that time, in those days",
+   "zh": "当时"
+  },
+  "example": {
+   "ja": "この写真を見ると、大学生だった当時のことを思い出す。",
+   "blank": "この写真を見ると、大学生だった＿＿のことを思い出す。",
+   "vi": "Nhìn bức ảnh này tôi nhớ lại hồi còn là sinh viên.",
+   "en": "Looking at this photo reminds me of the days when I was a university student.",
+   "zh": "看到这张照片，就想起了当时上大学的事。"
+  }
+ },
+ {
+  "id": "w0544",
+  "lesson": 7,
+  "no": 544,
+  "word": "一時",
+  "reading": "いちじ",
+  "hanViet": "NHẤT THỜI",
+  "pos": "danh từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "tạm thời, nhất thời; có lúc",
+   "en": "temporarily; for a time; once",
+   "zh": "一时，暂时；曾经"
+  },
+  "example": {
+   "ja": "台風の影響で、電車が一時運転を見合わせた。",
+   "blank": "台風の影響で、電車が＿＿運転を見合わせた。",
+   "vi": "Do ảnh hưởng của bão, tàu điện đã tạm thời ngừng chạy.",
+   "en": "Due to the typhoon, trains temporarily suspended service.",
+   "zh": "受台风影响，电车一度暂停运行。"
+  }
+ },
+ {
+  "id": "w0545",
+  "lesson": 7,
+  "no": 545,
+  "word": "至急",
+  "reading": "しきゅう",
+  "hanViet": "CHÍ CẤP",
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "khẩn cấp, gấp",
+   "en": "urgent, immediately",
+   "zh": "火速，紧急"
+  },
+  "example": {
+   "ja": "資料が足りないので、至急コピーしてきてください。",
+   "blank": "資料が足りないので、＿＿コピーしてきてください。",
+   "vi": "Tài liệu bị thiếu, hãy đi photo gấp giúp tôi.",
+   "en": "We're short of materials, so please go make copies right away.",
+   "zh": "资料不够，请马上去复印。"
+  }
+ },
+ {
+  "id": "w0546",
+  "lesson": 7,
+  "no": 546,
+  "word": "直ちに",
+  "reading": "ただちに",
+  "hanViet": "TRỰC",
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "ngay lập tức",
+   "en": "immediately, at once",
+   "zh": "立即，马上"
+  },
+  "example": {
+   "ja": "火災報知器が鳴ったら、直ちに建物の外へ避難してください。",
+   "blank": "火災報知器が鳴ったら、＿＿建物の外へ避難してください。",
+   "vi": "Khi chuông báo cháy kêu, hãy lập tức sơ tán ra ngoài tòa nhà.",
+   "en": "When the fire alarm sounds, evacuate the building immediately.",
+   "zh": "火灾警报响起时，请立即撤离到建筑物外。"
+  }
+ },
+ {
+  "id": "w0547",
+  "lesson": 7,
+  "no": 547,
+  "word": "早速",
+  "reading": "さっそく",
+  "hanViet": "TẢO TỐC",
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "ngay, liền (bắt tay làm ngay)",
+   "en": "right away, promptly",
+   "zh": "立刻，马上"
+  },
+  "example": {
+   "ja": "新しい料理の本を買ったので、早速今夜作ってみた。",
+   "blank": "新しい料理の本を買ったので、＿＿今夜作ってみた。",
+   "vi": "Vì mới mua sách nấu ăn nên tối nay tôi làm thử luôn.",
+   "en": "I bought a new cookbook, so I tried making a dish from it right away tonight.",
+   "zh": "买了新菜谱，今晚就马上试做了。"
+  }
+ },
+ {
+  "id": "w0548",
+  "lesson": 7,
+  "no": 548,
+  "word": "いきなり",
+  "reading": "いきなり",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "đột ngột, bất thình lình",
+   "en": "suddenly, abruptly",
+   "zh": "突然，冷不防"
+  },
+  "example": {
+   "ja": "知らない人にいきなり名前を呼ばれて、びっくりした。",
+   "blank": "知らない人に＿＿名前を呼ばれて、びっくりした。",
+   "vi": "Bất thình lình bị người lạ gọi tên, tôi giật cả mình.",
+   "en": "I was startled when a stranger suddenly called my name.",
+   "zh": "突然被陌生人叫了名字，吓了一跳。"
+  }
+ },
+ {
+  "id": "w0549",
+  "lesson": 7,
+  "no": 549,
+  "word": "常に",
+  "reading": "つねに",
+  "hanViet": "THƯỜNG",
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "luôn luôn",
+   "en": "always, constantly",
+   "zh": "经常，总是"
+  },
+  "example": {
+   "ja": "彼女は常に笑顔を忘れない人だ。",
+   "blank": "彼女は＿＿笑顔を忘れない人だ。",
+   "vi": "Cô ấy là người lúc nào cũng nở nụ cười.",
+   "en": "She is someone who always keeps a smile.",
+   "zh": "她是一个总是面带笑容的人。"
+  }
+ },
+ {
+  "id": "w0550",
+  "lesson": 7,
+  "no": 550,
+  "word": "絶えず",
+  "reading": "たえず",
+  "hanViet": "TUYỆT",
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "không ngừng, liên tục",
+   "en": "constantly, incessantly",
+   "zh": "不断，不停"
+  },
+  "example": {
+   "ja": "この川は絶えず流れていて、冬でも凍らない。",
+   "blank": "この川は＿＿流れていて、冬でも凍らない。",
+   "vi": "Con sông này chảy không ngừng nên mùa đông cũng không đóng băng.",
+   "en": "This river flows constantly and doesn't freeze even in winter.",
+   "zh": "这条河不断地流淌，冬天也不结冰。"
+  }
+ },
+ {
+  "id": "w0551",
+  "lesson": 7,
+  "no": 551,
+  "word": "しばしば",
+  "reading": "しばしば",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "thường xuyên, hay",
+   "en": "often, frequently",
+   "zh": "屡次，常常"
+  },
+  "example": {
+   "ja": "この交差点では、しばしば事故が起きている。",
+   "blank": "この交差点では、＿＿事故が起きている。",
+   "vi": "Ở ngã tư này thường xuyên xảy ra tai nạn.",
+   "en": "Accidents often happen at this intersection.",
+   "zh": "这个十字路口经常发生事故。"
+  }
+ },
+ {
+  "id": "w0552",
+  "lesson": 7,
+  "no": 552,
+  "word": "たびたび",
+  "reading": "たびたび",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "nhiều lần, hay",
+   "en": "repeatedly, many times",
+   "zh": "屡次，再三"
+  },
+  "example": {
+   "ja": "隣の家の犬がたびたび庭に入ってきて困る。",
+   "blank": "隣の家の犬が＿＿庭に入ってきて困る。",
+   "vi": "Con chó nhà hàng xóm hay chạy vào vườn nhà tôi, thật phiền.",
+   "en": "The neighbor's dog keeps coming into our yard, which is a nuisance.",
+   "zh": "邻居家的狗屡次跑进我家院子，真烦。"
+  }
+ },
+ {
+  "id": "w0553",
+  "lesson": 7,
+  "no": 553,
+  "word": "しょっちゅう",
+  "reading": "しょっちゅう",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "suốt, lúc nào cũng",
+   "en": "all the time, constantly",
+   "zh": "经常，老是"
+  },
+  "example": {
+   "ja": "弟はしょっちゅう携帯をなくしている。",
+   "blank": "弟は＿＿携帯をなくしている。",
+   "vi": "Em trai tôi suốt ngày làm mất điện thoại.",
+   "en": "My little brother loses his phone all the time.",
+   "zh": "弟弟老是丢手机。"
+  }
+ },
+ {
+  "id": "w0554",
+  "lesson": 7,
+  "no": 554,
+  "word": "たまに",
+  "reading": "たまに",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "thỉnh thoảng",
+   "en": "occasionally, once in a while",
+   "zh": "偶尔"
+  },
+  "example": {
+   "ja": "普段は自炊しているが、たまに外食もする。",
+   "blank": "普段は自炊しているが、＿＿外食もする。",
+   "vi": "Bình thường tôi tự nấu ăn nhưng thỉnh thoảng cũng ăn ngoài.",
+   "en": "I usually cook for myself, but once in a while I eat out.",
+   "zh": "平时自己做饭，偶尔也在外面吃。"
+  }
+ },
+ {
+  "id": "w0555",
+  "lesson": 7,
+  "no": 555,
+  "word": "めったに",
+  "reading": "めったに",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "hiếm khi (đi với phủ định)",
+   "en": "rarely, seldom",
+   "zh": "很少，难得"
+  },
+  "example": {
+   "ja": "この地方では、雪はめったに降らない。",
+   "blank": "この地方では、雪は＿＿降らない。",
+   "vi": "Ở vùng này hiếm khi có tuyết rơi.",
+   "en": "It rarely snows in this region.",
+   "zh": "这个地区很少下雪。"
+  }
+ },
+ {
+  "id": "w0556",
+  "lesson": 7,
+  "no": 556,
+  "word": "にこにこ",
+  "reading": "にこにこ",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "tu-tuong-thanh",
+  "meaning": {
+   "vi": "tươi cười, cười tủm tỉm",
+   "en": "smiling, beaming",
+   "zh": "笑眯眯"
+  },
+  "example": {
+   "ja": "祖母はいつもにこにこしていて、怒った顔を見たことがない。",
+   "blank": "祖母はいつも＿＿していて、怒った顔を見たことがない。",
+   "vi": "Bà tôi lúc nào cũng tươi cười, tôi chưa từng thấy bà giận.",
+   "en": "My grandmother is always smiling; I've never seen her angry.",
+   "zh": "奶奶总是笑眯眯的，从没见过她生气。"
+  }
+ },
+ {
+  "id": "w0557",
+  "lesson": 7,
+  "no": 557,
+  "word": "にやにや",
+  "reading": "にやにや",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "tu-tuong-thanh",
+  "meaning": {
+   "vi": "cười nhếch mép, cười khẩy",
+   "en": "grinning, smirking",
+   "zh": "嘻嘻地笑，冷笑"
+  },
+  "example": {
+   "ja": "彼は携帯を見ながら一人でにやにやしていて、ちょっと気持ちが悪い。",
+   "blank": "彼は携帯を見ながら一人で＿＿していて、ちょっと気持ちが悪い。",
+   "vi": "Anh ta vừa nhìn điện thoại vừa cười nhếch mép một mình, hơi ghê.",
+   "en": "He's grinning to himself while looking at his phone, which is a bit creepy.",
+   "zh": "他一边看手机一边一个人嘻嘻地笑，有点让人不舒服。"
+  }
+ },
+ {
+  "id": "w0558",
+  "lesson": 7,
+  "no": 558,
+  "word": "どきどき",
+  "reading": "どきどき",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "tu-tuong-thanh",
+  "meaning": {
+   "vi": "hồi hộp, tim đập thình thịch",
+   "en": "heart pounding, nervous",
+   "zh": "心怦怦跳，紧张"
+  },
+  "example": {
+   "ja": "合格発表の前は、胸がどきどきして眠れなかった。",
+   "blank": "合格発表の前は、胸が＿＿して眠れなかった。",
+   "vi": "Trước khi công bố kết quả thi, tim tôi đập thình thịch không ngủ được.",
+   "en": "Before the exam results were announced, my heart was pounding and I couldn't sleep.",
+   "zh": "发表合格名单之前，我心怦怦直跳，睡不着觉。"
+  }
+ },
+ {
+  "id": "w0559",
+  "lesson": 7,
+  "no": 559,
+  "word": "はらはら",
+  "reading": "はらはら",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "tu-tuong-thanh",
+  "meaning": {
+   "vi": "thấp thỏm, lo lắng (khi nhìn)",
+   "en": "on edge, anxiously (watching)",
+   "zh": "捏一把汗，担心"
+  },
+  "example": {
+   "ja": "子どもが高い木に登るのを、はらはらしながら見ていた。",
+   "blank": "子どもが高い木に登るのを、＿＿しながら見ていた。",
+   "vi": "Tôi thấp thỏm lo lắng nhìn đứa trẻ trèo lên cây cao.",
+   "en": "I watched anxiously as the child climbed the tall tree.",
+   "zh": "我提心吊胆地看着孩子爬高树。"
+  }
+ },
+ {
+  "id": "w0560",
+  "lesson": 7,
+  "no": 560,
+  "word": "かんかん",
+  "reading": "かんかん",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "tu-tuong-thanh",
+  "meaning": {
+   "vi": "giận sôi máu; (nắng) gay gắt",
+   "en": "furious; (sun) blazing",
+   "zh": "大发雷霆；（太阳）火辣辣"
+  },
+  "example": {
+   "ja": "約束を破ったので、父はかんかんに怒っている。",
+   "blank": "約束を破ったので、父は＿＿に怒っている。",
+   "vi": "Vì tôi thất hứa nên bố giận sôi máu.",
+   "en": "Because I broke my promise, my father is furious.",
+   "zh": "因为我失约了，父亲大发雷霆。"
+  }
+ },
+ {
+  "id": "w0561",
+  "lesson": 7,
+  "no": 561,
+  "word": "びしょびしょ",
+  "reading": "びしょびしょ",
+  "hanViet": null,
+  "pos": "tính từ な",
+  "group": "tu-tuong-thanh",
+  "meaning": {
+   "vi": "ướt sũng",
+   "en": "soaking wet",
+   "zh": "湿透"
+  },
+  "example": {
+   "ja": "傘を忘れて、駅から家まで歩いたら服がびしょびしょになった。",
+   "blank": "傘を忘れて、駅から家まで歩いたら服が＿＿になった。",
+   "vi": "Quên ô nên đi bộ từ ga về nhà, quần áo ướt sũng hết.",
+   "en": "I forgot my umbrella and walked home from the station, so my clothes got soaking wet.",
+   "zh": "忘了带伞，从车站走回家，衣服全湿透了。"
+  }
+ },
+ {
+  "id": "w0562",
+  "lesson": 7,
+  "no": 562,
+  "word": "うろうろ",
+  "reading": "うろうろ",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "tu-tuong-thanh",
+  "meaning": {
+   "vi": "lảng vảng, đi tới đi lui",
+   "en": "wandering around, loitering",
+   "zh": "转来转去，徘徊"
+  },
+  "example": {
+   "ja": "道に迷って、駅の周りを30分もうろうろしてしまった。",
+   "blank": "道に迷って、駅の周りを30分も＿＿してしまった。",
+   "vi": "Bị lạc đường, tôi đi lòng vòng quanh ga tới 30 phút.",
+   "en": "I got lost and wandered around the station for a whole 30 minutes.",
+   "zh": "迷了路，在车站附近转悠了30分钟。"
+  }
+ },
+ {
+  "id": "w0563",
+  "lesson": 7,
+  "no": 563,
+  "word": "のろのろ",
+  "reading": "のろのろ",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "tu-tuong-thanh",
+  "meaning": {
+   "vi": "chậm chạp, lề mề",
+   "en": "slowly, sluggishly",
+   "zh": "慢吞吞"
+  },
+  "example": {
+   "ja": "渋滞で、車はのろのろとしか進まなかった。",
+   "blank": "渋滞で、車は＿＿としか進まなかった。",
+   "vi": "Do kẹt xe, ô tô chỉ nhích từng chút chậm chạp.",
+   "en": "Because of the traffic jam, the cars only crawled along slowly.",
+   "zh": "由于堵车，车子只能慢吞吞地前进。"
+  }
+ },
+ {
+  "id": "w0564",
+  "lesson": 7,
+  "no": 564,
+  "word": "ふらふら",
+  "reading": "ふらふら",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "tu-tuong-thanh",
+  "meaning": {
+   "vi": "loạng choạng, chóng mặt",
+   "en": "unsteadily, dizzy",
+   "zh": "摇摇晃晃，头晕"
+  },
+  "example": {
+   "ja": "熱があって、立ち上がると頭がふらふらする。",
+   "blank": "熱があって、立ち上がると頭が＿＿する。",
+   "vi": "Tôi bị sốt, đứng dậy là đầu óc quay cuồng.",
+   "en": "I have a fever, and I feel dizzy when I stand up.",
+   "zh": "发烧了，一站起来就头晕。"
+  }
+ },
+ {
+  "id": "w0565",
+  "lesson": 7,
+  "no": 565,
+  "word": "ぶらぶら",
+  "reading": "ぶらぶら",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "tu-tuong-thanh",
+  "meaning": {
+   "vi": "đi dạo lang thang; lông bông",
+   "en": "strolling, idling about",
+   "zh": "闲逛，无所事事"
+  },
+  "example": {
+   "ja": "休みの日は、特に目的もなく町をぶらぶらするのが好きだ。",
+   "blank": "休みの日は、特に目的もなく町を＿＿するのが好きだ。",
+   "vi": "Ngày nghỉ tôi thích đi lang thang quanh phố mà không có mục đích gì.",
+   "en": "On my days off, I like to stroll around town without any particular purpose.",
+   "zh": "休息日我喜欢漫无目的地在街上闲逛。"
+  }
+ },
+ {
+  "id": "w0566",
+  "lesson": 7,
+  "no": 566,
+  "word": "したがって",
+  "reading": "したがって",
+  "hanViet": null,
+  "pos": "liên từ",
+  "group": "lien-ket",
+  "meaning": {
+   "vi": "do đó, vì vậy",
+   "en": "therefore, consequently",
+   "zh": "因此，所以"
+  },
+  "example": {
+   "ja": "この地域は雨が少ない。したがって、水不足になりやすい。",
+   "blank": "この地域は雨が少ない。＿＿、水不足になりやすい。",
+   "vi": "Khu vực này ít mưa. Do đó dễ bị thiếu nước.",
+   "en": "This region gets little rain. Therefore, it is prone to water shortages.",
+   "zh": "这个地区雨水少，因此容易缺水。"
+  }
+ },
+ {
+  "id": "w0567",
+  "lesson": 7,
+  "no": 567,
+  "word": "だが",
+  "reading": "だが",
+  "hanViet": null,
+  "pos": "liên từ",
+  "group": "lien-ket",
+  "meaning": {
+   "vi": "nhưng, tuy nhiên",
+   "en": "but, however",
+   "zh": "但是，可是"
+  },
+  "example": {
+   "ja": "計画は完璧に見えた。だが、一つ大きな問題があった。",
+   "blank": "計画は完璧に見えた。＿＿、一つ大きな問題があった。",
+   "vi": "Kế hoạch trông có vẻ hoàn hảo. Nhưng có một vấn đề lớn.",
+   "en": "The plan looked perfect. But there was one big problem.",
+   "zh": "计划看起来很完美。但是，有一个大问题。"
+  }
+ },
+ {
+  "id": "w0568",
+  "lesson": 7,
+  "no": 568,
+  "word": "ところが",
+  "reading": "ところが",
+  "hanViet": null,
+  "pos": "liên từ",
+  "group": "lien-ket",
+  "meaning": {
+   "vi": "thế nhưng, vậy mà (trái mong đợi)",
+   "en": "however, but unexpectedly",
+   "zh": "可是，然而（出乎意料）"
+  },
+  "example": {
+   "ja": "晴れると思って洗濯物を外に干した。ところが、昼から急に雨が降り出した。",
+   "blank": "晴れると思って洗濯物を外に干した。＿＿、昼から急に雨が降り出した。",
+   "vi": "Nghĩ trời sẽ nắng nên tôi phơi đồ ngoài trời. Vậy mà từ trưa trời bỗng đổ mưa.",
+   "en": "I hung the laundry outside thinking it would be sunny. However, it suddenly started raining at noon.",
+   "zh": "我以为会放晴就把衣服晾在外面，可是中午突然下起雨来。"
+  }
+ },
+ {
+  "id": "w0569",
+  "lesson": 7,
+  "no": 569,
+  "word": "しかも",
+  "reading": "しかも",
+  "hanViet": null,
+  "pos": "liên từ",
+  "group": "lien-ket",
+  "meaning": {
+   "vi": "hơn nữa, lại còn",
+   "en": "moreover, besides",
+   "zh": "而且，并且"
+  },
+  "example": {
+   "ja": "この店の料理はおいしい。しかも、値段が安い。",
+   "blank": "この店の料理はおいしい。＿＿、値段が安い。",
+   "vi": "Món ăn ở quán này ngon. Hơn nữa giá lại rẻ.",
+   "en": "The food at this restaurant is delicious. What's more, it's cheap.",
+   "zh": "这家店的菜很好吃，而且价格便宜。"
+  }
+ },
+ {
+  "id": "w0570",
+  "lesson": 7,
+  "no": 570,
+  "word": "すると",
+  "reading": "すると",
+  "hanViet": null,
+  "pos": "liên từ",
+  "group": "lien-ket",
+  "meaning": {
+   "vi": "thế là, rồi thì",
+   "en": "then, thereupon",
+   "zh": "于是，这样一来"
+  },
+  "example": {
+   "ja": "ボタンを押した。すると、ドアが静かに開いた。",
+   "blank": "ボタンを押した。＿＿、ドアが静かに開いた。",
+   "vi": "Tôi bấm nút. Thế là cánh cửa lặng lẽ mở ra.",
+   "en": "I pressed the button. Thereupon, the door quietly opened.",
+   "zh": "我按了按钮，于是门静静地打开了。"
+  }
+ },
+ {
+  "id": "w0571",
+  "lesson": 7,
+  "no": 571,
+  "word": "なぜなら",
+  "reading": "なぜなら",
+  "hanViet": null,
+  "pos": "liên từ",
+  "group": "lien-ket",
+  "meaning": {
+   "vi": "bởi vì",
+   "en": "because",
+   "zh": "因为"
+  },
+  "example": {
+   "ja": "今日は早く帰ります。なぜなら、子どもが熱を出しているからです。",
+   "blank": "今日は早く帰ります。＿＿、子どもが熱を出しているからです。",
+   "vi": "Hôm nay tôi về sớm. Bởi vì con tôi đang bị sốt.",
+   "en": "I'm going home early today. That's because my child has a fever.",
+   "zh": "我今天早点回去，因为孩子发烧了。"
+  }
+ },
+ {
+  "id": "w0572",
+  "lesson": 7,
+  "no": 572,
+  "word": "だって",
+  "reading": "だって",
+  "hanViet": null,
+  "pos": "liên từ",
+  "group": "lien-ket",
+  "meaning": {
+   "vi": "nhưng mà, tại vì (văn nói)",
+   "en": "but, because (colloquial)",
+   "zh": "可是，因为（口语）"
+  },
+  "example": {
+   "ja": "「どうして宿題をしなかったの？」「だって、時間がなかったんだもん。」",
+   "blank": "「どうして宿題をしなかったの？」「＿＿、時間がなかったんだもん。」",
+   "vi": "\"Sao con không làm bài tập?\" \"Tại vì con không có thời gian mà.\"",
+   "en": "\"Why didn't you do your homework?\" \"But I didn't have time!\"",
+   "zh": "“为什么没写作业？”“因为没时间嘛。”"
+  }
+ },
+ {
+  "id": "w0573",
+  "lesson": 7,
+  "no": 573,
+  "word": "要するに",
+  "reading": "ようするに",
+  "hanViet": "YẾU",
+  "pos": "liên từ",
+  "group": "lien-ket",
+  "meaning": {
+   "vi": "tóm lại, nói tóm lại",
+   "en": "in short, in a word",
+   "zh": "总之，简而言之"
+  },
+  "example": {
+   "ja": "いろいろ説明していたが、要するに彼はやりたくないのだ。",
+   "blank": "いろいろ説明していたが、＿＿彼はやりたくないのだ。",
+   "vi": "Anh ấy giải thích đủ điều nhưng tóm lại là không muốn làm.",
+   "en": "He explained a lot of things, but in short, he just doesn't want to do it.",
+   "zh": "他解释了一大堆，总之就是不想做。"
+  }
+ },
+ {
+  "id": "w0574",
+  "lesson": 7,
+  "no": 574,
+  "word": "すなわち",
+  "reading": "すなわち",
+  "hanViet": null,
+  "pos": "liên từ",
+  "group": "lien-ket",
+  "meaning": {
+   "vi": "tức là, nghĩa là",
+   "en": "that is, namely",
+   "zh": "即，也就是"
+  },
+  "example": {
+   "ja": "母の兄、すなわち私の伯父は医者をしている。",
+   "blank": "母の兄、＿＿私の伯父は医者をしている。",
+   "vi": "Anh của mẹ tôi, tức là bác tôi, làm bác sĩ.",
+   "en": "My mother's older brother, that is, my uncle, is a doctor.",
+   "zh": "我母亲的哥哥，也就是我的舅舅，是一名医生。"
+  }
+ },
+ {
+  "id": "w0575",
+  "lesson": 7,
+  "no": 575,
+  "word": "あるいは",
+  "reading": "あるいは",
+  "hanViet": null,
+  "pos": "liên từ",
+  "group": "lien-ket",
+  "meaning": {
+   "vi": "hoặc, hay là",
+   "en": "or, either",
+   "zh": "或者，或是"
+  },
+  "example": {
+   "ja": "申込書は郵送、あるいはメールで送ってください。",
+   "blank": "申込書は郵送、＿＿メールで送ってください。",
+   "vi": "Hãy gửi đơn đăng ký qua bưu điện hoặc qua email.",
+   "en": "Please send the application form by mail or by e-mail.",
+   "zh": "申请书请邮寄或者通过邮件发送。"
+  }
+ },
+ {
+  "id": "w0576",
+  "lesson": 7,
+  "no": 576,
+  "word": "さて",
+  "reading": "さて",
+  "hanViet": null,
+  "pos": "liên từ",
+  "group": "lien-ket",
+  "meaning": {
+   "vi": "nào, thế thì (chuyển chủ đề)",
+   "en": "well, now (changing topic)",
+   "zh": "那么，且说"
+  },
+  "example": {
+   "ja": "準備はできましたね。さて、そろそろ出発しましょうか。",
+   "blank": "準備はできましたね。＿＿、そろそろ出発しましょうか。",
+   "vi": "Chuẩn bị xong rồi nhỉ. Nào, ta xuất phát thôi chứ.",
+   "en": "Everything's ready. Well then, shall we get going?",
+   "zh": "准备好了吧。那么，我们差不多该出发了。"
+  }
+ },
+ {
+  "id": "w0577",
+  "lesson": 7,
+  "no": 577,
+  "word": "では",
+  "reading": "では",
+  "hanViet": null,
+  "pos": "liên từ",
+  "group": "lien-ket",
+  "meaning": {
+   "vi": "vậy thì, thế thì",
+   "en": "well then, in that case",
+   "zh": "那么"
+  },
+  "example": {
+   "ja": "全員そろいましたね。では、会議を始めます。",
+   "blank": "全員そろいましたね。＿＿、会議を始めます。",
+   "vi": "Mọi người đã đủ cả rồi. Vậy thì chúng ta bắt đầu họp.",
+   "en": "Everyone is here. Well then, let's start the meeting.",
+   "zh": "大家都到齐了。那么，会议开始。"
+  }
+ },
+ {
+  "id": "w0578",
+  "lesson": 7,
+  "no": 578,
+  "word": "ところで",
+  "reading": "ところで",
+  "hanViet": null,
+  "pos": "liên từ",
+  "group": "lien-ket",
+  "meaning": {
+   "vi": "nhân tiện, à này",
+   "en": "by the way",
+   "zh": "顺便问一下，话说"
+  },
+  "example": {
+   "ja": "旅行、楽しかったよ。ところで、来週の飲み会には来る？",
+   "blank": "旅行、楽しかったよ。＿＿、来週の飲み会には来る？",
+   "vi": "Chuyến du lịch vui lắm. À này, tuần sau cậu có đến buổi nhậu không?",
+   "en": "The trip was fun. By the way, are you coming to the drinking party next week?",
+   "zh": "旅行很开心。话说，下周的聚会你来吗？"
+  }
+ },
+ {
+  "id": "w0579",
+  "lesson": 7,
+  "no": 579,
+  "word": "そう言えば",
+  "reading": "そういえば",
+  "hanViet": "NGÔN",
+  "pos": "liên từ",
+  "group": "lien-ket",
+  "meaning": {
+   "vi": "nhắc mới nhớ",
+   "en": "speaking of which, come to think of it",
+   "zh": "说起来，这么说来"
+  },
+  "example": {
+   "ja": "「今日は寒いね。」「そう言えば、天気予報で雪が降るって言ってたよ。」",
+   "blank": "「今日は寒いね。」「＿＿、天気予報で雪が降るって言ってたよ。」",
+   "vi": "\"Hôm nay lạnh nhỉ.\" \"Nhắc mới nhớ, dự báo thời tiết nói sẽ có tuyết đấy.\"",
+   "en": "\"It's cold today.\" \"Come to think of it, the forecast said it would snow.\"",
+   "zh": "“今天好冷啊。”“说起来，天气预报说会下雪呢。”"
+  }
+ },
+ {
+  "id": "w0580",
+  "lesson": 7,
+  "no": 580,
+  "word": "ただ",
+  "reading": "ただ",
+  "hanViet": null,
+  "pos": "liên từ",
+  "group": "lien-ket",
+  "meaning": {
+   "vi": "chỉ có điều, có điều là",
+   "en": "however, only",
+   "zh": "只是，不过"
+  },
+  "example": {
+   "ja": "この部屋は広くて明るい。ただ、駅から少し遠いのが欠点だ。",
+   "blank": "この部屋は広くて明るい。＿＿、駅から少し遠いのが欠点だ。",
+   "vi": "Căn phòng này rộng và sáng. Chỉ có điều hơi xa ga.",
+   "en": "This room is spacious and bright. The only drawback is that it's a bit far from the station.",
+   "zh": "这个房间又宽敞又明亮，只是离车站有点远。"
+  }
+ },
+ {
+  "id": "w0581",
+  "lesson": 7,
+  "no": 581,
+  "word": "食料",
+  "reading": "しょくりょう",
+  "hanViet": "THỰC LIỆU",
+  "pos": "danh từ",
+  "group": "tu-nhien",
+  "meaning": {
+   "vi": "lương thực, thực phẩm",
+   "en": "food, foodstuffs",
+   "zh": "食物，粮食"
+  },
+  "example": {
+   "ja": "災害に備えて、3日分の食料を用意しておこう。",
+   "blank": "災害に備えて、3日分の＿＿を用意しておこう。",
+   "vi": "Hãy chuẩn bị sẵn lương thực cho 3 ngày để phòng thiên tai.",
+   "en": "Let's prepare three days' worth of food in case of disaster.",
+   "zh": "为防备灾害，准备好三天的食物吧。"
+  }
+ },
+ {
+  "id": "w0582",
+  "lesson": 7,
+  "no": 582,
+  "word": "粒",
+  "reading": "つぶ",
+  "hanViet": "LẠP",
+  "pos": "danh từ",
+  "group": "tu-nhien",
+  "meaning": {
+   "vi": "hạt, viên",
+   "en": "grain, drop, particle",
+   "zh": "粒，颗粒"
+  },
+  "example": {
+   "ja": "茶碗にご飯の粒が残らないように、きれいに食べなさい。",
+   "blank": "茶碗にご飯の＿＿が残らないように、きれいに食べなさい。",
+   "vi": "Hãy ăn cho sạch, đừng để sót hạt cơm nào trong bát.",
+   "en": "Eat neatly so that no grains of rice are left in the bowl.",
+   "zh": "好好吃干净，别在碗里剩下饭粒。"
+  }
+ },
+ {
+  "id": "w0583",
+  "lesson": 7,
+  "no": 583,
+  "word": "くず",
+  "reading": "くず",
+  "hanViet": null,
+  "pos": "danh từ",
+  "group": "tu-nhien",
+  "meaning": {
+   "vi": "vụn, rác vụn",
+   "en": "scraps, waste, crumbs",
+   "zh": "碎屑，废物"
+  },
+  "example": {
+   "ja": "パンを切ったら、テーブルにくずがたくさん落ちた。",
+   "blank": "パンを切ったら、テーブルに＿＿がたくさん落ちた。",
+   "vi": "Cắt bánh mì xong thì vụn rơi đầy bàn.",
+   "en": "When I cut the bread, lots of crumbs fell on the table.",
+   "zh": "切完面包，桌上掉了很多碎屑。"
+  }
+ },
+ {
+  "id": "w0584",
+  "lesson": 7,
+  "no": 584,
+  "word": "栽培",
+  "reading": "さいばい",
+  "hanViet": "TÀI BỒI",
+  "pos": "danh từ・する",
+  "group": "tu-nhien",
+  "meaning": {
+   "vi": "trồng trọt, trồng",
+   "en": "cultivation, growing",
+   "zh": "栽培，种植"
+  },
+  "example": {
+   "ja": "この農家では、農薬を使わずにトマトを栽培している。",
+   "blank": "この農家では、農薬を使わずにトマトを＿＿している。",
+   "vi": "Nhà nông này trồng cà chua mà không dùng thuốc trừ sâu.",
+   "en": "This farm grows tomatoes without using pesticides.",
+   "zh": "这家农户不使用农药种植番茄。"
+  }
+ },
+ {
+  "id": "w0585",
+  "lesson": 7,
+  "no": 585,
+  "word": "収穫",
+  "reading": "しゅうかく",
+  "hanViet": "THU HOẠCH",
+  "pos": "danh từ・する",
+  "group": "tu-nhien",
+  "meaning": {
+   "vi": "thu hoạch",
+   "en": "harvest",
+   "zh": "收获，收成"
+  },
+  "example": {
+   "ja": "今年は天候に恵まれて、米の収穫が多かった。",
+   "blank": "今年は天候に恵まれて、米の＿＿が多かった。",
+   "vi": "Năm nay thời tiết thuận lợi nên thu hoạch lúa được nhiều.",
+   "en": "The weather was favorable this year, so the rice harvest was large.",
+   "zh": "今年天公作美，大米收成很好。"
+  }
+ },
+ {
+  "id": "w0586",
+  "lesson": 7,
+  "no": 586,
+  "word": "産地",
+  "reading": "さんち",
+  "hanViet": "SẢN ĐỊA",
+  "pos": "danh từ",
+  "group": "tu-nhien",
+  "meaning": {
+   "vi": "nơi sản xuất, vùng sản xuất",
+   "en": "producing area, place of origin",
+   "zh": "产地"
+  },
+  "example": {
+   "ja": "スーパーでは、野菜の産地を確認してから買うようにしている。",
+   "blank": "スーパーでは、野菜の＿＿を確認してから買うようにしている。",
+   "vi": "Ở siêu thị, tôi luôn kiểm tra nơi sản xuất của rau rồi mới mua.",
+   "en": "At the supermarket, I make a point of checking where vegetables are from before buying.",
+   "zh": "在超市我总是先确认蔬菜的产地再买。"
+  }
+ },
+ {
+  "id": "w0587",
+  "lesson": 7,
+  "no": 587,
+  "word": "土地",
+  "reading": "とち",
+  "hanViet": "THỔ ĐỊA",
+  "pos": "danh từ",
+  "group": "tu-nhien",
+  "meaning": {
+   "vi": "đất đai; vùng đất",
+   "en": "land, soil; locality",
+   "zh": "土地；当地"
+  },
+  "example": {
+   "ja": "祖父は田舎に広い土地を持っていて、畑をしている。",
+   "blank": "祖父は田舎に広い＿＿を持っていて、畑をしている。",
+   "vi": "Ông tôi có mảnh đất rộng ở quê và làm ruộng ở đó.",
+   "en": "My grandfather owns a large plot of land in the countryside and farms it.",
+   "zh": "祖父在乡下有一大片土地，种着田。"
+  }
+ },
+ {
+  "id": "w0588",
+  "lesson": 7,
+  "no": 588,
+  "word": "倉庫",
+  "reading": "そうこ",
+  "hanViet": "THƯƠNG KHỐ",
+  "pos": "danh từ",
+  "group": "co-so-vat-chat",
+  "meaning": {
+   "vi": "nhà kho",
+   "en": "warehouse, storehouse",
+   "zh": "仓库"
+  },
+  "example": {
+   "ja": "使わなくなった家具は、しばらく倉庫に保管しておく。",
+   "blank": "使わなくなった家具は、しばらく＿＿に保管しておく。",
+   "vi": "Đồ nội thất không dùng nữa thì tạm cất trong nhà kho.",
+   "en": "Furniture we no longer use will be kept in the warehouse for a while.",
+   "zh": "不再使用的家具暂时存放在仓库里。"
+  }
+ },
+ {
+  "id": "w0589",
+  "lesson": 7,
+  "no": 589,
+  "word": "所有",
+  "reading": "しょゆう",
+  "hanViet": "SỞ HỮU",
+  "pos": "danh từ・する",
+  "group": "co-so-vat-chat",
+  "meaning": {
+   "vi": "sở hữu",
+   "en": "ownership, possession",
+   "zh": "所有，拥有"
+  },
+  "example": {
+   "ja": "このビルは、ある大手企業が所有している。",
+   "blank": "このビルは、ある大手企業が＿＿している。",
+   "vi": "Tòa nhà này thuộc sở hữu của một doanh nghiệp lớn.",
+   "en": "This building is owned by a major corporation.",
+   "zh": "这栋大楼归一家大企业所有。"
+  }
+ },
+ {
+  "id": "w0590",
+  "lesson": 7,
+  "no": 590,
+  "word": "収集",
+  "reading": "しゅうしゅう",
+  "hanViet": "THU TẬP",
+  "pos": "danh từ・する",
+  "group": "co-so-vat-chat",
+  "meaning": {
+   "vi": "sưu tầm, thu thập",
+   "en": "collection, gathering",
+   "zh": "收集"
+  },
+  "example": {
+   "ja": "兄の趣味は古い切手の収集だ。",
+   "blank": "兄の趣味は古い切手の＿＿だ。",
+   "vi": "Sở thích của anh tôi là sưu tầm tem cũ.",
+   "en": "My brother's hobby is collecting old stamps.",
+   "zh": "哥哥的爱好是收集旧邮票。"
+  }
+ },
+ {
+  "id": "w0591",
+  "lesson": 7,
+  "no": 591,
+  "word": "滞在",
+  "reading": "たいざい",
+  "hanViet": "TRỆ TẠI",
+  "pos": "danh từ・する",
+  "group": "di-chuyen",
+  "meaning": {
+   "vi": "lưu trú, ở lại",
+   "en": "stay, sojourn",
+   "zh": "逗留，停留"
+  },
+  "example": {
+   "ja": "出張でパリに一週間滞在することになった。",
+   "blank": "出張でパリに一週間＿＿することになった。",
+   "vi": "Tôi sẽ lưu trú ở Paris một tuần vì đi công tác.",
+   "en": "I'll be staying in Paris for a week on a business trip.",
+   "zh": "因出差要在巴黎逗留一周。"
+  }
+ },
+ {
+  "id": "w0592",
+  "lesson": 7,
+  "no": 592,
+  "word": "便",
+  "reading": "べん",
+  "hanViet": "TIỆN",
+  "pos": "danh từ",
+  "group": "di-chuyen",
+  "meaning": {
+   "vi": "sự tiện lợi (giao thông)",
+   "en": "convenience (of transport)",
+   "zh": "便利，方便"
+  },
+  "example": {
+   "ja": "この辺りは駅に近くて交通の便がいい。",
+   "blank": "この辺りは駅に近くて交通の＿＿がいい。",
+   "vi": "Khu này gần ga nên giao thông thuận tiện.",
+   "en": "This area is close to the station, so transport access is good.",
+   "zh": "这一带离车站近，交通很方便。"
+  }
+ },
+ {
+  "id": "w0593",
+  "lesson": 7,
+  "no": 593,
+  "word": "便",
+  "reading": "びん",
+  "hanViet": "TIỆN",
+  "pos": "danh từ",
+  "group": "di-chuyen",
+  "meaning": {
+   "vi": "chuyến (bay, tàu); thư, bưu phẩm",
+   "en": "flight; mail, delivery",
+   "zh": "航班，班次；邮件"
+  },
+  "example": {
+   "ja": "大阪行きの最終便に何とか間に合った。",
+   "blank": "大阪行きの最終＿＿に何とか間に合った。",
+   "vi": "Tôi đã kịp chuyến bay cuối cùng đi Osaka.",
+   "en": "I managed to make the last flight to Osaka.",
+   "zh": "总算赶上了飞往大阪的末班航班。"
+  }
+ },
+ {
+  "id": "w0594",
+  "lesson": 7,
+  "no": 594,
+  "word": "設備",
+  "reading": "せつび",
+  "hanViet": "THIẾT BỊ",
+  "pos": "danh từ",
+  "group": "co-so-vat-chat",
+  "meaning": {
+   "vi": "trang thiết bị, cơ sở vật chất",
+   "en": "equipment, facilities",
+   "zh": "设备"
+  },
+  "example": {
+   "ja": "このホテルは古いが、設備は新しくてきれいだ。",
+   "blank": "このホテルは古いが、＿＿は新しくてきれいだ。",
+   "vi": "Khách sạn này cũ nhưng trang thiết bị thì mới và sạch đẹp.",
+   "en": "This hotel is old, but its facilities are new and clean.",
+   "zh": "这家酒店虽然旧，但设备很新很干净。"
+  }
+ },
+ {
+  "id": "w0595",
+  "lesson": 7,
+  "no": 595,
+  "word": "設計",
+  "reading": "せっけい",
+  "hanViet": "THIẾT KẾ",
+  "pos": "danh từ・する",
+  "group": "co-so-vat-chat",
+  "meaning": {
+   "vi": "thiết kế",
+   "en": "design, plan",
+   "zh": "设计"
+  },
+  "example": {
+   "ja": "この家は、有名な建築家が設計したそうだ。",
+   "blank": "この家は、有名な建築家が＿＿したそうだ。",
+   "vi": "Nghe nói ngôi nhà này do một kiến trúc sư nổi tiếng thiết kế.",
+   "en": "I hear this house was designed by a famous architect.",
+   "zh": "听说这栋房子是一位著名建筑师设计的。"
+  }
+ },
+ {
+  "id": "w0596",
+  "lesson": 7,
+  "no": 596,
+  "word": "製作",
+  "reading": "せいさく",
+  "hanViet": "CHẾ TÁC",
+  "pos": "danh từ・する",
+  "group": "co-so-vat-chat",
+  "meaning": {
+   "vi": "chế tác, sản xuất (tác phẩm)",
+   "en": "production (of works)",
+   "zh": "制作"
+  },
+  "example": {
+   "ja": "この映画の製作には3年もかかったという。",
+   "blank": "この映画の＿＿には3年もかかったという。",
+   "vi": "Nghe nói việc sản xuất bộ phim này mất tới 3 năm.",
+   "en": "They say this film took three years to produce.",
+   "zh": "据说这部电影的制作花了整整三年。"
+  }
+ },
+ {
+  "id": "w0597",
+  "lesson": 7,
+  "no": 597,
+  "word": "製造",
+  "reading": "せいぞう",
+  "hanViet": "CHẾ TẠO",
+  "pos": "danh từ・する",
+  "group": "co-so-vat-chat",
+  "meaning": {
+   "vi": "chế tạo, sản xuất",
+   "en": "manufacture",
+   "zh": "制造"
+  },
+  "example": {
+   "ja": "この工場では、自動車の部品を製造している。",
+   "blank": "この工場では、自動車の部品を＿＿している。",
+   "vi": "Nhà máy này sản xuất linh kiện ô tô.",
+   "en": "This factory manufactures automobile parts.",
+   "zh": "这家工厂制造汽车零部件。"
+  }
+ },
+ {
+  "id": "w0598",
+  "lesson": 7,
+  "no": 598,
+  "word": "建築",
+  "reading": "けんちく",
+  "hanViet": "KIẾN TRÚC",
+  "pos": "danh từ・する",
+  "group": "co-so-vat-chat",
+  "meaning": {
+   "vi": "kiến trúc, xây dựng",
+   "en": "architecture, construction",
+   "zh": "建筑"
+  },
+  "example": {
+   "ja": "京都には古い木造の建築が多く残っている。",
+   "blank": "京都には古い木造の＿＿が多く残っている。",
+   "vi": "Ở Kyoto còn lại nhiều công trình kiến trúc bằng gỗ cổ.",
+   "en": "Many old wooden buildings remain in Kyoto.",
+   "zh": "京都保留着许多古老的木结构建筑。"
+  }
+ },
+ {
+  "id": "w0599",
+  "lesson": 7,
+  "no": 599,
+  "word": "人工",
+  "reading": "じんこう",
+  "hanViet": "NHÂN CÔNG",
+  "pos": "danh từ",
+  "group": "co-so-vat-chat",
+  "meaning": {
+   "vi": "nhân tạo",
+   "en": "artificial, man-made",
+   "zh": "人工"
+  },
+  "example": {
+   "ja": "この湖は自然のものではなく、人工の湖だ。",
+   "blank": "この湖は自然のものではなく、＿＿の湖だ。",
+   "vi": "Hồ này không phải tự nhiên mà là hồ nhân tạo.",
+   "en": "This lake isn't natural; it's an artificial lake.",
+   "zh": "这个湖不是天然的，而是人工湖。"
+  }
+ },
+ {
+  "id": "w0600",
+  "lesson": 7,
+  "no": 600,
+  "word": "圧力",
+  "reading": "あつりょく",
+  "hanViet": "ÁP LỰC",
+  "pos": "danh từ",
+  "group": "xa-hoi",
+  "meaning": {
+   "vi": "áp lực",
+   "en": "pressure",
+   "zh": "压力"
+  },
+  "example": {
+   "ja": "周りからの圧力に負けず、彼は自分の意見を通した。",
+   "blank": "周りからの＿＿に負けず、彼は自分の意見を通した。",
+   "vi": "Không chịu khuất phục trước áp lực xung quanh, anh ấy đã giữ vững ý kiến của mình.",
+   "en": "Without giving in to pressure from those around him, he stuck to his opinion.",
+   "zh": "他没有屈服于周围的压力，坚持了自己的意见。"
+  }
+ },
+ {
+  "id": "w0601",
+  "lesson": 7,
+  "no": 601,
+  "word": "刺激",
+  "reading": "しげき",
+  "hanViet": "THÍCH KÍCH",
+  "pos": "danh từ・する",
+  "group": "xa-hoi",
+  "meaning": {
+   "vi": "kích thích",
+   "en": "stimulus, stimulation",
+   "zh": "刺激"
+  },
+  "example": {
+   "ja": "留学生との交流は、私にとっていい刺激になった。",
+   "blank": "留学生との交流は、私にとっていい＿＿になった。",
+   "vi": "Giao lưu với du học sinh là một sự kích thích tốt đối với tôi.",
+   "en": "Interacting with international students was a good stimulus for me.",
+   "zh": "和留学生交流对我来说是很好的激励。"
+  }
+ },
+ {
+  "id": "w0602",
+  "lesson": 7,
+  "no": 602,
+  "word": "摩擦",
+  "reading": "まさつ",
+  "hanViet": "MA SÁT",
+  "pos": "danh từ・する",
+  "group": "xa-hoi",
+  "meaning": {
+   "vi": "ma sát; xích mích",
+   "en": "friction; discord",
+   "zh": "摩擦；不和"
+  },
+  "example": {
+   "ja": "考え方の違いから、二つの部署の間に摩擦が生じた。",
+   "blank": "考え方の違いから、二つの部署の間に＿＿が生じた。",
+   "vi": "Do khác biệt quan điểm mà nảy sinh xích mích giữa hai bộ phận.",
+   "en": "Differences in thinking caused friction between the two departments.",
+   "zh": "由于想法不同，两个部门之间产生了摩擦。"
+  }
+ },
+ {
+  "id": "w0603",
+  "lesson": 7,
+  "no": 603,
+  "word": "立場",
+  "reading": "たちば",
+  "hanViet": "LẬP TRÀNG",
+  "pos": "danh từ",
+  "group": "xa-hoi",
+  "meaning": {
+   "vi": "lập trường, vị trí, hoàn cảnh",
+   "en": "position, standpoint",
+   "zh": "立场"
+  },
+  "example": {
+   "ja": "相手の立場になって考えれば、怒る理由も分かるだろう。",
+   "blank": "相手の＿＿になって考えれば、怒る理由も分かるだろう。",
+   "vi": "Nếu đặt mình vào vị trí của người kia mà suy nghĩ thì sẽ hiểu lý do họ giận.",
+   "en": "If you think from the other person's position, you'll understand why they're angry.",
+   "zh": "站在对方的立场考虑，就能理解他生气的原因了吧。"
+  }
+ },
+ {
+  "id": "w0604",
+  "lesson": 7,
+  "no": 604,
+  "word": "役割",
+  "reading": "やくわり",
+  "hanViet": "DỊCH CÁT",
+  "pos": "danh từ",
+  "group": "cong-viec",
+  "meaning": {
+   "vi": "vai trò, nhiệm vụ",
+   "en": "role, part",
+   "zh": "作用，职责"
+  },
+  "example": {
+   "ja": "親としての役割を果たすのは簡単ではない。",
+   "blank": "親としての＿＿を果たすのは簡単ではない。",
+   "vi": "Làm tròn vai trò của người làm cha mẹ không hề đơn giản.",
+   "en": "Fulfilling one's role as a parent is not easy.",
+   "zh": "尽到作为父母的职责并不容易。"
+  }
+ },
+ {
+  "id": "w0605",
+  "lesson": 7,
+  "no": 605,
+  "word": "分担",
+  "reading": "ぶんたん",
+  "hanViet": "PHÂN ĐẢM",
+  "pos": "danh từ・する",
+  "group": "cong-viec",
+  "meaning": {
+   "vi": "phân công, chia nhau đảm nhận",
+   "en": "division of work, sharing",
+   "zh": "分担"
+  },
+  "example": {
+   "ja": "家事を夫婦で分担することにした。",
+   "blank": "家事を夫婦で＿＿することにした。",
+   "vi": "Hai vợ chồng quyết định chia nhau làm việc nhà.",
+   "en": "My husband and I decided to share the housework.",
+   "zh": "夫妻俩决定分担家务。"
+  }
+ },
+ {
+  "id": "w0606",
+  "lesson": 7,
+  "no": 606,
+  "word": "担当",
+  "reading": "たんとう",
+  "hanViet": "ĐẢM ĐƯƠNG",
+  "pos": "danh từ・する",
+  "group": "cong-viec",
+  "meaning": {
+   "vi": "phụ trách, đảm nhiệm",
+   "en": "being in charge",
+   "zh": "负责，担任"
+  },
+  "example": {
+   "ja": "この件については、私が担当しております。",
+   "blank": "この件については、私が＿＿しております。",
+   "vi": "Về vụ việc này, tôi là người phụ trách.",
+   "en": "I am the one in charge of this matter.",
+   "zh": "这件事由我负责。"
+  }
+ },
+ {
+  "id": "w0607",
+  "lesson": 7,
+  "no": 607,
+  "word": "交替",
+  "reading": "こうたい",
+  "hanViet": "GIAO THẾ",
+  "pos": "danh từ・する",
+  "group": "cong-viec",
+  "meaning": {
+   "vi": "thay ca, luân phiên",
+   "en": "shift change, taking turns",
+   "zh": "交替，轮换"
+  },
+  "example": {
+   "ja": "夜の運転は疲れるので、友人と交替しながら走った。",
+   "blank": "夜の運転は疲れるので、友人と＿＿しながら走った。",
+   "vi": "Lái xe ban đêm mệt nên tôi và bạn thay phiên nhau lái.",
+   "en": "Driving at night is tiring, so my friend and I took turns at the wheel.",
+   "zh": "夜间开车很累，所以我和朋友轮流开。"
+  }
+ },
+ {
+  "id": "w0608",
+  "lesson": 7,
+  "no": 608,
+  "word": "代理",
+  "reading": "だいり",
+  "hanViet": "ĐẠI LÝ",
+  "pos": "danh từ",
+  "group": "cong-viec",
+  "meaning": {
+   "vi": "người đại diện, thay mặt",
+   "en": "proxy, substitute",
+   "zh": "代理"
+  },
+  "example": {
+   "ja": "部長が出張中のため、課長が代理で会議に出席した。",
+   "blank": "部長が出張中のため、課長が＿＿で会議に出席した。",
+   "vi": "Vì trưởng ban đi công tác nên trưởng phòng đã thay mặt dự họp.",
+   "en": "Since the department head was on a business trip, the section chief attended the meeting as proxy.",
+   "zh": "由于部长出差，科长代理出席了会议。"
+  }
+ },
+ {
+  "id": "w0609",
+  "lesson": 7,
+  "no": 609,
+  "word": "審判",
+  "reading": "しんぱん",
+  "hanViet": "THẨM PHÁN",
+  "pos": "danh từ・する",
+  "group": "cong-viec",
+  "meaning": {
+   "vi": "trọng tài",
+   "en": "referee, umpire",
+   "zh": "裁判"
+  },
+  "example": {
+   "ja": "その試合では、審判の判定に選手たちが抗議した。",
+   "blank": "その試合では、＿＿の判定に選手たちが抗議した。",
+   "vi": "Trong trận đấu đó, các cầu thủ đã phản đối phán quyết của trọng tài.",
+   "en": "In that game, the players protested the referee's call.",
+   "zh": "在那场比赛中，选手们对裁判的判罚提出了抗议。"
+  }
+ },
+ {
+  "id": "w0610",
+  "lesson": 7,
+  "no": 610,
+  "word": "監督",
+  "reading": "かんとく",
+  "hanViet": "GIÁM ĐỐC",
+  "pos": "danh từ・する",
+  "group": "cong-viec",
+  "meaning": {
+   "vi": "huấn luyện viên trưởng; đạo diễn; giám sát",
+   "en": "manager (team); director; supervision",
+   "zh": "教练；导演；监督"
+  },
+  "example": {
+   "ja": "この映画の監督は、まだ20代の若い女性だ。",
+   "blank": "この映画の＿＿は、まだ20代の若い女性だ。",
+   "vi": "Đạo diễn bộ phim này là một phụ nữ trẻ mới ngoài 20.",
+   "en": "The director of this film is a young woman still in her twenties.",
+   "zh": "这部电影的导演是一位才二十多岁的年轻女性。"
+  }
+ },
+ {
+  "id": "w0611",
+  "lesson": 7,
+  "no": 611,
+  "word": "予測",
+  "reading": "よそく",
+  "hanViet": "DỰ TRẮC",
+  "pos": "danh từ・する",
+  "group": "cong-viec",
+  "meaning": {
+   "vi": "dự đoán",
+   "en": "prediction, forecast",
+   "zh": "预测"
+  },
+  "example": {
+   "ja": "専門家の予測では、来年は景気がよくなるそうだ。",
+   "blank": "専門家の＿＿では、来年は景気がよくなるそうだ。",
+   "vi": "Theo dự đoán của chuyên gia, năm sau kinh tế sẽ khởi sắc.",
+   "en": "According to experts' predictions, the economy will improve next year.",
+   "zh": "据专家预测，明年经济会好转。"
+  }
+ },
+ {
+  "id": "w0612",
+  "lesson": 7,
+  "no": 612,
+  "word": "予期",
+  "reading": "よき",
+  "hanViet": "DỰ KỲ",
+  "pos": "danh từ・する",
+  "group": "cong-viec",
+  "meaning": {
+   "vi": "lường trước, dự liệu",
+   "en": "expectation, anticipation",
+   "zh": "预期，预料"
+  },
+  "example": {
+   "ja": "予期しないトラブルが起きて、出発が遅れた。",
+   "blank": "＿＿しないトラブルが起きて、出発が遅れた。",
+   "vi": "Xảy ra sự cố không lường trước nên việc khởi hành bị chậm.",
+   "en": "An unexpected problem occurred and our departure was delayed.",
+   "zh": "发生了意料之外的故障，出发推迟了。"
+  }
+ },
+ {
+  "id": "w0613",
+  "lesson": 7,
+  "no": 613,
+  "word": "判断",
+  "reading": "はんだん",
+  "hanViet": "PHÁN ĐOÁN",
+  "pos": "danh từ・する",
+  "group": "cong-viec",
+  "meaning": {
+   "vi": "phán đoán, đánh giá",
+   "en": "judgment, decision",
+   "zh": "判断"
+  },
+  "example": {
+   "ja": "危ないと判断して、彼はすぐにブレーキを踏んだ。",
+   "blank": "危ないと＿＿して、彼はすぐにブレーキを踏んだ。",
+   "vi": "Đánh giá là nguy hiểm, anh ấy liền đạp phanh.",
+   "en": "Judging it dangerous, he immediately hit the brakes.",
+   "zh": "他判断有危险，立刻踩了刹车。"
+  }
+ },
+ {
+  "id": "w0614",
+  "lesson": 7,
+  "no": 614,
+  "word": "評価",
+  "reading": "ひょうか",
+  "hanViet": "BÌNH GIÁ",
+  "pos": "danh từ・する",
+  "group": "cong-viec",
+  "meaning": {
+   "vi": "đánh giá",
+   "en": "evaluation, appraisal",
+   "zh": "评价"
+  },
+  "example": {
+   "ja": "彼女の新しい小説は、海外でも高く評価されている。",
+   "blank": "彼女の新しい小説は、海外でも高く＿＿されている。",
+   "vi": "Cuốn tiểu thuyết mới của cô ấy được đánh giá cao cả ở nước ngoài.",
+   "en": "Her new novel is highly acclaimed abroad as well.",
+   "zh": "她的新小说在海外也获得了很高的评价。"
+  }
+ },
+ {
+  "id": "w0615",
+  "lesson": 7,
+  "no": 615,
+  "word": "指示",
+  "reading": "しじ",
+  "hanViet": "CHỈ THỊ",
+  "pos": "danh từ・する",
+  "group": "cong-viec",
+  "meaning": {
+   "vi": "chỉ thị, hướng dẫn",
+   "en": "instruction, direction",
+   "zh": "指示"
+  },
+  "example": {
+   "ja": "係員の指示に従って、落ち着いて避難してください。",
+   "blank": "係員の＿＿に従って、落ち着いて避難してください。",
+   "vi": "Hãy bình tĩnh sơ tán theo chỉ dẫn của nhân viên.",
+   "en": "Please follow the staff's instructions and evacuate calmly.",
+   "zh": "请按照工作人员的指示，冷静地撤离。"
+  }
+ }
+]

@@ -1,0 +1,2026 @@
+[
+ {
+  "id": "w1071",
+  "lesson": 13,
+  "no": 1071,
+  "word": "実る",
+  "reading": "みのる",
+  "hanViet": "THỰC",
+  "pos": "động từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "kết trái, chín; có kết quả",
+   "en": "to bear fruit; to pay off",
+   "zh": "结果；有成果"
+  },
+  "example": {
+   "ja": "長年の努力が実って、ついに医者になれた。",
+   "blank": "長年の努力が＿＿て、ついに医者になれた。",
+   "vi": "Nỗ lực nhiều năm đã đơm hoa kết trái, cuối cùng tôi đã trở thành bác sĩ.",
+   "en": "Years of effort paid off, and I finally became a doctor.",
+   "zh": "多年的努力有了回报，我终于成为了医生。"
+  }
+ },
+ {
+  "id": "w1072",
+  "lesson": 13,
+  "no": 1072,
+  "word": "暮れる",
+  "reading": "くれる",
+  "hanViet": "MỘ",
+  "pos": "động từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "(trời) tối, (năm) hết; chìm trong (đau buồn)",
+   "en": "to get dark; to come to an end",
+   "zh": "天黑；（年）终"
+  },
+  "example": {
+   "ja": "冬は日が暮れるのが早い。",
+   "blank": "冬は日が＿＿のが早い。",
+   "vi": "Mùa đông trời tối nhanh.",
+   "en": "In winter, it gets dark early.",
+   "zh": "冬天天黑得早。"
+  }
+ },
+ {
+  "id": "w1073",
+  "lesson": 13,
+  "no": 1073,
+  "word": "劣る",
+  "reading": "おとる",
+  "hanViet": "LIỆT",
+  "pos": "động từ",
+  "group": "so-sanh",
+  "meaning": {
+   "vi": "kém, thua kém",
+   "en": "to be inferior to",
+   "zh": "劣于；不如"
+  },
+  "example": {
+   "ja": "この安いカメラも、性能は高いものに劣らない。",
+   "blank": "この安いカメラも、性能は高いものに＿＿ない。",
+   "vi": "Chiếc máy ảnh rẻ này về tính năng cũng không thua kém loại đắt tiền.",
+   "en": "This cheap camera is no worse in performance than expensive ones.",
+   "zh": "这台便宜的相机性能也不比贵的差。"
+  }
+ },
+ {
+  "id": "w1074",
+  "lesson": 13,
+  "no": 1074,
+  "word": "異なる",
+  "reading": "ことなる",
+  "hanViet": "DỊ",
+  "pos": "động từ",
+  "group": "so-sanh",
+  "meaning": {
+   "vi": "khác, khác nhau",
+   "en": "to differ, to be different",
+   "zh": "不同"
+  },
+  "example": {
+   "ja": "国によって、食事のマナーは異なる。",
+   "blank": "国によって、食事のマナーは＿＿。",
+   "vi": "Phép tắc ăn uống khác nhau tùy theo mỗi nước.",
+   "en": "Table manners differ from country to country.",
+   "zh": "不同国家的用餐礼仪各不相同。"
+  }
+ },
+ {
+  "id": "w1075",
+  "lesson": 13,
+  "no": 1075,
+  "word": "乱れる",
+  "reading": "みだれる",
+  "hanViet": "LOẠN",
+  "pos": "động từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "rối loạn, rối",
+   "en": "to be disordered, to be disrupted",
+   "zh": "乱；紊乱"
+  },
+  "example": {
+   "ja": "強風で髪が乱れてしまった。",
+   "blank": "強風で髪が＿＿てしまった。",
+   "vi": "Gió mạnh làm tóc tôi rối tung.",
+   "en": "The strong wind messed up my hair.",
+   "zh": "强风把我的头发吹乱了。"
+  }
+ },
+ {
+  "id": "w1076",
+  "lesson": 13,
+  "no": 1076,
+  "word": "乱す",
+  "reading": "みだす",
+  "hanViet": "LOẠN",
+  "pos": "động từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "làm rối, làm loạn",
+   "en": "to disturb, to throw into disorder",
+   "zh": "扰乱；弄乱"
+  },
+  "example": {
+   "ja": "一人の勝手な行動がチームの和を乱すこともある。",
+   "blank": "一人の勝手な行動がチームの和を＿＿こともある。",
+   "vi": "Hành động tùy tiện của một người có thể phá vỡ sự hòa hợp của cả đội.",
+   "en": "One person's selfish behavior can disrupt the harmony of a team.",
+   "zh": "一个人的任性行为也可能扰乱团队的和谐。"
+  }
+ },
+ {
+  "id": "w1077",
+  "lesson": 13,
+  "no": 1077,
+  "word": "緩む",
+  "reading": "ゆるむ",
+  "hanViet": "HOÃN",
+  "pos": "động từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "lỏng ra; lơi lỏng; (thời tiết) dịu đi",
+   "en": "to loosen; to relax; to ease",
+   "zh": "松弛；放松；缓和"
+  },
+  "example": {
+   "ja": "靴のひもが緩んでいるよ。",
+   "blank": "靴のひもが＿＿でいるよ。",
+   "vi": "Dây giày của bạn bị lỏng kìa.",
+   "en": "Your shoelace is coming loose.",
+   "zh": "你的鞋带松了。"
+  }
+ },
+ {
+  "id": "w1078",
+  "lesson": 13,
+  "no": 1078,
+  "word": "緩める",
+  "reading": "ゆるめる",
+  "hanViet": "HOÃN",
+  "pos": "động từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "nới lỏng; giảm (tốc độ)",
+   "en": "to loosen; to slow down; to relax",
+   "zh": "放松；放慢"
+  },
+  "example": {
+   "ja": "カーブの手前でスピードを緩めた。",
+   "blank": "カーブの手前でスピードを＿＿た。",
+   "vi": "Tôi giảm tốc độ trước khúc cua.",
+   "en": "I slowed down before the curve.",
+   "zh": "在弯道前我放慢了速度。"
+  }
+ },
+ {
+  "id": "w1079",
+  "lesson": 13,
+  "no": 1079,
+  "word": "さびる",
+  "reading": "さびる",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "gỉ, rỉ sét",
+   "en": "to rust",
+   "zh": "生锈"
+  },
+  "example": {
+   "ja": "雨の中に置きっぱなしにしていた自転車がさびてしまった。",
+   "blank": "雨の中に置きっぱなしにしていた自転車が＿＿てしまった。",
+   "vi": "Chiếc xe đạp để ngoài mưa đã bị gỉ sét.",
+   "en": "The bicycle I'd left out in the rain got rusty.",
+   "zh": "一直放在雨里的自行车生锈了。"
+  }
+ },
+ {
+  "id": "w1080",
+  "lesson": 13,
+  "no": 1080,
+  "word": "接する",
+  "reading": "せっする",
+  "hanViet": "TIẾP",
+  "pos": "động từ",
+  "group": "quan-he",
+  "meaning": {
+   "vi": "tiếp xúc, tiếp giáp; tiếp đãi",
+   "en": "to come into contact with; to border; to deal with",
+   "zh": "接触；邻接；接待"
+  },
+  "example": {
+   "ja": "彼女はどんな客にも笑顔で接している。",
+   "blank": "彼女はどんな客にも笑顔で＿＿ている。",
+   "vi": "Cô ấy luôn tiếp đón mọi vị khách bằng nụ cười.",
+   "en": "She treats every customer with a smile.",
+   "zh": "她对任何顾客都笑脸相迎。"
+  }
+ },
+ {
+  "id": "w1081",
+  "lesson": 13,
+  "no": 1081,
+  "word": "属する",
+  "reading": "ぞくする",
+  "hanViet": "THUỘC",
+  "pos": "động từ",
+  "group": "quan-he",
+  "meaning": {
+   "vi": "thuộc về",
+   "en": "to belong to",
+   "zh": "属于"
+  },
+  "example": {
+   "ja": "私は大学で写真部に属していた。",
+   "blank": "私は大学で写真部に＿＿ていた。",
+   "vi": "Hồi đại học tôi tham gia câu lạc bộ nhiếp ảnh.",
+   "en": "In college, I belonged to the photography club.",
+   "zh": "我大学时是摄影社的成员。"
+  }
+ },
+ {
+  "id": "w1082",
+  "lesson": 13,
+  "no": 1082,
+  "word": "占める",
+  "reading": "しめる",
+  "hanViet": "CHIẾM",
+  "pos": "động từ",
+  "group": "quan-he",
+  "meaning": {
+   "vi": "chiếm (tỷ lệ, vị trí)",
+   "en": "to occupy, to account for",
+   "zh": "占；占据"
+  },
+  "example": {
+   "ja": "この会社では女性社員が半分以上を占めている。",
+   "blank": "この会社では女性社員が半分以上を＿＿ている。",
+   "vi": "Ở công ty này nhân viên nữ chiếm hơn một nửa.",
+   "en": "Female employees make up more than half of this company.",
+   "zh": "这家公司女员工占一半以上。"
+  }
+ },
+ {
+  "id": "w1083",
+  "lesson": 13,
+  "no": 1083,
+  "word": "くたびれる",
+  "reading": "くたびれる",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "mệt mỏi, kiệt sức; (đồ) cũ sờn",
+   "en": "to get tired; to become worn out",
+   "zh": "疲倦；（东西）旧"
+  },
+  "example": {
+   "ja": "一日中歩き回って、すっかりくたびれた。",
+   "blank": "一日中歩き回って、すっかり＿＿た。",
+   "vi": "Đi bộ khắp nơi cả ngày, tôi mệt rã rời.",
+   "en": "I walked around all day and got completely worn out.",
+   "zh": "走了一整天，累坏了。"
+  }
+ },
+ {
+  "id": "w1084",
+  "lesson": 13,
+  "no": 1084,
+  "word": "恵まれる",
+  "reading": "めぐまれる",
+  "hanViet": "HUỆ",
+  "pos": "động từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "được ban cho, may mắn có",
+   "en": "to be blessed with",
+   "zh": "得天独厚；富有"
+  },
+  "example": {
+   "ja": "旅行中はずっと天気に恵まれた。",
+   "blank": "旅行中はずっと天気に＿＿た。",
+   "vi": "Suốt chuyến đi chúng tôi gặp thời tiết đẹp.",
+   "en": "We were blessed with good weather throughout the trip.",
+   "zh": "旅行期间天气一直很好。"
+  }
+ },
+ {
+  "id": "w1085",
+  "lesson": 13,
+  "no": 1085,
+  "word": "湧く",
+  "reading": "わく",
+  "hanViet": "DŨNG",
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "phun ra, trào ra; (cảm xúc) trào dâng",
+   "en": "to gush, to spring up; to well up",
+   "zh": "涌出；涌现"
+  },
+  "example": {
+   "ja": "この辺りは温泉が湧くことで有名だ。",
+   "blank": "この辺りは温泉が＿＿ことで有名だ。",
+   "vi": "Vùng này nổi tiếng có suối nước nóng phun lên.",
+   "en": "This area is famous for its hot springs welling up.",
+   "zh": "这一带以涌出温泉而闻名。"
+  }
+ },
+ {
+  "id": "w1086",
+  "lesson": 13,
+  "no": 1086,
+  "word": "ほほえむ",
+  "reading": "ほほえむ",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "mỉm cười",
+   "en": "to smile",
+   "zh": "微笑"
+  },
+  "example": {
+   "ja": "赤ちゃんが私を見てにっこりほほえんだ。",
+   "blank": "赤ちゃんが私を見てにっこり＿＿だ。",
+   "vi": "Em bé nhìn tôi và mỉm cười.",
+   "en": "The baby looked at me and smiled sweetly.",
+   "zh": "婴儿看着我甜甜地微笑了。"
+  }
+ },
+ {
+  "id": "w1087",
+  "lesson": 13,
+  "no": 1087,
+  "word": "ふざける",
+  "reading": "ふざける",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "đùa giỡn, nghịch ngợm",
+   "en": "to joke around, to mess about",
+   "zh": "开玩笑；胡闹"
+  },
+  "example": {
+   "ja": "授業中にふざけていたら、先生に叱られた。",
+   "blank": "授業中に＿＿ていたら、先生に叱られた。",
+   "vi": "Tôi đùa giỡn trong giờ học nên bị thầy mắng.",
+   "en": "I was fooling around in class and got scolded by the teacher.",
+   "zh": "我上课时胡闹，被老师批评了。"
+  }
+ },
+ {
+  "id": "w1088",
+  "lesson": 13,
+  "no": 1088,
+  "word": "悔やむ",
+  "reading": "くやむ",
+  "hanViet": "HỐI",
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "hối hận, tiếc nuối; thương tiếc",
+   "en": "to regret; to mourn",
+   "zh": "后悔；哀悼"
+  },
+  "example": {
+   "ja": "あの時もっと勉強しておけばよかったと、今になって悔やんでいる。",
+   "blank": "あの時もっと勉強しておけばよかったと、今になって＿＿でいる。",
+   "vi": "Giờ tôi mới hối hận vì hồi đó không học hành chăm chỉ hơn.",
+   "en": "Now I regret not studying harder back then.",
+   "zh": "现在我后悔当时没有更加努力学习。"
+  }
+ },
+ {
+  "id": "w1089",
+  "lesson": 13,
+  "no": 1089,
+  "word": "ためらう",
+  "reading": "ためらう",
+  "hanViet": null,
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "do dự, ngập ngừng",
+   "en": "to hesitate",
+   "zh": "犹豫"
+  },
+  "example": {
+   "ja": "彼女に本当のことを言うべきか、少しためらった。",
+   "blank": "彼女に本当のことを言うべきか、少し＿＿た。",
+   "vi": "Tôi hơi do dự không biết có nên nói thật với cô ấy không.",
+   "en": "I hesitated a little over whether to tell her the truth.",
+   "zh": "我有点犹豫要不要告诉她真相。"
+  }
+ },
+ {
+  "id": "w1090",
+  "lesson": 13,
+  "no": 1090,
+  "word": "敬う",
+  "reading": "うやまう",
+  "hanViet": "KÍNH",
+  "pos": "động từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "kính trọng, tôn kính",
+   "en": "to respect, to honor",
+   "zh": "尊敬"
+  },
+  "example": {
+   "ja": "お年寄りを敬う気持ちを大切にしたい。",
+   "blank": "お年寄りを＿＿気持ちを大切にしたい。",
+   "vi": "Tôi muốn giữ gìn lòng kính trọng người cao tuổi.",
+   "en": "I want to value a spirit of respect for the elderly.",
+   "zh": "我想珍视尊敬老人的心意。"
+  }
+ },
+ {
+  "id": "w1091",
+  "lesson": 13,
+  "no": 1091,
+  "word": "さっぱり",
+  "reading": "さっぱり",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "sảng khoái; (tính) thẳng thắn; hoàn toàn không (với phủ định)",
+   "en": "refreshed; frank; (not) at all",
+   "zh": "清爽；完全（不）"
+  },
+  "example": {
+   "ja": "説明を聞いたが、さっぱり分からなかった。",
+   "blank": "説明を聞いたが、＿＿分からなかった。",
+   "vi": "Tôi đã nghe giải thích nhưng chẳng hiểu gì cả.",
+   "en": "I listened to the explanation but didn't understand it at all.",
+   "zh": "听了说明，却完全不明白。"
+  }
+ },
+ {
+  "id": "w1092",
+  "lesson": 13,
+  "no": 1092,
+  "word": "すっきり",
+  "reading": "すっきり",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "dễ chịu, nhẹ nhõm; gọn gàng",
+   "en": "refreshed; neat, tidy",
+   "zh": "舒畅；整洁"
+  },
+  "example": {
+   "ja": "部屋を片付けたら、気分もすっきりした。",
+   "blank": "部屋を片付けたら、気分も＿＿した。",
+   "vi": "Dọn dẹp phòng xong, tâm trạng tôi cũng nhẹ nhõm hẳn.",
+   "en": "After tidying my room, I felt refreshed too.",
+   "zh": "收拾完房间，心情也舒畅了。"
+  }
+ },
+ {
+  "id": "w1093",
+  "lesson": 13,
+  "no": 1093,
+  "word": "実に",
+  "reading": "じつに",
+  "hanViet": "THỰC",
+  "pos": "phó từ",
+  "group": "so-sanh",
+  "meaning": {
+   "vi": "thật sự, quả thật",
+   "en": "truly, really",
+   "zh": "实在；确实"
+  },
+  "example": {
+   "ja": "富士山の頂上から見た朝日は実に美しかった。",
+   "blank": "富士山の頂上から見た朝日は＿＿美しかった。",
+   "vi": "Mặt trời mọc ngắm từ đỉnh Phú Sĩ thật sự rất đẹp.",
+   "en": "The sunrise seen from the top of Mt. Fuji was truly beautiful.",
+   "zh": "从富士山顶看到的日出实在太美了。"
+  }
+ },
+ {
+  "id": "w1094",
+  "lesson": 13,
+  "no": 1094,
+  "word": "思い切り",
+  "reading": "おもいきり",
+  "hanViet": "TƯ THIẾT",
+  "pos": "phó từ",
+  "group": "so-sanh",
+  "meaning": {
+   "vi": "hết sức, thỏa thích",
+   "en": "to one's heart's content, with all one's might",
+   "zh": "尽情；狠狠地"
+  },
+  "example": {
+   "ja": "試験が終わったら、思い切り遊びたい。",
+   "blank": "試験が終わったら、＿＿遊びたい。",
+   "vi": "Thi xong tôi muốn chơi thỏa thích.",
+   "en": "When the exams are over, I want to play to my heart's content.",
+   "zh": "考完试我想尽情地玩。"
+  }
+ },
+ {
+  "id": "w1095",
+  "lesson": 13,
+  "no": 1095,
+  "word": "何となく",
+  "reading": "なんとなく",
+  "hanViet": "HÀ",
+  "pos": "phó từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "không hiểu sao, bâng quơ",
+   "en": "somehow, vaguely, for some reason",
+   "zh": "总觉得；不知为何"
+  },
+  "example": {
+   "ja": "今日は何となく誰とも話したくない気分だ。",
+   "blank": "今日は＿＿誰とも話したくない気分だ。",
+   "vi": "Hôm nay không hiểu sao tôi chẳng muốn nói chuyện với ai.",
+   "en": "For some reason, I don't feel like talking to anyone today.",
+   "zh": "今天不知怎么的，不想跟任何人说话。"
+  }
+ },
+ {
+  "id": "w1096",
+  "lesson": 13,
+  "no": 1096,
+  "word": "何だか",
+  "reading": "なんだか",
+  "hanViet": "HÀ",
+  "pos": "phó từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "không biết sao, dường như",
+   "en": "somehow, somewhat",
+   "zh": "总觉得；有点"
+  },
+  "example": {
+   "ja": "この曲を聞くと、何だか懐かしい気持ちになる。",
+   "blank": "この曲を聞くと、＿＿懐かしい気持ちになる。",
+   "vi": "Nghe bài hát này, không hiểu sao tôi thấy bồi hồi nhớ lại.",
+   "en": "Listening to this song somehow makes me nostalgic.",
+   "zh": "听到这首歌，不知怎么的就有种怀念的感觉。"
+  }
+ },
+ {
+  "id": "w1097",
+  "lesson": 13,
+  "no": 1097,
+  "word": "どうにか",
+  "reading": "どうにか",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "cach-thuc",
+  "meaning": {
+   "vi": "bằng cách nào đó, xoay xở được",
+   "en": "somehow, barely, one way or another",
+   "zh": "总算；想办法"
+  },
+  "example": {
+   "ja": "道に迷ったが、どうにか約束の時間に間に合った。",
+   "blank": "道に迷ったが、＿＿約束の時間に間に合った。",
+   "vi": "Tôi bị lạc đường nhưng rồi cũng xoay xở đến kịp giờ hẹn.",
+   "en": "I got lost, but somehow I made it in time for the appointment.",
+   "zh": "虽然迷了路，但总算赶上了约定时间。"
+  }
+ },
+ {
+  "id": "w1098",
+  "lesson": 13,
+  "no": 1098,
+  "word": "どうにも",
+  "reading": "どうにも",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "cach-thuc",
+  "meaning": {
+   "vi": "(phủ định) dù thế nào cũng không; thật là",
+   "en": "(not) by any means; utterly",
+   "zh": "怎么也（不）；实在"
+  },
+  "example": {
+   "ja": "この寒さは、どうにも我慢できない。",
+   "blank": "この寒さは、＿＿我慢できない。",
+   "vi": "Cái lạnh này thì tôi không sao chịu nổi.",
+   "en": "I just can't stand this cold, no matter what.",
+   "zh": "这种寒冷怎么也忍受不了。"
+  }
+ },
+ {
+  "id": "w1099",
+  "lesson": 13,
+  "no": 1099,
+  "word": "何とか",
+  "reading": "なんとか",
+  "hanViet": "HÀ",
+  "pos": "phó từ",
+  "group": "cach-thuc",
+  "meaning": {
+   "vi": "bằng cách nào đó, cố xoay xở; cái gì đó",
+   "en": "somehow, manage to",
+   "zh": "设法；总算"
+  },
+  "example": {
+   "ja": "お金が足りないけど、何とかなるだろう。",
+   "blank": "お金が足りないけど、＿＿なるだろう。",
+   "vi": "Tiền thì không đủ nhưng chắc rồi cũng xoay xở được.",
+   "en": "We're short of money, but I'm sure it'll work out somehow.",
+   "zh": "钱虽然不够，但总会有办法的。"
+  }
+ },
+ {
+  "id": "w1100",
+  "lesson": 13,
+  "no": 1100,
+  "word": "何とも",
+  "reading": "なんとも",
+  "hanViet": "HÀ",
+  "pos": "phó từ",
+  "group": "cach-thuc",
+  "meaning": {
+   "vi": "thật là...; (phủ định) không ... gì cả",
+   "en": "truly, quite; (not) at all",
+   "zh": "实在；（不）什么"
+  },
+  "example": {
+   "ja": "結果がどうなるかは、まだ何とも言えない。",
+   "blank": "結果がどうなるかは、まだ＿＿言えない。",
+   "vi": "Kết quả thế nào thì giờ vẫn chưa thể nói trước được.",
+   "en": "It's still impossible to say what the outcome will be.",
+   "zh": "结果会怎样，现在还很难说。"
+  }
+ },
+ {
+  "id": "w1101",
+  "lesson": 13,
+  "no": 1101,
+  "word": "わざと",
+  "reading": "わざと",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thai-do",
+  "meaning": {
+   "vi": "cố ý, cố tình",
+   "en": "on purpose, deliberately",
+   "zh": "故意"
+  },
+  "example": {
+   "ja": "彼はわざと負けて、子どもに勝たせてあげた。",
+   "blank": "彼は＿＿負けて、子どもに勝たせてあげた。",
+   "vi": "Anh ấy cố tình thua để đứa trẻ thắng.",
+   "en": "He lost on purpose to let the child win.",
+   "zh": "他故意输了，让孩子赢。"
+  }
+ },
+ {
+  "id": "w1102",
+  "lesson": 13,
+  "no": 1102,
+  "word": "わざわざ",
+  "reading": "わざわざ",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thai-do",
+  "meaning": {
+   "vi": "cất công, mất công",
+   "en": "going out of one's way, specially",
+   "zh": "特意"
+  },
+  "example": {
+   "ja": "遠いところをわざわざ来てくださって、ありがとうございます。",
+   "blank": "遠いところを＿＿来てくださって、ありがとうございます。",
+   "vi": "Cảm ơn anh đã cất công từ xa đến.",
+   "en": "Thank you for taking the trouble to come all this way.",
+   "zh": "感谢您特意远道而来。"
+  }
+ },
+ {
+  "id": "w1103",
+  "lesson": 13,
+  "no": 1103,
+  "word": "せっかく",
+  "reading": "せっかく",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thai-do",
+  "meaning": {
+   "vi": "đã mất công; hiếm có dịp",
+   "en": "with much effort; specially; precious (opportunity)",
+   "zh": "好不容易；特意"
+  },
+  "example": {
+   "ja": "せっかく作った料理なのに、誰も食べてくれなかった。",
+   "blank": "＿＿作った料理なのに、誰も食べてくれなかった。",
+   "vi": "Đã mất công nấu món ăn mà chẳng ai ăn cả.",
+   "en": "I went to all the trouble of cooking, but nobody ate it.",
+   "zh": "好不容易做的菜，却没人吃。"
+  }
+ },
+ {
+  "id": "w1104",
+  "lesson": 13,
+  "no": 1104,
+  "word": "あいにく",
+  "reading": "あいにく",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thai-do",
+  "meaning": {
+   "vi": "không may, tiếc là",
+   "en": "unfortunately",
+   "zh": "不巧"
+  },
+  "example": {
+   "ja": "あいにく店長は本日お休みをいただいております。",
+   "blank": "＿＿店長は本日お休みをいただいております。",
+   "vi": "Tiếc là hôm nay cửa hàng trưởng nghỉ.",
+   "en": "Unfortunately, the manager is off today.",
+   "zh": "不巧，店长今天休息。"
+  }
+ },
+ {
+  "id": "w1105",
+  "lesson": 13,
+  "no": 1105,
+  "word": "案の定",
+  "reading": "あんのじょう",
+  "hanViet": "ÁN ĐỊNH",
+  "pos": "phó từ",
+  "group": "du-doan",
+  "meaning": {
+   "vi": "quả nhiên, đúng như dự đoán",
+   "en": "just as expected, sure enough",
+   "zh": "果然"
+  },
+  "example": {
+   "ja": "傘を持たずに出かけたら、案の定雨に降られた。",
+   "blank": "傘を持たずに出かけたら、＿＿雨に降られた。",
+   "vi": "Ra ngoài không mang ô, quả nhiên bị mắc mưa.",
+   "en": "I went out without an umbrella and, sure enough, got caught in the rain.",
+   "zh": "没带伞出门，果然被雨淋了。"
+  }
+ },
+ {
+  "id": "w1106",
+  "lesson": 13,
+  "no": 1106,
+  "word": "いよいよ",
+  "reading": "いよいよ",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "cuối cùng thì, sắp sửa; ngày càng",
+   "en": "at last, finally; more and more",
+   "zh": "终于；越发"
+  },
+  "example": {
+   "ja": "いよいよ明日から夏休みだ。",
+   "blank": "＿＿明日から夏休みだ。",
+   "vi": "Cuối cùng thì từ mai cũng là kỳ nghỉ hè.",
+   "en": "Summer vacation finally starts tomorrow.",
+   "zh": "明天终于要放暑假了。"
+  }
+ },
+ {
+  "id": "w1107",
+  "lesson": 13,
+  "no": 1107,
+  "word": "さすが",
+  "reading": "さすが",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "du-doan",
+  "meaning": {
+   "vi": "quả đúng là, không hổ danh",
+   "en": "as expected of, truly",
+   "zh": "不愧是；果然"
+  },
+  "example": {
+   "ja": "一度で合格するなんて、さすが田中さんだね。",
+   "blank": "一度で合格するなんて、＿＿田中さんだね。",
+   "vi": "Đỗ ngay lần đầu, quả không hổ danh anh Tanaka.",
+   "en": "Passing on the first try—that's Tanaka for you.",
+   "zh": "一次就通过了，不愧是田中。"
+  }
+ },
+ {
+  "id": "w1108",
+  "lesson": 13,
+  "no": 1108,
+  "word": "とにかく",
+  "reading": "とにかく",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thai-do",
+  "meaning": {
+   "vi": "dù sao đi nữa, trước hết",
+   "en": "anyway, at any rate",
+   "zh": "总之；反正"
+  },
+  "example": {
+   "ja": "細かいことは後で考えるとして、とにかくやってみよう。",
+   "blank": "細かいことは後で考えるとして、＿＿やってみよう。",
+   "vi": "Chuyện chi tiết tính sau, trước hết cứ thử làm đã.",
+   "en": "Let's worry about the details later; anyway, let's give it a try.",
+   "zh": "细节以后再说，总之先试试吧。"
+  }
+ },
+ {
+  "id": "w1109",
+  "lesson": 13,
+  "no": 1109,
+  "word": "ともかく",
+  "reading": "ともかく",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thai-do",
+  "meaning": {
+   "vi": "dù sao; khoan bàn đến (～はともかく)",
+   "en": "anyway; setting aside",
+   "zh": "姑且不论；总之"
+  },
+  "example": {
+   "ja": "味はともかく、この店は量が多くて安い。",
+   "blank": "味は＿＿、この店は量が多くて安い。",
+   "vi": "Hương vị thì khoan bàn, quán này phần ăn nhiều mà rẻ.",
+   "en": "Setting aside the taste, this restaurant gives big portions cheaply.",
+   "zh": "味道姑且不论，这家店量大又便宜。"
+  }
+ },
+ {
+  "id": "w1110",
+  "lesson": 13,
+  "no": 1110,
+  "word": "せめて",
+  "reading": "せめて",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "so-sanh",
+  "meaning": {
+   "vi": "ít nhất thì, chí ít",
+   "en": "at least",
+   "zh": "至少"
+  },
+  "example": {
+   "ja": "忙しくても、せめて週に一回は母に電話しよう。",
+   "blank": "忙しくても、＿＿週に一回は母に電話しよう。",
+   "vi": "Dù bận, ít nhất mỗi tuần cũng nên gọi cho mẹ một lần.",
+   "en": "Even if I'm busy, I should call my mother at least once a week.",
+   "zh": "即使再忙，至少每周给妈妈打一次电话吧。"
+  }
+ },
+ {
+  "id": "w1111",
+  "lesson": 13,
+  "no": 1111,
+  "word": "せいぜい",
+  "reading": "せいぜい",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "so-sanh",
+  "meaning": {
+   "vi": "nhiều nhất cũng chỉ; hết mức có thể",
+   "en": "at most; as much as possible",
+   "zh": "顶多；尽量"
+  },
+  "example": {
+   "ja": "この仕事で、もらえるのはせいぜい一万円ぐらいだろう。",
+   "blank": "この仕事で、もらえるのは＿＿一万円ぐらいだろう。",
+   "vi": "Làm việc này nhiều lắm cũng chỉ được khoảng mười nghìn yên.",
+   "en": "You'll get ten thousand yen at most for this job.",
+   "zh": "这份工作顶多能拿一万日元左右吧。"
+  }
+ },
+ {
+  "id": "w1112",
+  "lesson": 13,
+  "no": 1112,
+  "word": "どうせ",
+  "reading": "どうせ",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thai-do",
+  "meaning": {
+   "vi": "đằng nào thì, dù sao cũng",
+   "en": "anyway, after all (resignation)",
+   "zh": "反正"
+  },
+  "example": {
+   "ja": "どうせ間に合わないから、急いでも無駄だ。",
+   "blank": "＿＿間に合わないから、急いでも無駄だ。",
+   "vi": "Đằng nào cũng không kịp, có vội cũng vô ích.",
+   "en": "We won't make it anyway, so there's no point in hurrying.",
+   "zh": "反正赶不上了，急也没用。"
+  }
+ },
+ {
+  "id": "w1113",
+  "lesson": 13,
+  "no": 1113,
+  "word": "ぎっしり",
+  "reading": "ぎっしり",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "chật ních, kín mít",
+   "en": "tightly packed, crammed",
+   "zh": "满满地"
+  },
+  "example": {
+   "ja": "今週は予定がぎっしり詰まっている。",
+   "blank": "今週は予定が＿＿詰まっている。",
+   "vi": "Tuần này lịch kín mít.",
+   "en": "My schedule is packed this week.",
+   "zh": "这周的日程排得满满的。"
+  }
+ },
+ {
+  "id": "w1114",
+  "lesson": 13,
+  "no": 1114,
+  "word": "ずらりと",
+  "reading": "ずらりと",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "xếp thành hàng dài",
+   "en": "in a long row",
+   "zh": "一排排地"
+  },
+  "example": {
+   "ja": "店の前に客がずらりと並んでいた。",
+   "blank": "店の前に客が＿＿並んでいた。",
+   "vi": "Trước cửa hàng khách xếp hàng dài.",
+   "en": "Customers were lined up in a long row in front of the shop.",
+   "zh": "店门前排着一长串顾客。"
+  }
+ },
+ {
+  "id": "w1115",
+  "lesson": 13,
+  "no": 1115,
+  "word": "あっさり",
+  "reading": "あっさり",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "cach-thuc",
+  "meaning": {
+   "vi": "thanh đạm; dễ dàng, nhanh gọn",
+   "en": "light (flavor); easily, readily",
+   "zh": "清淡；轻易"
+  },
+  "example": {
+   "ja": "強いと思っていたチームが、あっさり負けてしまった。",
+   "blank": "強いと思っていたチームが、＿＿負けてしまった。",
+   "vi": "Đội mà tôi tưởng là mạnh lại thua một cách dễ dàng.",
+   "en": "The team I'd thought was strong lost without much of a fight.",
+   "zh": "我以为很强的那支队轻易地就输了。"
+  }
+ },
+ {
+  "id": "w1116",
+  "lesson": 13,
+  "no": 1116,
+  "word": "しいんと",
+  "reading": "しいんと",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "im phăng phắc",
+   "en": "dead silent",
+   "zh": "静悄悄"
+  },
+  "example": {
+   "ja": "先生が入ってくると、教室はしいんと静まり返った。",
+   "blank": "先生が入ってくると、教室は＿＿静まり返った。",
+   "vi": "Thầy giáo bước vào, lớp học lập tức im phăng phắc.",
+   "en": "When the teacher came in, the classroom went dead silent.",
+   "zh": "老师一进来，教室里顿时鸦雀无声。"
+  }
+ },
+ {
+  "id": "w1117",
+  "lesson": 13,
+  "no": 1117,
+  "word": "ちゃんと",
+  "reading": "ちゃんと",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "cach-thuc",
+  "meaning": {
+   "vi": "đàng hoàng, cẩn thận, đúng cách",
+   "en": "properly, neatly",
+   "zh": "好好地；规规矩矩"
+  },
+  "example": {
+   "ja": "出かける前に、ちゃんと鍵をかけたか確認した。",
+   "blank": "出かける前に、＿＿鍵をかけたか確認した。",
+   "vi": "Trước khi ra ngoài tôi kiểm tra xem đã khóa cửa cẩn thận chưa.",
+   "en": "Before going out, I checked that I had locked the door properly.",
+   "zh": "出门前我确认了门有没有锁好。"
+  }
+ },
+ {
+  "id": "w1118",
+  "lesson": 13,
+  "no": 1118,
+  "word": "続々と",
+  "reading": "ぞくぞくと",
+  "hanViet": "TỤC TỤC",
+  "pos": "phó từ",
+  "group": "cach-thuc",
+  "meaning": {
+   "vi": "lần lượt, liên tiếp",
+   "en": "one after another",
+   "zh": "陆续"
+  },
+  "example": {
+   "ja": "開店と同時に、客が続々と店に入ってきた。",
+   "blank": "開店と同時に、客が＿＿店に入ってきた。",
+   "vi": "Ngay khi cửa hàng mở, khách nối nhau đi vào.",
+   "en": "As soon as the store opened, customers streamed in one after another.",
+   "zh": "一开店，顾客就陆续涌进来。"
+  }
+ },
+ {
+  "id": "w1119",
+  "lesson": 13,
+  "no": 1119,
+  "word": "どっと",
+  "reading": "どっと",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "cach-thuc",
+  "meaning": {
+   "vi": "ùa ra, ồ (cười); (mệt) ập đến",
+   "en": "all at once, in a rush",
+   "zh": "哄然；一下子"
+  },
+  "example": {
+   "ja": "家に着いたとたん、疲れがどっと出た。",
+   "blank": "家に着いたとたん、疲れが＿＿出た。",
+   "vi": "Vừa về đến nhà, mệt mỏi ập đến.",
+   "en": "As soon as I got home, exhaustion hit me all at once.",
+   "zh": "一到家，疲劳一下子涌了上来。"
+  }
+ },
+ {
+  "id": "w1120",
+  "lesson": 13,
+  "no": 1120,
+  "word": "ばったり",
+  "reading": "ばったり",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "cach-thuc",
+  "meaning": {
+   "vi": "tình cờ (gặp); (ngã) đánh rầm",
+   "en": "unexpectedly (meet); with a thud",
+   "zh": "偶然（遇见）；突然（倒下）"
+  },
+  "example": {
+   "ja": "駅で高校時代の友人にばったり会った。",
+   "blank": "駅で高校時代の友人に＿＿会った。",
+   "vi": "Tôi tình cờ gặp bạn thời cấp ba ở nhà ga.",
+   "en": "I bumped into a high school friend at the station.",
+   "zh": "我在车站偶然碰到了高中时的朋友。"
+  }
+ },
+ {
+  "id": "w1121",
+  "lesson": 13,
+  "no": 1121,
+  "word": "さっさと",
+  "reading": "さっさと",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "nhanh nhẹn, mau lẹ",
+   "en": "quickly, promptly",
+   "zh": "赶快；迅速"
+  },
+  "example": {
+   "ja": "文句を言っていないで、さっさと宿題を済ませなさい。",
+   "blank": "文句を言っていないで、＿＿宿題を済ませなさい。",
+   "vi": "Đừng có càu nhàu nữa, làm bài tập nhanh lên.",
+   "en": "Stop complaining and hurry up and finish your homework.",
+   "zh": "别抱怨了，赶紧把作业做完。"
+  }
+ },
+ {
+  "id": "w1122",
+  "lesson": 13,
+  "no": 1122,
+  "word": "さっと",
+  "reading": "さっと",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "nhanh chóng, thoắt; (gió) thoảng qua",
+   "en": "quickly, swiftly",
+   "zh": "迅速地；一下子"
+  },
+  "example": {
+   "ja": "野菜はお湯でさっとゆでるだけでいい。",
+   "blank": "野菜はお湯で＿＿ゆでるだけでいい。",
+   "vi": "Rau chỉ cần chần qua nước sôi một chút là được.",
+   "en": "You only need to quickly blanch the vegetables in hot water.",
+   "zh": "蔬菜只要在开水里快速焯一下就行。"
+  }
+ },
+ {
+  "id": "w1123",
+  "lesson": 13,
+  "no": 1123,
+  "word": "ずっと",
+  "reading": "ずっと",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "suốt, mãi; hơn nhiều",
+   "en": "all along, the whole time; by far",
+   "zh": "一直；…得多"
+  },
+  "example": {
+   "ja": "朝からずっと雨が降り続いている。",
+   "blank": "朝から＿＿雨が降り続いている。",
+   "vi": "Trời mưa suốt từ sáng.",
+   "en": "It has been raining nonstop since the morning.",
+   "zh": "从早上开始雨一直下个不停。"
+  }
+ },
+ {
+  "id": "w1124",
+  "lesson": 13,
+  "no": 1124,
+  "word": "せっせと",
+  "reading": "せっせと",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "cần mẫn, chăm chỉ",
+   "en": "diligently, busily",
+   "zh": "勤快地；拼命地"
+  },
+  "example": {
+   "ja": "アリがせっせと食べ物を巣に運んでいる。",
+   "blank": "アリが＿＿食べ物を巣に運んでいる。",
+   "vi": "Những con kiến đang cần mẫn tha thức ăn về tổ.",
+   "en": "The ants are busily carrying food to their nest.",
+   "zh": "蚂蚁们正勤勤恳恳地把食物搬回巢里。"
+  }
+ },
+ {
+  "id": "w1125",
+  "lesson": 13,
+  "no": 1125,
+  "word": "ざっと",
+  "reading": "ざっと",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "sơ qua, đại khái; khoảng chừng",
+   "en": "roughly, briefly; approximately",
+   "zh": "大致；粗略地"
+  },
+  "example": {
+   "ja": "会議の前に資料にざっと目を通しておいた。",
+   "blank": "会議の前に資料に＿＿目を通しておいた。",
+   "vi": "Trước cuộc họp tôi đã xem qua tài liệu một lượt.",
+   "en": "I skimmed through the documents before the meeting.",
+   "zh": "开会前我大致浏览了一下资料。"
+  }
+ },
+ {
+  "id": "w1126",
+  "lesson": 13,
+  "no": 1126,
+  "word": "こっそり",
+  "reading": "こっそり",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "cach-thuc",
+  "meaning": {
+   "vi": "lén lút, lặng lẽ",
+   "en": "secretly, stealthily",
+   "zh": "悄悄地；偷偷地"
+  },
+  "example": {
+   "ja": "授業中にこっそりお菓子を食べていた。",
+   "blank": "授業中に＿＿お菓子を食べていた。",
+   "vi": "Tôi lén ăn bánh kẹo trong giờ học.",
+   "en": "I was secretly eating snacks during class.",
+   "zh": "我上课时偷偷吃零食。"
+  }
+ },
+ {
+  "id": "w1127",
+  "lesson": 13,
+  "no": 1127,
+  "word": "いきいき",
+  "reading": "いきいき",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "sinh động, đầy sức sống",
+   "en": "lively, vividly",
+   "zh": "生机勃勃；栩栩如生"
+  },
+  "example": {
+   "ja": "好きな仕事をしている彼は、毎日いきいきしている。",
+   "blank": "好きな仕事をしている彼は、毎日＿＿している。",
+   "vi": "Làm công việc mình thích nên ngày nào anh ấy cũng tràn đầy sức sống.",
+   "en": "Doing work he loves, he's full of life every day.",
+   "zh": "做着自己喜欢的工作，他每天都充满活力。"
+  }
+ },
+ {
+  "id": "w1128",
+  "lesson": 13,
+  "no": 1128,
+  "word": "ぼんやり",
+  "reading": "ぼんやり",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "lơ đãng, mơ hồ; lờ mờ",
+   "en": "absent-mindedly; vaguely, dimly",
+   "zh": "发呆；模糊"
+  },
+  "example": {
+   "ja": "電車の窓から外の景色をぼんやり眺めていた。",
+   "blank": "電車の窓から外の景色を＿＿眺めていた。",
+   "vi": "Tôi lơ đãng nhìn cảnh vật bên ngoài qua cửa sổ tàu.",
+   "en": "I was gazing absent-mindedly at the scenery outside the train window.",
+   "zh": "我从电车窗口茫然地望着外面的风景。"
+  }
+ },
+ {
+  "id": "w1129",
+  "lesson": 13,
+  "no": 1129,
+  "word": "ふと",
+  "reading": "ふと",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "bỗng nhiên, chợt",
+   "en": "suddenly, by chance",
+   "zh": "忽然；偶然"
+  },
+  "example": {
+   "ja": "道を歩いていて、ふと昔の恋人のことを思い出した。",
+   "blank": "道を歩いていて、＿＿昔の恋人のことを思い出した。",
+   "vi": "Đang đi trên đường, tôi chợt nhớ đến người yêu cũ.",
+   "en": "While walking down the street, I suddenly remembered an old flame.",
+   "zh": "走在路上，我忽然想起了以前的恋人。"
+  }
+ },
+ {
+  "id": "w1130",
+  "lesson": 13,
+  "no": 1130,
+  "word": "じかに",
+  "reading": "じかに",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "cach-thuc",
+  "meaning": {
+   "vi": "trực tiếp",
+   "en": "directly, in person",
+   "zh": "直接"
+  },
+  "example": {
+   "ja": "大事な話なので、メールではなくじかに会って話したい。",
+   "blank": "大事な話なので、メールではなく＿＿会って話したい。",
+   "vi": "Vì là chuyện quan trọng nên tôi muốn gặp trực tiếp để nói chứ không qua email.",
+   "en": "It's an important matter, so I want to talk in person rather than by email.",
+   "zh": "因为是重要的事，我想当面谈而不是发邮件。"
+  }
+ },
+ {
+  "id": "w1131",
+  "lesson": 13,
+  "no": 1131,
+  "word": "一度に",
+  "reading": "いちどに",
+  "hanViet": "NHẤT ĐỘ",
+  "pos": "phó từ",
+  "group": "cach-thuc",
+  "meaning": {
+   "vi": "cùng một lúc",
+   "en": "at once, at the same time",
+   "zh": "一次；同时"
+  },
+  "example": {
+   "ja": "そんなにたくさんの仕事を一度に頼まれても困る。",
+   "blank": "そんなにたくさんの仕事を＿＿頼まれても困る。",
+   "vi": "Bị nhờ nhiều việc cùng một lúc như vậy thì tôi khó xử lắm.",
+   "en": "It's a problem if you ask me to do that much work all at once.",
+   "zh": "一下子让我做那么多工作，我很为难。"
+  }
+ },
+ {
+  "id": "w1132",
+  "lesson": 13,
+  "no": 1132,
+  "word": "一斉に",
+  "reading": "いっせいに",
+  "hanViet": "NHẤT TỀ",
+  "pos": "phó từ",
+  "group": "cach-thuc",
+  "meaning": {
+   "vi": "đồng loạt",
+   "en": "all together, simultaneously",
+   "zh": "一齐"
+  },
+  "example": {
+   "ja": "ベルが鳴ると、生徒たちは一斉に立ち上がった。",
+   "blank": "ベルが鳴ると、生徒たちは＿＿立ち上がった。",
+   "vi": "Chuông reo, học sinh đồng loạt đứng dậy.",
+   "en": "When the bell rang, the students all stood up at once.",
+   "zh": "铃一响，学生们一齐站了起来。"
+  }
+ },
+ {
+  "id": "w1133",
+  "lesson": 13,
+  "no": 1133,
+  "word": "共に",
+  "reading": "ともに",
+  "hanViet": "CỘNG",
+  "pos": "phó từ",
+  "group": "quan-he",
+  "meaning": {
+   "vi": "cùng nhau; cùng với",
+   "en": "together; both; along with",
+   "zh": "一起；共同"
+  },
+  "example": {
+   "ja": "結婚してから二十年、夫と共に苦労を乗り越えてきた。",
+   "blank": "結婚してから二十年、夫と＿＿苦労を乗り越えてきた。",
+   "vi": "Hai mươi năm từ khi kết hôn, tôi cùng chồng vượt qua bao vất vả.",
+   "en": "In the twenty years since we married, my husband and I have overcome hardships together.",
+   "zh": "结婚二十年，我和丈夫一起度过了许多难关。"
+  }
+ },
+ {
+  "id": "w1134",
+  "lesson": 13,
+  "no": 1134,
+  "word": "相互に",
+  "reading": "そうごに",
+  "hanViet": "TƯƠNG HỖ",
+  "pos": "phó từ",
+  "group": "quan-he",
+  "meaning": {
+   "vi": "lẫn nhau, tương hỗ",
+   "en": "mutually, reciprocally",
+   "zh": "相互"
+  },
+  "example": {
+   "ja": "両国は相互に協力して、問題の解決に取り組んでいる。",
+   "blank": "両国は＿＿協力して、問題の解決に取り組んでいる。",
+   "vi": "Hai nước đang hợp tác lẫn nhau để giải quyết vấn đề.",
+   "en": "The two countries are cooperating with each other to solve the problem.",
+   "zh": "两国正相互合作，致力于解决问题。"
+  }
+ },
+ {
+  "id": "w1135",
+  "lesson": 13,
+  "no": 1135,
+  "word": "一人一人",
+  "reading": "ひとりひとり",
+  "hanViet": "NHẤT NHÂN NHẤT NHÂN",
+  "pos": "danh từ",
+  "group": "quan-he",
+  "meaning": {
+   "vi": "từng người một, mỗi người",
+   "en": "each person, one by one",
+   "zh": "每个人；一个一个"
+  },
+  "example": {
+   "ja": "先生は卒業生一人一人に声をかけた。",
+   "blank": "先生は卒業生＿＿に声をかけた。",
+   "vi": "Thầy giáo đã nói chuyện với từng học sinh tốt nghiệp.",
+   "en": "The teacher spoke to each of the graduates individually.",
+   "zh": "老师跟每一位毕业生都说了话。"
+  }
+ },
+ {
+  "id": "w1136",
+  "lesson": 13,
+  "no": 1136,
+  "word": "いちいち",
+  "reading": "いちいち",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "từng cái một; cái gì cũng (gây phiền)",
+   "en": "one by one; every little thing",
+   "zh": "一一；事事"
+  },
+  "example": {
+   "ja": "そんな小さなことでいちいち怒らないでよ。",
+   "blank": "そんな小さなことで＿＿怒らないでよ。",
+   "vi": "Đừng có chuyện nhỏ nhặt nào cũng nổi giận như vậy.",
+   "en": "Don't get angry over every little thing like that.",
+   "zh": "别为那种小事动不动就生气。"
+  }
+ },
+ {
+  "id": "w1137",
+  "lesson": 13,
+  "no": 1137,
+  "word": "所々",
+  "reading": "ところどころ",
+  "hanViet": "SỞ SỞ",
+  "pos": "danh từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "chỗ này chỗ kia, rải rác",
+   "en": "here and there, in places",
+   "zh": "处处；到处"
+  },
+  "example": {
+   "ja": "古い本なので、ページの所々が破れている。",
+   "blank": "古い本なので、ページの＿＿が破れている。",
+   "vi": "Vì là sách cũ nên trang sách bị rách chỗ này chỗ kia.",
+   "en": "It's an old book, so the pages are torn here and there.",
+   "zh": "因为是旧书，书页有好几处破了。"
+  }
+ },
+ {
+  "id": "w1138",
+  "lesson": 13,
+  "no": 1138,
+  "word": "どうか",
+  "reading": "どうか",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thai-do",
+  "meaning": {
+   "vi": "xin hãy, làm ơn; (có) hay không",
+   "en": "please; somehow; whether or not",
+   "zh": "请；务必"
+  },
+  "example": {
+   "ja": "どうか息子をよろしくお願いいたします。",
+   "blank": "＿＿息子をよろしくお願いいたします。",
+   "vi": "Xin hãy chiếu cố con trai tôi.",
+   "en": "Please take good care of my son.",
+   "zh": "请您多多关照我儿子。"
+  }
+ },
+ {
+  "id": "w1139",
+  "lesson": 13,
+  "no": 1139,
+  "word": "できれば",
+  "reading": "できれば",
+  "hanViet": null,
+  "pos": "cụm từ",
+  "group": "thai-do",
+  "meaning": {
+   "vi": "nếu có thể",
+   "en": "if possible",
+   "zh": "如果可以的话"
+  },
+  "example": {
+   "ja": "できれば、明日までに返事をいただけますか。",
+   "blank": "＿＿、明日までに返事をいただけますか。",
+   "vi": "Nếu có thể, anh có thể trả lời tôi trước ngày mai không?",
+   "en": "If possible, could you get back to me by tomorrow?",
+   "zh": "如果可以的话，能在明天之前给我答复吗？"
+  }
+ },
+ {
+  "id": "w1140",
+  "lesson": 13,
+  "no": 1140,
+  "word": "たいして",
+  "reading": "たいして",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "so-sanh",
+  "meaning": {
+   "vi": "(phủ định) không ... lắm",
+   "en": "(not) very, (not) much",
+   "zh": "（不）怎么；（不）太"
+  },
+  "example": {
+   "ja": "高いレストランに行ったが、たいしておいしくなかった。",
+   "blank": "高いレストランに行ったが、＿＿おいしくなかった。",
+   "vi": "Đi nhà hàng đắt tiền mà cũng chẳng ngon lắm.",
+   "en": "I went to an expensive restaurant, but the food wasn't that good.",
+   "zh": "去了家很贵的餐厅，但并不怎么好吃。"
+  }
+ },
+ {
+  "id": "w1141",
+  "lesson": 13,
+  "no": 1141,
+  "word": "恐らく",
+  "reading": "おそらく",
+  "hanViet": "KHỦNG",
+  "pos": "phó từ",
+  "group": "du-doan",
+  "meaning": {
+   "vi": "có lẽ, e rằng",
+   "en": "probably, perhaps",
+   "zh": "恐怕；大概"
+  },
+  "example": {
+   "ja": "この雨では、恐らく試合は中止になるだろう。",
+   "blank": "この雨では、＿＿試合は中止になるだろう。",
+   "vi": "Mưa thế này, có lẽ trận đấu sẽ bị hủy.",
+   "en": "With this rain, the game will probably be canceled.",
+   "zh": "下这么大的雨，比赛恐怕要取消了。"
+  }
+ },
+ {
+  "id": "w1142",
+  "lesson": 13,
+  "no": 1142,
+  "word": "むしろ",
+  "reading": "むしろ",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "so-sanh",
+  "meaning": {
+   "vi": "đúng hơn là, thà ... còn hơn",
+   "en": "rather, instead",
+   "zh": "宁可；倒不如"
+  },
+  "example": {
+   "ja": "この映画は大人向けというより、むしろ子ども向けだと思う。",
+   "blank": "この映画は大人向けというより、＿＿子ども向けだと思う。",
+   "vi": "Tôi nghĩ bộ phim này đúng hơn là dành cho trẻ em chứ không phải người lớn.",
+   "en": "I think this film is aimed at children rather than adults.",
+   "zh": "我觉得这部电影与其说是给大人看的，倒不如说是给孩子看的。"
+  }
+ },
+ {
+  "id": "w1143",
+  "lesson": 13,
+  "no": 1143,
+  "word": "果たして",
+  "reading": "はたして",
+  "hanViet": "QUẢ",
+  "pos": "phó từ",
+  "group": "du-doan",
+  "meaning": {
+   "vi": "quả nhiên; liệu có thật ... không",
+   "en": "as expected; really (in doubt)",
+   "zh": "果然；究竟"
+  },
+  "example": {
+   "ja": "こんな計画で、果たしてうまくいくのだろうか。",
+   "blank": "こんな計画で、＿＿うまくいくのだろうか。",
+   "vi": "Với kế hoạch thế này, liệu có thật sự suôn sẻ không?",
+   "en": "Will this plan really work out, I wonder?",
+   "zh": "这样的计划究竟能不能成功呢？"
+  }
+ },
+ {
+  "id": "w1144",
+  "lesson": 13,
+  "no": 1144,
+  "word": "かえって",
+  "reading": "かえって",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "so-sanh",
+  "meaning": {
+   "vi": "ngược lại, trái lại",
+   "en": "on the contrary, instead",
+   "zh": "反而"
+  },
+  "example": {
+   "ja": "薬を飲んだら、かえって具合が悪くなった。",
+   "blank": "薬を飲んだら、＿＿具合が悪くなった。",
+   "vi": "Uống thuốc vào, ngược lại còn thấy mệt hơn.",
+   "en": "After taking the medicine, I actually felt worse.",
+   "zh": "吃了药反而更难受了。"
+  }
+ },
+ {
+  "id": "w1145",
+  "lesson": 13,
+  "no": 1145,
+  "word": "必ずしも",
+  "reading": "かならずしも",
+  "hanViet": "TẤT",
+  "pos": "phó từ",
+  "group": "so-sanh",
+  "meaning": {
+   "vi": "(phủ định) không nhất thiết",
+   "en": "(not) necessarily",
+   "zh": "未必；不一定"
+  },
+  "example": {
+   "ja": "高い物が必ずしも良い物だとは限らない。",
+   "blank": "高い物が＿＿良い物だとは限らない。",
+   "vi": "Đồ đắt không nhất thiết là đồ tốt.",
+   "en": "Expensive things aren't necessarily good things.",
+   "zh": "贵的东西不一定就是好东西。"
+  }
+ },
+ {
+  "id": "w1146",
+  "lesson": 13,
+  "no": 1146,
+  "word": "単に",
+  "reading": "たんに",
+  "hanViet": "ĐƠN",
+  "pos": "phó từ",
+  "group": "so-sanh",
+  "meaning": {
+   "vi": "chỉ, đơn thuần",
+   "en": "simply, merely",
+   "zh": "仅仅；单纯"
+  },
+  "example": {
+   "ja": "遅れたのは、単に寝坊しただけです。",
+   "blank": "遅れたのは、＿＿寝坊しただけです。",
+   "vi": "Tôi đến muộn chỉ đơn giản là do ngủ quên.",
+   "en": "I was late simply because I overslept.",
+   "zh": "迟到仅仅是因为睡过头了。"
+  }
+ },
+ {
+  "id": "w1147",
+  "lesson": 13,
+  "no": 1147,
+  "word": "いまだに",
+  "reading": "いまだに",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "vẫn còn, cho đến giờ vẫn",
+   "en": "still, even now",
+   "zh": "至今仍"
+  },
+  "example": {
+   "ja": "十年前のあの事故のことは、いまだに忘れられない。",
+   "blank": "十年前のあの事故のことは、＿＿忘れられない。",
+   "vi": "Tai nạn mười năm trước đến giờ tôi vẫn không thể quên.",
+   "en": "Even now, I can't forget that accident ten years ago.",
+   "zh": "十年前的那场事故，我至今仍无法忘记。"
+  }
+ },
+ {
+  "id": "w1148",
+  "lesson": 13,
+  "no": 1148,
+  "word": "ついでに",
+  "reading": "ついでに",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "cach-thuc",
+  "meaning": {
+   "vi": "nhân tiện, tiện thể",
+   "en": "while (you're at it), incidentally",
+   "zh": "顺便"
+  },
+  "example": {
+   "ja": "コンビニに行くなら、ついでに牛乳を買ってきて。",
+   "blank": "コンビニに行くなら、＿＿牛乳を買ってきて。",
+   "vi": "Nếu ra cửa hàng tiện lợi thì tiện thể mua sữa về nhé.",
+   "en": "If you're going to the convenience store, pick up some milk while you're at it.",
+   "zh": "你去便利店的话，顺便买点牛奶回来。"
+  }
+ },
+ {
+  "id": "w1149",
+  "lesson": 13,
+  "no": 1149,
+  "word": "とりあえず",
+  "reading": "とりあえず",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "thoi-gian",
+  "meaning": {
+   "vi": "trước mắt, tạm thời",
+   "en": "for now, for the time being, first of all",
+   "zh": "暂且；先"
+  },
+  "example": {
+   "ja": "詳しいことは分からないが、とりあえず病院に行ってみよう。",
+   "blank": "詳しいことは分からないが、＿＿病院に行ってみよう。",
+   "vi": "Chưa rõ chi tiết nhưng trước mắt cứ đến bệnh viện xem sao.",
+   "en": "I don't know the details, but let's go to the hospital for now.",
+   "zh": "具体情况还不清楚，先去医院看看吧。"
+  }
+ },
+ {
+  "id": "w1150",
+  "lesson": 13,
+  "no": 1150,
+  "word": "万一",
+  "reading": "まんいち",
+  "hanViet": "VẠN NHẤT",
+  "pos": "phó từ",
+  "group": "du-doan",
+  "meaning": {
+   "vi": "vạn nhất, lỡ như",
+   "en": "by any chance, in the unlikely event",
+   "zh": "万一"
+  },
+  "example": {
+   "ja": "万一地震が起きたら、すぐに机の下に隠れてください。",
+   "blank": "＿＿地震が起きたら、すぐに机の下に隠れてください。",
+   "vi": "Lỡ như xảy ra động đất, hãy lập tức nấp dưới gầm bàn.",
+   "en": "In the unlikely event of an earthquake, hide under a desk immediately.",
+   "zh": "万一发生地震，请立即躲到桌子底下。"
+  }
+ },
+ {
+  "id": "w1151",
+  "lesson": 13,
+  "no": 1151,
+  "word": "偶然",
+  "reading": "ぐうぜん",
+  "hanViet": "NGẪU NHIÊN",
+  "pos": "phó từ",
+  "group": "du-doan",
+  "meaning": {
+   "vi": "tình cờ, ngẫu nhiên",
+   "en": "by chance, coincidentally",
+   "zh": "偶然"
+  },
+  "example": {
+   "ja": "旅先のホテルで、偶然同じクラスの友達に会った。",
+   "blank": "旅先のホテルで、＿＿同じクラスの友達に会った。",
+   "vi": "Ở khách sạn nơi du lịch, tôi tình cờ gặp bạn cùng lớp.",
+   "en": "At a hotel on a trip, I happened to run into a classmate.",
+   "zh": "在旅行地的酒店，我偶然遇到了同班同学。"
+  }
+ },
+ {
+  "id": "w1152",
+  "lesson": 13,
+  "no": 1152,
+  "word": "たまたま",
+  "reading": "たまたま",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "du-doan",
+  "meaning": {
+   "vi": "tình cờ, ngẫu nhiên",
+   "en": "by chance, to happen to",
+   "zh": "碰巧"
+  },
+  "example": {
+   "ja": "たまたま入った店の料理が、とてもおいしかった。",
+   "blank": "＿＿入った店の料理が、とてもおいしかった。",
+   "vi": "Món ăn ở quán tôi tình cờ ghé vào lại rất ngon.",
+   "en": "The food at a restaurant I happened to walk into was really good.",
+   "zh": "碰巧进的那家店的菜非常好吃。"
+  }
+ },
+ {
+  "id": "w1153",
+  "lesson": 13,
+  "no": 1153,
+  "word": "実際",
+  "reading": "じっさい",
+  "hanViet": "THỰC TẾ",
+  "pos": "danh từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "thực tế; quả thực",
+   "en": "reality; actually, in fact",
+   "zh": "实际；的确"
+  },
+  "example": {
+   "ja": "写真ではきれいに見えたが、実際に行ってみると普通の町だった。",
+   "blank": "写真ではきれいに見えたが、＿＿に行ってみると普通の町だった。",
+   "vi": "Trong ảnh trông đẹp, nhưng đến thực tế thì chỉ là một thị trấn bình thường.",
+   "en": "It looked beautiful in the photos, but when I actually went, it was an ordinary town.",
+   "zh": "照片上看起来很漂亮，实际去了才发现是个普通的小镇。"
+  }
+ },
+ {
+  "id": "w1154",
+  "lesson": 13,
+  "no": 1154,
+  "word": "同様",
+  "reading": "どうよう",
+  "hanViet": "ĐỒNG DẠNG",
+  "pos": "tính từ な",
+  "group": "so-sanh",
+  "meaning": {
+   "vi": "giống như, tương tự",
+   "en": "similar, the same",
+   "zh": "同样"
+  },
+  "example": {
+   "ja": "この中古車は、新車同様にきれいだ。",
+   "blank": "この中古車は、新車＿＿にきれいだ。",
+   "vi": "Chiếc xe cũ này đẹp như xe mới.",
+   "en": "This used car is as clean as a new one.",
+   "zh": "这辆二手车跟新车一样漂亮。"
+  }
+ },
+ {
+  "id": "w1155",
+  "lesson": 13,
+  "no": 1155,
+  "word": "元々",
+  "reading": "もともと",
+  "hanViet": "NGUYÊN NGUYÊN",
+  "pos": "phó từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "vốn dĩ, ngay từ đầu",
+   "en": "originally, from the start",
+   "zh": "本来；原本"
+  },
+  "example": {
+   "ja": "彼は元々体が弱かったので、よく学校を休んでいた。",
+   "blank": "彼は＿＿体が弱かったので、よく学校を休んでいた。",
+   "vi": "Anh ấy vốn dĩ ốm yếu nên hay nghỉ học.",
+   "en": "He had always been in poor health, so he often missed school.",
+   "zh": "他本来身体就弱，所以经常请假不上学。"
+  }
+ },
+ {
+  "id": "w1156",
+  "lesson": 13,
+  "no": 1156,
+  "word": "本来",
+  "reading": "ほんらい",
+  "hanViet": "BẢN LAI",
+  "pos": "danh từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "vốn dĩ, nguyên bản; lẽ ra",
+   "en": "originally, by nature; properly",
+   "zh": "本来"
+  },
+  "example": {
+   "ja": "本来なら社長が来るはずだったが、急に来られなくなった。",
+   "blank": "＿＿なら社長が来るはずだったが、急に来られなくなった。",
+   "vi": "Lẽ ra giám đốc sẽ đến, nhưng đột nhiên ông ấy không đến được.",
+   "en": "Normally the president would have come, but suddenly he couldn't make it.",
+   "zh": "本来应该是社长来的，但他突然来不了了。"
+  }
+ },
+ {
+  "id": "w1157",
+  "lesson": 13,
+  "no": 1157,
+  "word": "ある",
+  "reading": "ある",
+  "hanViet": null,
+  "pos": "cụm từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "(một) ... nào đó, nọ",
+   "en": "a certain, some, one",
+   "zh": "某"
+  },
+  "example": {
+   "ja": "ある日、知らない人から一通の手紙が届いた。",
+   "blank": "＿＿日、知らない人から一通の手紙が届いた。",
+   "vi": "Một ngày nọ, tôi nhận được một lá thư từ một người lạ.",
+   "en": "One day, a letter arrived from someone I didn't know.",
+   "zh": "某一天，我收到了一封陌生人寄来的信。"
+  }
+ },
+ {
+  "id": "w1158",
+  "lesson": 13,
+  "no": 1158,
+  "word": "あらゆる",
+  "reading": "あらゆる",
+  "hanViet": null,
+  "pos": "cụm từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "mọi, tất cả",
+   "en": "all, every",
+   "zh": "所有；一切"
+  },
+  "example": {
+   "ja": "あらゆる方法を試したが、問題は解決しなかった。",
+   "blank": "＿＿方法を試したが、問題は解決しなかった。",
+   "vi": "Tôi đã thử mọi cách nhưng vấn đề vẫn không được giải quyết.",
+   "en": "I tried every possible method, but the problem wasn't solved.",
+   "zh": "我试遍了所有方法，问题还是没有解决。"
+  }
+ },
+ {
+  "id": "w1159",
+  "lesson": 13,
+  "no": 1159,
+  "word": "たいした",
+  "reading": "たいした",
+  "hanViet": null,
+  "pos": "cụm từ",
+  "group": "so-sanh",
+  "meaning": {
+   "vi": "đáng kể, ghê gớm; (phủ định) không đáng kể",
+   "en": "considerable, great; (not) much of",
+   "zh": "了不起的；（没）什么大不了"
+  },
+  "example": {
+   "ja": "たいしたけがではないので、心配しないでください。",
+   "blank": "＿＿けがではないので、心配しないでください。",
+   "vi": "Không phải vết thương nghiêm trọng gì đâu, đừng lo.",
+   "en": "It's not a serious injury, so please don't worry.",
+   "zh": "不是什么严重的伤，请别担心。"
+  }
+ },
+ {
+  "id": "w1160",
+  "lesson": 13,
+  "no": 1160,
+  "word": "いわゆる",
+  "reading": "いわゆる",
+  "hanViet": null,
+  "pos": "cụm từ",
+  "group": "trang-thai",
+  "meaning": {
+   "vi": "cái gọi là",
+   "en": "so-called, what is called",
+   "zh": "所谓的"
+  },
+  "example": {
+   "ja": "彼はいわゆる天才で、何でもすぐにできてしまう。",
+   "blank": "彼は＿＿天才で、何でもすぐにできてしまう。",
+   "vi": "Anh ấy là kiểu người mà ta gọi là thiên tài, việc gì cũng làm được ngay.",
+   "en": "He's what you'd call a genius; he can do anything right away.",
+   "zh": "他就是所谓的天才，什么都一学就会。"
+  }
+ },
+ {
+  "id": "w1161",
+  "lesson": 13,
+  "no": 1161,
+  "word": "すっと",
+  "reading": "すっと",
+  "hanViet": null,
+  "pos": "phó từ",
+  "group": "cach-thuc",
+  "meaning": {
+   "vi": "nhẹ nhàng, êm (không gây tiếng động); thấy nhẹ nhõm, sảng khoái",
+   "en": "quietly, smoothly; (feel) refreshed, relieved",
+   "zh": "轻轻地，悄悄地；（心里）舒畅，痛快"
+  },
+  "example": {
+   "ja": "言いたいことを全部言ったら、胸がすっとした。",
+   "blank": "言いたいことを全部言ったら、胸が＿＿した。",
+   "vi": "Nói hết những gì muốn nói xong, tôi thấy nhẹ cả lòng.",
+   "en": "After saying everything I wanted to say, I felt a weight lift off my chest.",
+   "zh": "把想说的话全说出来以后，心里一下子痛快了。"
+  }
+ },
+ {
+  "id": "w1162",
+  "lesson": 13,
+  "no": 1162,
+  "word": "カルチャーショック",
+  "reading": "カルチャーショック",
+  "hanViet": null,
+  "pos": "danh từ",
+  "group": "cam-xuc",
+  "meaning": {
+   "vi": "sốc văn hoá",
+   "en": "culture shock",
+   "zh": "文化冲击"
+  },
+  "example": {
+   "ja": "留学したばかりの頃は、食事の習慣の違いにカルチャーショックを受けた。",
+   "blank": "留学したばかりの頃は、食事の習慣の違いに＿＿を受けた。",
+   "vi": "Hồi mới đi du học, tôi bị sốc văn hoá vì thói quen ăn uống khác biệt.",
+   "en": "When I had just started studying abroad, the different eating habits gave me culture shock.",
+   "zh": "刚去留学的时候，饮食习惯的差异让我受到了文化冲击。"
+  }
+ }
+]

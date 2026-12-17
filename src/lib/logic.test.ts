@@ -68,17 +68,18 @@ describe("pickDistractors", () => {
     expect(d[0].group).toBe("g");
   });
 
-  it("dữ liệu thật: mọi từ đều có đủ 3 đáp án nhiễu hợp lệ cho mọi dạng", () => {
+  it("dữ liệu thật: trong từng bài, mọi từ đều có đủ 3 đáp án nhiễu hợp lệ cho mọi dạng", () => {
     for (const x of ALL_WORDS) {
+      const pool = ALL_WORDS.filter((y) => y.lesson === x.lesson);
       for (const t of ["mean", "read", "kanji", "ctx", "listenWord", "listenMean"] as QType[]) {
         if ((t === "read" || t === "kanji") && isKana(x)) continue;
         for (const lang of ["vi", "en", "zh"] as const) {
-          const d = pickDistractors(x, t, ALL_WORDS, { lang, confusables: CONFUSABLES, rnd });
+          const d = pickDistractors(x, t, pool, { lang, confusables: CONFUSABLES, rnd });
           expect(d, `${x.word} ${t} ${lang}`).toHaveLength(3);
         }
       }
     }
-  });
+  }, 30_000);
 });
 
 describe("requeue", () => {
