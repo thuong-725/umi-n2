@@ -187,3 +187,27 @@ describe("tìm kiếm", () => {
     expect(norm("Đi bộ")).toBe("di bo");
   });
 });
+
+describe("tìm Kanji", async () => {
+  const { matchKanji } = await import("../pages/KanjiPage");
+  const { default: data } = await import("../data/kanji.json");
+  const K = data as import("../data/kanji").Kanji[];
+  const get = (c: string) => K.find((k) => k.char === c)!;
+  it("tìm theo chữ, Hán Việt không dấu, âm đọc và romaji", () => {
+    const k = get("調");
+    expect(matchKanji(k, "調")).toBe(true);
+    expect(matchKanji(k, "dieu")).toBe(true);
+    expect(matchKanji(k, "ちょう")).toBe(true);
+    expect(matchKanji(k, "chou")).toBe(true);
+    expect(matchKanji(k, "しら")).toBe(true);
+  });
+  it("không khớp chữ không liên quan", () => {
+    expect(matchKanji(get("井"), "dieu")).toBe(false);
+    expect(matchKanji(get("井"), "調")).toBe(false);
+  });
+  it("dữ liệu: 455 chữ, không trùng, từ ghép chứa đúng chữ đó", () => {
+    expect(K).toHaveLength(455);
+    expect(new Set(K.map((k) => k.char)).size).toBe(455);
+    for (const k of K) for (const w of k.words) expect(w.w).toContain(k.char);
+  });
+});

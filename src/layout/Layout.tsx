@@ -23,6 +23,7 @@ const NAV = [
   { to: "/hoc-bai", label: "Học bài", icon: "📚", tab: true },
   { to: "/tu-vung", label: "Từ vựng", icon: "🔤", tab: true },
   { to: "/ngu-phap", label: "Ngữ pháp", icon: "📝", tab: true },
+  { to: "/kanji", label: "Kanji", icon: "字", tab: true },
   { to: "/can-on", label: "Từ cần ôn", icon: "🔁", tab: false },
   { to: "/luyen-tap", label: "Luyện tập", icon: "🎯", tab: true },
 ];

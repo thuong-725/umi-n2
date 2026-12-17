@@ -93,8 +93,27 @@ for (const l of lessons.filter((x) => x.kind === "vocab" && !LEGACY_VOCAB_LESSON
 }
 if (lessons.some((l) => l.kind === "vocab" && l.id > 100)) err("Id bài từ vựng phải nhỏ hơn 101 (101+ dành cho ngữ pháp)");
 
+// Kanji
+const kanji = read("kanji.json");
+const seenK = new Set();
+for (const k of kanji) {
+  const tag = `Kanji ${k.char}`;
+  if (typeof k.char !== "string" || [...k.char].length !== 1) err(`${tag}: char phải là đúng một chữ`);
+  if (seenK.has(k.char)) err(`${tag}: trùng chữ`);
+  seenK.add(k.char);
+  if (!Number.isInteger(k.chapter) || !Number.isInteger(k.lesson)) err(`${tag}: thiếu chương / bài`);
+  if (k.hanViet !== null && (empty(k.hanViet) || k.hanViet !== k.hanViet.toUpperCase())) err(`${tag}: hanViet phải viết HOA hoặc null`);
+  if (!Array.isArray(k.on) || !Array.isArray(k.kun) || !(k.on.length + k.kun.length)) err(`${tag}: thiếu âm On / Kun`);
+  for (const x of ["vi", "en"]) if (empty(k.meaning?.[x])) err(`${tag}: meaning.${x} trống`);
+  if (!Array.isArray(k.words) || k.words.length < 2) err(`${tag}: cần ít nhất 2 từ ghép`);
+  for (const w of k.words ?? []) {
+    if (empty(w.w) || empty(w.r) || empty(w.vi)) err(`${tag}: từ ghép thiếu w / r / vi`);
+    else if (!w.w.includes(k.char)) err(`${tag}: từ ghép "${w.w}" không chứa chữ ${k.char}`);
+  }
+}
+
 if (errors.length) {
   console.error(`✗ ${errors.length} lỗi dữ liệu:\n` + errors.map((e) => "  - " + e).join("\n"));
   process.exit(1);
 }
-console.log(`✓ Dữ liệu hợp lệ: ${lessons.length} bài, ${words.length} từ, ${gps.length} mẫu ngữ pháp.`);
+console.log(`✓ Dữ liệu hợp lệ: ${lessons.length} bài, ${words.length} từ, ${gps.length} mẫu ngữ pháp, ${kanji.length} chữ Kanji.`);

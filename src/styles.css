@@ -65,8 +65,8 @@ a.btn.sec{font-size:15px}
 .tabbar{display:none}
 @media (max-width:900px){
   .mainnav,.acct-guest{display:none}
-  .tabbar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:20;background:light-dark(rgba(255,255,255,.9),rgba(28,18,24,.92));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
-  .tabbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:58px;text-decoration:none;color:var(--mut);font-size:13px;font-weight:500}
+  .tabbar{display:grid;grid-template-columns:repeat(6,1fr);position:fixed;left:0;right:0;bottom:0;z-index:20;background:light-dark(rgba(255,255,255,.9),rgba(28,18,24,.92));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+  .tabbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:58px;text-decoration:none;color:var(--mut);font-size:12px;font-weight:500;white-space:nowrap}
   .tabbar a span{font-size:20px;line-height:1;filter:grayscale(.7);opacity:.75}
   .tabbar a.active{color:var(--pink);font-weight:700}
   .tabbar a.active span{filter:none;opacity:1}
@@ -416,7 +416,7 @@ a.act{text-decoration:none;color:inherit;display:block}
 .wd-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
 .wd-w{font:900 clamp(40px,9vw,56px)/1.1 "Noto Sans JP"}
 .wd-r{font-size:20px;color:var(--mut);margin-top:4px}
-.wd-mean{font:700 22px "Zen Maru Gothic";margin:14px 0 6px}
+.wd-mean{font:700 22px "Noto Sans JP",system-ui,sans-serif;margin:14px 0 6px}
 .hv-tag{background:var(--pinkbg);color:var(--pink);border-radius:8px;padding:2px 8px;font-weight:700;letter-spacing:.4px}
 .rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr));gap:8px}
 .rel-i{display:flex;flex-direction:column;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;text-decoration:none;color:inherit;background:var(--bg);min-height:44px}
@@ -551,3 +551,34 @@ a.act{text-decoration:none;color:inherit;display:block}
 .unit-b{padding:0 14px 16px;animation:fade .15s}
 .unit-b .gitem{background:var(--bg);border:1.5px solid var(--line);border-radius:14px}
 .unit-go{margin-top:12px}
+
+/* Kanji */
+.kgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:10px}
+.ktile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:96px;padding:10px 6px;border-radius:14px;background:var(--bg);border:1.5px solid var(--line);text-decoration:none;color:inherit;transition:transform .15s,border-color .15s}
+.ktile:hover{transform:translateY(-2px);border-color:var(--pink)}
+.ktile .kc{font:500 38px/1 "Noto Sans JP"}
+.ktile .kh{font-size:12px;font-weight:700;color:var(--pink);text-align:center;letter-spacing:.02em}
+.ktile.known{border-color:var(--ok)}
+.ktile.known .kh{color:var(--ok)}
+.klesson+.klesson{margin-top:14px}
+.klesson-h{font:700 15px "Zen Maru Gothic";color:var(--mut);margin:4px 0 8px}
+.kcard{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.kbig{font:500 120px/1 "Noto Sans JP";min-width:140px;text-align:center;padding:10px;border-radius:20px;background:var(--bg);border:1.5px solid var(--line)}
+.kinfo{flex:1;min-width:200px;display:flex;flex-direction:column;gap:6px}
+.khv{font:700 26px "Noto Sans JP",system-ui,sans-serif;color:var(--pink);letter-spacing:.04em}
+.kreads{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:6px 0 0}
+.kreads dt{color:var(--mut);font-size:14px}
+.kreads dd{margin:0;font:500 17px "Noto Sans JP"}
+.kwords{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.kwords li{display:grid;grid-template-columns:auto auto 1fr auto;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;background:var(--bg);border:1.5px solid var(--line)}
+.kwords .kw{font:700 20px "Noto Sans JP"}
+.kwords .kr{color:var(--mut)}
+.pn{display:flex;justify-content:space-between;gap:10px;margin-top:12px}
+@media (max-width:600px){
+  .kgrid{grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:8px}
+  .ktile{min-height:84px}
+  .ktile .kc{font-size:32px}
+  .kbig{font-size:96px;min-width:0;width:100%}
+  .kwords li{grid-template-columns:1fr auto;grid-template-areas:"w s" "r s" "v s";gap:2px 10px}
+  .kwords .kw{grid-area:w}.kwords .kr{grid-area:r}.kwords .kv{grid-area:v}
+}

@@ -50,6 +50,20 @@ test.describe("khách (chưa đăng nhập)", () => {
     await expect(page.getByText("Không tìm thấy trang này")).toBeVisible();
   });
 
+  test("Kanji: mở chương, xem chữ, tìm kiếm, đánh dấu đã thuộc", async ({ page }) => {
+    await page.goto("/kanji");
+    await expect(page.getByRole("heading", { name: "Kanji N2" })).toBeVisible();
+    await page.getByRole("button", { name: /Chương 2\b/ }).click();
+    await page.getByRole("link", { name: /^調 / }).click();
+    await expect(page).toHaveURL(/\/kanji\/%E8%AA%BF$/);
+    await expect(page.getByText("ĐIỀU", { exact: true })).toBeVisible();
+    await page.getByRole("button", { name: "✓ Đánh dấu đã thuộc" }).click();
+    await expect(page.getByRole("button", { name: "Bỏ đánh dấu đã thuộc" })).toBeVisible();
+    await page.goto("/kanji?q=dieu");
+    await expect(page.getByText(/Tìm thấy \d+ chữ/)).toBeVisible();
+    await expect(page.getByRole("link", { name: /^調 / })).toBeVisible();
+  });
+
   test("thi thử: nộp bài và xem trong lịch sử", async ({ page }) => {
     await page.goto("/luyen-tap");
     await page.getByRole("button", { name: "Bắt đầu thi thử" }).click();
