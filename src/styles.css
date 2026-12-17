@@ -66,7 +66,7 @@ a.btn.sec{font-size:15px}
 .tabbar{display:none}
 @media (max-width:1000px){
   .mainnav,.acct-guest{display:none}
-  .tabbar{display:grid;grid-template-columns:repeat(7,1fr);position:fixed;left:0;right:0;bottom:0;z-index:20;background:light-dark(rgba(255,255,255,.9),rgba(28,18,24,.92));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+  .tabbar{display:grid;grid-template-columns:repeat(8,1fr);position:fixed;left:0;right:0;bottom:0;z-index:20;background:light-dark(rgba(255,255,255,.9),rgba(28,18,24,.92));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
   .tabbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:58px;text-decoration:none;color:var(--mut);font-size:12px;font-weight:500;white-space:nowrap}
   .tabbar a span{font-size:20px;line-height:1;filter:grayscale(.7);opacity:.75}
   .tabbar a.active{color:var(--pink);font-weight:700}
@@ -658,4 +658,15 @@ body.has-player .foot{padding-bottom:120px}
   .gp{right:12px;bottom:calc(70px + env(safe-area-inset-bottom))}
   .gp-dock,.gp-disc{width:62px;height:62px}
   body.has-player .foot{padding-bottom:calc(170px + env(safe-area-inset-bottom))}
+}
+.ln-tabs .tabs{flex-wrap:wrap;overflow:visible}
+@media (max-width:520px){.ln-tabs .tabs .chip{font-size:14px;padding:0 12px;min-height:40px}}
+@media (max-width:520px){
+  .ln-grid{gap:10px}
+  .ln-card{flex-direction:row;align-items:stretch}
+  .ln-play{width:136px;flex-shrink:0;aspect-ratio:16/9;align-self:center}
+  .ln-ov{width:34px;height:34px;font-size:14px;inset:auto auto 6px 6px}
+  .ln-tag{font-size:10px;top:4px;right:4px;padding:1px 6px}
+  .ln-meta{padding:8px 10px;align-content:center;min-width:0}
+  .ln-meta b{font-size:14px}
 }

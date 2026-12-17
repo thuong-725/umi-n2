@@ -1,20 +1,25 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { useSearchParams } from "react-router-dom";
-import { addTrack, play, playAll, removeTrack, renameTrack, tracksOf, usePlayer, type ListenCat, type Track } from "../lib/player";
-import { fetchYtTitle, loadYouTubeApi, ytThumb } from "../lib/youtube";
+import { LISTEN_CATS, addTrack, play, playAll, removeTrack, renameTrack, tracksOf, usePlayer, type ListenCat, type Track } from "../lib/player";
+import { fetchYtTitle, isMix, loadYouTubeApi, ytThumb } from "../lib/youtube";
 import { EmptyState, PageHeader, Tabs } from "../components/kit";
 import { toast } from "../components/ui";
 import { useTitle } from "../layout/Layout";
 
 const INFO: Record<ListenCat, { t: string; d: string; empty: string }> = {
-  nghe: {
-    t: "🎧 Luyện nghe tiếng Nhật",
-    d: "Video hội thoại, tin tức, podcast… Có chỉnh tốc độ phát (0.75× – 1.25×) để nghe chậm lại.",
-    empty: "Dán link video luyện nghe (YouTube) vào ô phía trên để bắt đầu.",
+  "hoi-thoai": {
+    t: "💬 Hội thoại",
+    d: "Hội thoại, kaiwa, shadowing. Có chỉnh tốc độ phát (0.75× – 1.25×) để nghe chậm lại và nói theo.",
+    empty: "Dán link video hội thoại (YouTube) vào ô phía trên để bắt đầu.",
+  },
+  jlpt: {
+    t: "📝 Nghe JLPT",
+    d: "Đề nghe 聴解 N2 có đáp án. Nên nghe một lượt không nhìn script, rồi nghe lại ở tốc độ chậm.",
+    empty: "Dán link đề nghe JLPT (YouTube) vào ô phía trên.",
   },
   nhac: {
-    t: "🎵 Nhạc chill",
-    d: "Bật nhạc rồi cứ chuyển sang học Từ vựng, Kanji… nhạc vẫn chạy ở góc màn hình.",
+    t: "🎵 Nhạc giải trí",
+    d: "Bật nhạc rồi cứ chuyển sang học Từ vựng, Kanji… nhạc vẫn chạy trong chiếc đĩa ở góc màn hình.",
     empty: "Dán link bài nhạc hoặc playlist YouTube vào ô phía trên.",
   },
 };
@@ -62,7 +67,7 @@ function Card({ t, active, playing }: { t: Track; active: boolean; playing: bool
       <button className="ln-play" onClick={() => play(t)} aria-label={`Phát ${t.title}`}>
         {thumb ? <img src={thumb} alt="" loading="lazy" /> : <span className="ln-ph" aria-hidden="true">🎶</span>}
         <span className="ln-ov" aria-hidden="true">{active && playing ? "♪" : "▶"}</span>
-        {t.ref.kind === "playlist" && <span className="ln-tag">Playlist</span>}
+        {t.ref.kind === "playlist" && <span className="ln-tag">{isMix(t.ref) ? "Mix · nhiều bài" : "Playlist"}</span>}
       </button>
       <div className="ln-meta">
         <b title={t.title}>{t.title}</b>
@@ -81,7 +86,8 @@ export function ListeningPage() {
   useTitle("Luyện nghe");
   const s = usePlayer();
   const [sp, setSp] = useSearchParams();
-  const cat: ListenCat = sp.get("loai") === "nhac" ? "nhac" : "nghe";
+  const q = sp.get("loai") as ListenCat | null;
+  const cat: ListenCat = q && LISTEN_CATS.includes(q) ? q : "hoi-thoai";
   const list = tracksOf(cat, s.library);
   // Tải sẵn thư viện YouTube để bấm phát là chạy ngay (trình duyệt điện thoại cần thao tác bấm).
   useEffect(() => {
@@ -90,13 +96,15 @@ export function ListeningPage() {
 
   return (
     <div className="wrap screen">
-      <PageHeader title="Luyện nghe" sub="Gắn link YouTube để luyện nghe tiếng Nhật hoặc nghe nhạc chill trong lúc học. Nhạc vẫn phát khi bạn chuyển sang trang khác." />
-      <Tabs
-        label="Loại"
-        value={cat}
-        onChange={(v) => setSp(v === "nghe" ? {} : { loai: v }, { replace: true })}
-        items={[["nghe", "🎧 Luyện nghe tiếng Nhật"], ["nhac", "🎵 Nhạc chill"]]}
-      />
+      <PageHeader title="Luyện nghe" sub="Nghe hội thoại, luyện đề nghe JLPT, hoặc bật nhạc giải trí trong lúc học. Nhạc vẫn phát khi bạn chuyển sang trang khác." />
+      <div className="ln-tabs">
+        <Tabs
+          label="Loại"
+          value={cat}
+          onChange={(v) => setSp(v === "hoi-thoai" ? {} : { loai: v }, { replace: true })}
+          items={LISTEN_CATS.map((c) => [c, INFO[c].t] as [ListenCat, string])}
+        />
+      </div>
       <p className="mut">{INFO[cat].d}</p>
       <AddForm cat={cat} />
       {list.length ? (

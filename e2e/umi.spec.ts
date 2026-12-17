@@ -73,8 +73,13 @@ test.describe("khách (chưa đăng nhập)", () => {
     await expect(page).toHaveURL(/\/lam-bai$/);
   });
 
-  test("Luyện nghe: thêm link, đĩa nhạc nổi theo sang trang khác, bấm tắt thì biến mất", async ({ page }) => {
-    await page.goto("/luyen-nghe?loai=nhac");
+  test("Luyện nghe: có sẵn 3 loại, thêm link, đĩa nhạc nổi theo sang trang khác, bấm tắt thì biến mất", async ({ page }) => {
+    await page.goto("/luyen-nghe");
+    await expect(page.getByRole("list", { name: "💬 Hội thoại" }).getByRole("listitem")).toHaveCount(9);
+    await page.getByRole("tab", { name: "📝 Nghe JLPT" }).click();
+    await expect(page.getByRole("list", { name: "📝 Nghe JLPT" }).getByRole("listitem")).toHaveCount(6);
+    await page.getByRole("tab", { name: "🎵 Nhạc giải trí" }).click();
+    await expect(page).toHaveURL(/loai=nhac/);
     await page.getByLabel("Link YouTube (video hoặc playlist)").fill("https://youtu.be/dQw4w9WgXcQ");
     await page.getByLabel("Tên hiển thị (không bắt buộc)").fill("Bài thử");
     await page.getByRole("button", { name: "＋ Thêm" }).click();

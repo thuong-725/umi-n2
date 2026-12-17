@@ -33,14 +33,19 @@ export function parseYouTube(input: string): YtRef | null {
 
 /** Khoá duy nhất của một link (để chống thêm trùng). */
 export const ytKey = (r: YtRef) => (r.kind === "playlist" ? `list:${r.list}` : `v:${r.id}`);
-export const ytThumb = (r: YtRef) => (r.kind === "video" ? `https://i.ytimg.com/vi/${r.id}/mqdefault.jpg` : null);
+/** Mix của YouTube có dạng RD + id video gốc: lấy ảnh của video gốc làm ảnh bìa. */
+export const isMix = (r: YtRef): r is { kind: "playlist"; list: string } => r.kind === "playlist" && /^RD[\w-]{11}$/.test(r.list);
+export const ytThumb = (r: YtRef) =>
+  r.kind === "video" ? `https://i.ytimg.com/vi/${r.id}/mqdefault.jpg` : isMix(r) ? `https://i.ytimg.com/vi/${r.list.slice(2)}/mqdefault.jpg` : null;
 export const ytUrl = (r: YtRef) =>
   r.kind === "playlist" ? `https://www.youtube.com/playlist?list=${r.list}` : `https://www.youtube.com/watch?v=${r.id}${r.list ? `&list=${r.list}` : ""}`;
 
 /** Lấy tiêu đề video qua oEmbed của YouTube; lỗi thì trả về null. */
 export async function fetchYtTitle(r: YtRef): Promise<string | null> {
   try {
-    const res = await fetch(`https://www.youtube.com/oembed?format=json&url=${encodeURIComponent(ytUrl(r))}`);
+    // oEmbed không nhận Mix (RD…): hỏi tên của video gốc.
+    const q: YtRef = isMix(r) ? { kind: "video", id: r.list.slice(2) } : r;
+    const res = await fetch(`https://www.youtube.com/oembed?format=json&url=${encodeURIComponent(ytUrl(q))}`);
     if (!res.ok) return null;
     const j = (await res.json()) as { title?: string };
     return j.title?.trim() || null;

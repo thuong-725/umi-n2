@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import {
-  closePlayer, getPlayer, setExpanded, setPlayerError, setPlaying, setRate, step, toggleRepeat, usePlayer, type Track,
+  CAT_LABEL, closePlayer, getPlayer, isStudy, setExpanded, setPlayerError, setPlaying, setRate, step, toggleRepeat, usePlayer, type Track,
 } from "../lib/player";
 import { loadYouTubeApi, ytThumb, type YTPlayer } from "../lib/youtube";
 
@@ -134,16 +134,16 @@ export function GlobalPlayer() {
         <div className="gp-video" ref={host} />
         {cur && (
           <div className="gp-bar">
-            <Link className="gp-info" to={`/luyen-nghe${cur.cat === "nhac" ? "?loai=nhac" : ""}`} title={cur.title} tabIndex={open ? 0 : -1}>
+            <Link className="gp-info" to={`/luyen-nghe${cur.cat === "hoi-thoai" ? "" : `?loai=${cur.cat}`}`} title={cur.title} tabIndex={open ? 0 : -1}>
               <b>{cur.title}</b>
-              <span>{s.error ?? (cur.cat === "nhac" ? "🎵 Nhạc chill" : "🎧 Luyện nghe") + (s.playing ? " · đang phát" : " · tạm dừng")}</span>
+              <span>{s.error ?? CAT_LABEL[cur.cat] + (s.playing ? " · đang phát" : " · tạm dừng")}</span>
             </Link>
             <div className="gp-ctl">
               {many && <button className="gp-b" tabIndex={open ? 0 : -1} aria-label="Bài trước" onClick={() => step(-1)}>⏮</button>}
               <button className="gp-b gp-main" tabIndex={open ? 0 : -1} aria-label={s.playing ? "Tạm dừng" : "Phát"} onClick={toggle}>{s.playing ? "⏸" : "▶"}</button>
               {many && <button className="gp-b" tabIndex={open ? 0 : -1} aria-label="Bài tiếp" onClick={() => step(1)}>⏭</button>}
               <button className={"gp-b" + (s.repeat ? " on" : "")} tabIndex={open ? 0 : -1} aria-label="Lặp lại bài này" aria-pressed={s.repeat} onClick={toggleRepeat}>🔁</button>
-              {cur.cat === "nghe" && <button className="gp-b gp-rate" tabIndex={open ? 0 : -1} aria-label="Tốc độ phát" onClick={nextRate}>{s.rate}×</button>}
+              {isStudy(cur.cat) && <button className="gp-b gp-rate" tabIndex={open ? 0 : -1} aria-label="Tốc độ phát" onClick={nextRate}>{s.rate}×</button>}
               <button className="gp-b" tabIndex={open ? 0 : -1} aria-label="Thu nhỏ thành đĩa" onClick={() => setExpanded(false)}>▾</button>
             </div>
           </div>

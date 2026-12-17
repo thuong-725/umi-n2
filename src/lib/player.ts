@@ -2,7 +2,11 @@ import { useSyncExternalStore } from "react";
 import builtIn from "../data/listening.json";
 import { parseYouTube, ytKey, type YtRef } from "./youtube";
 
-export type ListenCat = "nghe" | "nhac";
+export type ListenCat = "hoi-thoai" | "jlpt" | "nhac";
+export const LISTEN_CATS: ListenCat[] = ["hoi-thoai", "jlpt", "nhac"];
+/** Loại có video cần xem (mở to, có chỉnh tốc độ). Nhạc thì chỉ hiện đĩa. */
+export const CAT_LABEL: Record<ListenCat, string> = { "hoi-thoai": "💬 Hội thoại", jlpt: "📝 Nghe JLPT", nhac: "🎵 Nhạc giải trí" };
+export const isStudy = (c: ListenCat) => c !== "nhac";
 export type Track = { key: string; ref: YtRef; title: string; cat: ListenCat; custom: boolean };
 
 const LS_KEY = "umi-listen-v1";
@@ -14,7 +18,7 @@ function toTrack(url: string, title: string, cat: ListenCat, custom: boolean): T
   return ref ? { key: ytKey(ref) + "@" + cat, ref, title, cat, custom } : null;
 }
 
-const BUILT_IN: Track[] = (["nghe", "nhac"] as ListenCat[]).flatMap((cat) =>
+const BUILT_IN: Track[] = LISTEN_CATS.flatMap((cat) =>
   ((builtIn as Record<ListenCat, { url: string; title: string }[]>)[cat] ?? []).flatMap((x) => {
     const t = toTrack(x.url, x.title, cat, false);
     return t ? [t] : [];
@@ -24,7 +28,10 @@ const BUILT_IN: Track[] = (["nghe", "nhac"] as ListenCat[]).flatMap((cat) =>
 function readCustom(): Track[] {
   try {
     const raw = JSON.parse(localStorage.getItem(LS_KEY) ?? "[]") as Saved[];
-    return Array.isArray(raw) ? raw.flatMap((x) => { const t = toTrack(x.url, x.title, x.cat, true); return t ? [t] : []; }) : [];
+    if (!Array.isArray(raw)) return [];
+    // Bản cũ chỉ có "nghe" / "nhac": "nghe" chuyển thành "hoi-thoai".
+    const cat = (c: string): ListenCat => (LISTEN_CATS.includes(c as ListenCat) ? (c as ListenCat) : "hoi-thoai");
+    return raw.flatMap((x) => { const t = toTrack(x.url, x.title, cat(x.cat), true); return t ? [t] : []; });
   } catch {
     return [];
   }
@@ -55,7 +62,7 @@ export type PlayerState = {
 };
 
 let state: PlayerState = {
-  library: [...BUILT_IN, ...readCustom()],
+  library: [...BUILT_IN, ...readCustom().filter((t) => !BUILT_IN.some((b) => b.key === t.key))],
   current: null,
   queue: [],
   playing: false,
@@ -113,7 +120,7 @@ export function play(t: Track, opts: { shuffle?: boolean } = {}) {
   const keys = tracksOf(t.cat).map((x) => x.key);
   const rest = keys.filter((k) => k !== t.key);
   const queue = [t.key, ...(opts.shuffle ? shuffled(rest) : [...rest.slice(keys.indexOf(t.key)), ...rest.slice(0, keys.indexOf(t.key))])];
-  set({ current: t, queue, playing: true, error: null, expanded: t.cat === "nghe", rate: t.cat === "nghe" ? state.rate : 1 });
+  set({ current: t, queue, playing: true, error: null, expanded: isStudy(t.cat), rate: isStudy(t.cat) ? state.rate : 1 });
 }
 export function playAll(cat: ListenCat, shuffle = false) {
   const ts = tracksOf(cat);

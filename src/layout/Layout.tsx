@@ -26,7 +26,7 @@ const NAV = [
   { to: "/ngu-phap", label: "Ngữ pháp", icon: "📝", tab: true },
   { to: "/kanji", label: "Kanji", icon: "字", tab: true },
   { to: "/chuyen-de", label: "Chuyên đề", icon: "🧩", tab: true },
-  { to: "/luyen-nghe", label: "Luyện nghe", icon: "🎧", tab: false },
+  { to: "/luyen-nghe", label: "Luyện nghe", short: "Nghe", icon: "🎧", tab: true },
   { to: "/can-on", label: "Từ cần ôn", icon: "🔁", tab: false, extra: true },
   { to: "/luyen-tap", label: "Luyện tập", icon: "🎯", tab: true },
 ];
@@ -83,7 +83,6 @@ function AccountMenu() {
       {open && (
         <div className="menu glass" role="menu">
           {user && <div className="menu-h"><b>{user.displayName}</b><span>{user.email}</span><span className="sync-s">{SYNC_LABEL[sync]}</span></div>}
-          <Link role="menuitem" to="/luyen-nghe">🎧 Luyện nghe & nhạc chill</Link>
           <Link role="menuitem" to="/can-on">🔁 Từ cần ôn</Link>
           <Link role="menuitem" to="/luyen-tap/lich-su">🗂 Lịch sử luyện tập</Link>
           {user ? (
@@ -165,9 +164,9 @@ export function Layout() {
       </footer>
       <nav className="tabbar" aria-label="Menu chính">
         {NAV.filter((n) => n.tab).map((n) => (
-          <NavLink key={n.to} to={n.to} end={end(n.to)}>
+          <NavLink key={n.to} to={n.to} end={end(n.to)} aria-label={n.label}>
             <span aria-hidden="true">{n.icon}</span>
-            {n.label}
+            {"short" in n ? n.short : n.label}
           </NavLink>
         ))}
       </nav>
