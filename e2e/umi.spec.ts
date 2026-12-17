@@ -135,6 +135,18 @@ test.describe("học (tiến độ lưu trên máy)", () => {
     }
   });
 
+  test("chủ đề Biển cả được lưu trong localStorage, tải lại vẫn giữ", async ({ page }) => {
+    await page.goto("/cai-dat");
+    await page.locator(".set-row").filter({ hasText: "Hiệu ứng nền" }).getByRole("button", { name: /Biển cả/ }).click();
+    await expect(page.locator("html")).toHaveAttribute("data-skin", "ocean");
+    const saved = await page.evaluate(() => JSON.parse(localStorage.getItem("n2-progress") ?? "{}").settings);
+    expect(saved).toMatchObject({ skin: "ocean", effect: "ocean" });
+    await page.reload();
+    await expect(page.locator("html")).toHaveAttribute("data-skin", "ocean");
+    await page.locator(".set-row").filter({ hasText: "Chủ đề màu" }).getByRole("button", { name: /Hoa anh đào/ }).click();
+    await expect(page.locator("html")).not.toHaveAttribute("data-skin", "ocean");
+  });
+
   test("thi thử: nộp bài và xem trong lịch sử", async ({ page }) => {
     await page.goto("/luyen-tap");
     await page.getByRole("button", { name: "Bắt đầu thi thử" }).click();

@@ -5,6 +5,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#e2588a">
 <title>Umi · Học tiếng Nhật N2</title>
+<script>
+/* Áp dụng ngay chủ đề màu đã lưu (localStorage "n2-progress") trước khi trang hiện ra, để không bị nháy màu hồng. */
+try {
+  var st = (JSON.parse(localStorage.getItem("n2-progress") || "{}").settings) || {};
+  var el = document.documentElement;
+  if (st.skin === "ocean") {
+    el.setAttribute("data-skin", "ocean");
+    document.querySelector('meta[name="theme-color"]').setAttribute("content", "#1a86cc");
+  }
+  if (st.theme === "light" || st.theme === "dark") el.setAttribute("data-theme", st.theme);
+} catch (e) {}
+</script>
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/icon-180.png">
