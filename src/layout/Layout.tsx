@@ -24,7 +24,7 @@ const NAV = [
   { to: "/tu-vung", label: "Từ vựng", icon: "🔤", tab: true },
   { to: "/ngu-phap", label: "Ngữ pháp", icon: "📝", tab: true },
   { to: "/kanji", label: "Kanji", icon: "字", tab: true },
-  { to: "/chuyen-de", label: "Chuyên đề", icon: "🧩", tab: false },
+  { to: "/chuyen-de", label: "Chuyên đề", icon: "🧩", tab: true },
   { to: "/can-on", label: "Từ cần ôn", icon: "🔁", tab: false },
   { to: "/luyen-tap", label: "Luyện tập", icon: "🎯", tab: true },
 ];
@@ -81,7 +81,6 @@ function AccountMenu() {
       {open && (
         <div className="menu glass" role="menu">
           {user && <div className="menu-h"><b>{user.displayName}</b><span>{user.email}</span><span className="sync-s">{SYNC_LABEL[sync]}</span></div>}
-          <Link role="menuitem" to="/chuyen-de">🧩 Chuyên đề (Katakana, từ láy…)</Link>
           <Link role="menuitem" to="/can-on">🔁 Từ cần ôn</Link>
           <Link role="menuitem" to="/luyen-tap/lich-su">🗂 Lịch sử luyện tập</Link>
           {user ? (

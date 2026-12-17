@@ -10,7 +10,6 @@ import { ItemHistory } from "../components/History";
 import { useTitle } from "../layout/Layout";
 import { matchWord } from "./LessonDetail";
 import { NotFound } from "./Placeholder";
-import { TOPICS } from "../data/topics";
 import type { QuizState } from "../nav";
 
 const POS = [...new Set(ALL_WORDS.map((w) => w.pos).filter(Boolean))] as string[];
@@ -49,10 +48,6 @@ export function VocabPage() {
   return (
     <div className="wrap screen">
       <PageHeader title="Từ vựng" sub={`Tra cứu ${ALL_WORDS.length} từ theo kanji, kana, romaji hoặc nghĩa VI / EN / 中.`} />
-      <nav className="topic-links" aria-label="Chuyên đề">
-        <span className="mut sm">Chuyên đề:</span>
-        {TOPICS.map((t) => <Link key={t.slug} className="chip" to={`/chuyen-de/${t.slug}`}>{t.icon} {t.title}</Link>)}
-      </nav>
       <SearchBox value={q} onChange={(v) => upd("q", v)} placeholder="Ví dụ: 給料, きゅうりょう, kyuuryou, lương, salary…" />
       <div className="filters">
         <div className="f-row"><span className="f-l">Bài</span>

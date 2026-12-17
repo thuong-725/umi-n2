@@ -66,7 +66,7 @@ a.btn.sec{font-size:15px}
 .tabbar{display:none}
 @media (max-width:900px){
   .mainnav,.acct-guest{display:none}
-  .tabbar{display:grid;grid-template-columns:repeat(6,1fr);position:fixed;left:0;right:0;bottom:0;z-index:20;background:light-dark(rgba(255,255,255,.9),rgba(28,18,24,.92));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+  .tabbar{display:grid;grid-template-columns:repeat(7,1fr);position:fixed;left:0;right:0;bottom:0;z-index:20;background:light-dark(rgba(255,255,255,.9),rgba(28,18,24,.92));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
   .tabbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:58px;text-decoration:none;color:var(--mut);font-size:12px;font-weight:500;white-space:nowrap}
   .tabbar a span{font-size:20px;line-height:1;filter:grayscale(.7);opacity:.75}
   .tabbar a.active{color:var(--pink);font-weight:700}
@@ -604,5 +604,5 @@ a.act{text-decoration:none;color:inherit;display:block}
 .pair-w+.pair-w{border-left:1.5px dashed var(--line)}
 .pair-w b{font-size:19px}
 .pair-w:hover{background:var(--bg)}
-.topic-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px}
-.topic-links .chip{text-decoration:none}
+@media (max-width:420px){.tabbar a{font-size:10px;letter-spacing:-.02em;padding:0 1px;overflow:hidden}.tabbar a span{font-size:19px}}
+@media (max-width:1040px){.mainnav a{padding:0 8px;font-size:14px}.acct-guest .btn.ghost{display:none}}
