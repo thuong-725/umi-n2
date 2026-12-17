@@ -37,7 +37,12 @@ export function SettingsSections() {
       </div>
       <div className="set-row">
         <div className="lbl">Hiệu ứng nền</div>
-        <Chips<S["effect"]> items={EFFECTS} value={s.effect} onChange={(effect) => setSettings({ effect })} />
+        <Chips<S["effect"]>
+          items={EFFECTS}
+          value={s.effect}
+          // Hiệu ứng Biển cả / Hoa anh đào đi kèm luôn bảng màu tương ứng (nút, chữ, menu).
+          onChange={(effect) => setSettings({ effect, ...(effect === "ocean" || effect === "sakura" ? { skin: effect } : {}) })}
+        />
       </div>
       <div className="set-row">
         <div className="lbl">Phát âm tiếng Nhật</div>
