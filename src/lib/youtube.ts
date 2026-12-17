@@ -58,6 +58,8 @@ export async function fetchYtTitle(r: YtRef): Promise<string | null> {
 export type YTPlayer = {
   loadVideoById(id: string): void;
   loadPlaylist(o: { list: string; listType: "playlist"; index?: number }): void;
+  cueVideoById(id: string): void;
+  cuePlaylist(o: { list: string; listType: "playlist"; index?: number }): void;
   playVideo(): void;
   pauseVideo(): void;
   getPlayerState(): number;

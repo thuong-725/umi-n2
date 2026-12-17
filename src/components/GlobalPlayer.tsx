@@ -166,10 +166,15 @@ export function GlobalPlayer() {
         host.current.innerHTML = "";
         const el = document.createElement("div");
         host.current.appendChild(el);
+        // Tạo sẵn kèm một video thật (chỉ nạp, không phát): Safari hay báo lỗi với trình phát rỗng.
+        // Dùng youtube.com thường: youtube-nocookie.com dễ bị chế độ chống theo dõi của Safari chặn.
+        const st = getPlayer();
+        const vid = (t?: Track | null) => (t?.ref.kind === "video" ? t.ref.id : undefined);
+        const seedId = vid(st.current) ?? vid(st.library.find((t) => t.ref.kind === "video"));
         new YT.Player(el, {
-          host: "https://www.youtube-nocookie.com",
           width: "100%",
           height: "100%",
+          ...(seedId ? { videoId: seedId } : {}),
           playerVars: { playsinline: 1, rel: 0, origin: location.origin },
           events: {
             onReady: (e: { target: YTPlayer }) => {
@@ -195,7 +200,23 @@ export function GlobalPlayer() {
               } else if (e.data === 2) setPlaying(false);
               else if (e.data === 0) onEnded(e.target);
             },
-            onError: (e: { data: number }) => {
+            onError: (e: { data: number; target: YTPlayer }) => {
+              const c = getPlayer().current;
+              // Lỗi 5 thường là trình duyệt (Safari/iPhone) chặn tự phát chứ không phải video hỏng:
+              // nạp lại video và hiện ra để bấm nút phát của YouTube, không bỏ qua bài.
+              if (e.data === 5 && c) {
+                clearInterval(watch.current);
+                try {
+                  if (c.ref.kind === "playlist") e.target.cuePlaylist({ list: c.ref.list, listType: "playlist", index: 0 });
+                  else e.target.cueVideoById(c.ref.id);
+                } catch {
+                  /* bỏ qua */
+                }
+                tapped.current = true;
+                setPlayerError(null);
+                setNeedTap();
+                return;
+              }
               setPlayerError(ERR[e.data] ?? "Không phát được video này.");
               setPlaying(false);
               if (getPlayer().queue.length > 1) setTimeout(() => getPlayer().error && step(1), 2500);
