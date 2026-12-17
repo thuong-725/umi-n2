@@ -28,6 +28,8 @@ export type Progress = {
   /** id các từ đã ôn theo ngày (YYYY-MM-DD) */
   days: Record<string, string[]>;
   settings: Settings;
+  /** bài mở gần nhất (thẻ "Tiếp tục học") */
+  recent?: number;
 };
 
 export const DEFAULT_SETTINGS: Settings = { lang: "vi", rate: 0.85, autoRead: false, theme: "auto", effect: "sakura" };
@@ -91,6 +93,7 @@ export function migrate(raw: unknown): Progress {
     boxes: obj(d.boxes) as Progress["boxes"],
     days: obj(d.days) as Progress["days"],
     settings: { ...base.settings, ...(obj(d.settings) as Partial<Settings>) },
+    ...(typeof d.recent === "number" ? { recent: d.recent } : {}),
   };
 }
 

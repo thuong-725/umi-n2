@@ -27,6 +27,10 @@ export function setDone(id: number, done: boolean) {
   set({ ...state, done: { ...state.done, [id]: done } });
 }
 
+export function setRecent(id: number) {
+  if (state.recent !== id) set({ ...state, recent: id });
+}
+
 export function setSettings(patch: Partial<Settings>) {
   set({ ...state, settings: { ...state.settings, ...patch } });
 }

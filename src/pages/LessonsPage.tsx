@@ -1,51 +1,10 @@
-import { LESSONS, WORD_BY_ID, lessonItemIds } from "../data";
-import { dueIds } from "../lib/leitner";
-import { isDone, last7, setDone, streak, useProgress } from "../lib/store";
-import { dayKey } from "../lib/util";
+import { LESSONS, lessonItemIds } from "../data";
+import { isDone, setDone, useProgress } from "../lib/store";
 import type { Lesson } from "../lib/types";
 import { toast } from "../components/ui";
-import type { Go } from "../nav";
-
-const DOW = ["CN", "T2", "T3", "T4", "T5", "T6", "T7"];
-
-function TodayCard({ go }: { go: Go }) {
-  const p = useProgress();
-  const today = dayKey();
-  const due = dueIds(p.boxes, today).filter((id) => WORD_BY_ID.has(id));
-  const s = streak(p, today);
-  const week = last7(p, today);
-  const max = Math.max(5, ...week.map((d) => d.count));
-  return (
-    <section className="glass today" aria-label="Hôm nay">
-      <div>
-        <h2>Hôm nay cần ôn: <span className="n">{due.length}</span> từ</h2>
-        <div className="streak-row">
-          <span className="flame">🔥 {s} ngày liên tiếp</span>
-          <div className="chart" role="img" aria-label={"Số từ đã ôn 7 ngày qua: " + week.map((d) => d.count).join(", ")}>
-            {week.map((d, i) => {
-              const [y, m, dd] = d.day.split("-").map(Number);
-              return (
-                <div key={d.day} className={i === 6 ? "td" : ""} title={`${d.day}: ${d.count} từ`}>
-                  <span>{d.count || ""}</span>
-                  <i style={{ height: `${(d.count / max) * 40}px` }} />
-                  <span>{DOW[new Date(y, m - 1, dd).getDay()]}</span>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-      </div>
-      <button
-        className="go"
-        style={{ margin: 0 }}
-        disabled={!due.length}
-        onClick={() => go({ name: "quiz", lessons: [], mode: "mix", ids: due, title: "Ôn tập hôm nay" })}
-      >
-        {due.length ? "Ôn ngay" : "Đã ôn xong 🎉"}
-      </button>
-    </section>
-  );
-}
+import { PageHeader } from "../components/kit";
+import { useTitle } from "../layout/Layout";
+import { useGo, type Go } from "../nav";
 
 function LessonCard({ l, go }: { l: Lesson; go: Go }) {
   const p = useProgress();
@@ -131,7 +90,9 @@ function LessonCard({ l, go }: { l: Lesson; go: Go }) {
   );
 }
 
-export function Home({ go }: { go: Go }) {
+export function LessonsPage() {
+  useTitle("Học bài");
+  const go = useGo();
   const p = useProgress();
   const learning = LESSONS.filter((l) => !isDone(l, p));
   const learned = LESSONS.filter((l) => isDone(l, p));
@@ -139,7 +100,7 @@ export function Home({ go }: { go: Go }) {
   const learnedGrammar = learned.filter((l) => l.kind === "grammar");
   return (
     <section className="wrap screen">
-      <TodayCard go={go} />
+      <PageHeader title="Học bài" sub="Học bài mới bằng flashcard và trò chơi, bấm “Học xong” để chuyển sang ôn tập." />
       <div className="sh"><h2>Đang học</h2><span>{learning.length}</span></div>
       {learning.length ? learning.map((l) => <LessonCard key={l.id} l={l} go={go} />) : (
         <div className="glass empty">Chưa có bài mới. Gửi thêm ảnh từ vựng để tạo bài tiếp theo.</div>

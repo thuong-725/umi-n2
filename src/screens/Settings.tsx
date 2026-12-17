@@ -4,9 +4,12 @@ import { speak, useSpeech } from "../lib/speech";
 import { setSettings, useProgress } from "../lib/store";
 import type { Settings as S } from "../lib/storage";
 import type { Lang } from "../lib/types";
-import type { Go } from "../nav";
+import { useTitle } from "../layout/Layout";
+import { useGo } from "../nav";
 
-export function Settings({ go }: { go: Go }) {
+export function Settings() {
+  useTitle("Cài đặt");
+  const go = useGo();
   const { settings: s } = useProgress();
   const { available, voice } = useSpeech();
   return (
