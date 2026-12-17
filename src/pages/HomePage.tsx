@@ -54,7 +54,7 @@ export function HomePage() {
   return (
     <div className="wrap screen home">
       <div className="hello">
-        <h1>Chào bạn 🌸</h1>
+        <h1>Chào bạn {p.settings.skin === "ocean" ? "🐠" : "🌸"}</h1>
         <p>Hôm nay mình học tiếp nhé. Mỗi ngày một chút là đủ.</p>
       </div>
       <div className="home-top">

@@ -119,6 +119,12 @@ export function Layout() {
     if (settings.theme === "auto") el.removeAttribute("data-theme");
     else el.setAttribute("data-theme", settings.theme);
   }, [settings.theme]);
+  useEffect(() => {
+    const el = document.documentElement;
+    if (settings.skin === "ocean") el.setAttribute("data-skin", "ocean");
+    else el.removeAttribute("data-skin");
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", settings.skin === "ocean" ? "#1a86cc" : "#e2588a");
+  }, [settings.skin]);
 
   const end = (to: string) => to === "/";
   return (
@@ -127,7 +133,7 @@ export function Layout() {
       <a className="skip" href="#main">Bỏ qua menu</a>
       <header className="topbar">
         <div className="topbar-in">
-          <Link to="/" className="brand" aria-label="Umi · về trang chủ"><Logo /></Link>
+          <Link to="/" className="brand" aria-label="Umi · về trang chủ"><Logo skin={settings.skin} /></Link>
           <nav className="mainnav" aria-label="Menu chính">
             {NAV.map((n) => (
               <NavLink key={n.to} to={n.to} end={end(n.to)} className={({ isActive }) => (isActive ? "active" : "") + (n.extra ? " nav-extra" : "")}>{n.label}</NavLink>
@@ -146,7 +152,7 @@ export function Layout() {
       </main>
       <footer className="foot">
         <div className="wrap foot-in">
-          <span>🌸 <b>Umi</b> · Học tiếng Nhật N2</span>
+          <span>{settings.skin === "ocean" ? "🌊" : "🌸"} <b>Umi</b> · Học tiếng Nhật N2</span>
           <nav aria-label="Liên kết chân trang">
             <Link to="/hoc-bai">Học bài</Link>
             <Link to="/luyen-tap">Luyện tập</Link>

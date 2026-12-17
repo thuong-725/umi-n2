@@ -1,3 +1,5 @@
+import { FishSvg } from "./Effects";
+import type { Skin } from "../lib/storage";
 /** Hoa anh đào 5 cánh, mỗi cánh có khía ở đầu. */
 export function Blossom({ size = 30 }: { size?: number }) {
   const petal = "M0 0 C-7 -5 -10 -13 -6 -20 L0 -16.5 L6 -20 C10 -13 7 -5 0 0Z";
@@ -12,10 +14,10 @@ export function Blossom({ size = 30 }: { size?: number }) {
   );
 }
 
-export function Logo() {
+export function Logo({ skin = "sakura" }: { skin?: Skin }) {
   return (
     <span className="logo">
-      <Blossom />
+      {skin === "ocean" ? <span className="logo-fish"><FishSvg body="#ff8a3d" fin="#e8661c" stripe="#fff" size={34} /></span> : <Blossom />}
       <span className="logo-t">
         <b>Umi</b>
         <small>Học tiếng Nhật N2</small>

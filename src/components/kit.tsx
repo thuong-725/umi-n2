@@ -1,6 +1,7 @@
 import { useEffect, useRef, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { Link } from "react-router-dom";
+import { useProgress } from "../lib/progressStore";
 
 /** Bộ component dùng chung cho các trang. */
 export function PageHeader({ title, sub, right }: { title: ReactNode; sub?: ReactNode; right?: ReactNode }) {
@@ -28,7 +29,9 @@ export function ProgressBar({ value, max, label }: { value: number; max: number;
   );
 }
 
-export function EmptyState({ icon = "🌸", title, children }: { icon?: string; title: ReactNode; children?: ReactNode }) {
+export function EmptyState({ icon, title, children }: { icon?: string; title: ReactNode; children?: ReactNode }) {
+  const ocean = useProgress().settings.skin === "ocean";
+  icon ??= ocean ? "🐚" : "🌸";
   return (
     <div className="glass empty-st">
       <div className="ico" aria-hidden="true">{icon}</div>

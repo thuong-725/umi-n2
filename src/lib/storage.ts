@@ -4,7 +4,9 @@ import type { Lang } from "./types";
 export const STORAGE_KEY = "n2-progress";
 export const CURRENT_VERSION = 3;
 
-export type Effect = "sakura" | "snow" | "glitter" | "snowGlitter" | "off";
+export type Effect = "sakura" | "ocean" | "snow" | "glitter" | "snowGlitter" | "off";
+/** Bảng màu: hồng hoa anh đào hoặc xanh biển. */
+export type Skin = "sakura" | "ocean";
 
 export type Settings = {
   lang: Lang;
@@ -13,6 +15,7 @@ export type Settings = {
   theme: "auto" | "light" | "dark";
   /** hiệu ứng nền */
   effect: Effect;
+  skin: Skin;
 };
 
 /** Lịch sử đúng/sai của một từ hoặc mẫu ngữ pháp. */
@@ -58,7 +61,7 @@ export type Progress = {
   recent?: number;
 };
 
-export const DEFAULT_SETTINGS: Settings = { lang: "vi", rate: 0.85, autoRead: false, theme: "auto", effect: "sakura" };
+export const DEFAULT_SETTINGS: Settings = { lang: "vi", rate: 0.85, autoRead: false, theme: "auto", effect: "sakura", skin: "sakura" };
 
 export const emptyProgress = (): Progress => ({
   version: CURRENT_VERSION,

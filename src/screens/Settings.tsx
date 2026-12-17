@@ -25,6 +25,17 @@ export function SettingsSections() {
         <Chips<S["theme"]> items={[["auto", "Theo máy"], ["light", "☀️ Sáng"], ["dark", "🌙 Tối"]]} value={s.theme} onChange={(theme) => setSettings({ theme })} />
       </div>
       <div className="set-row">
+        <div className="lbl">Chủ đề màu</div>
+        <Chips<S["skin"]>
+          items={[["sakura", "🌸 Hoa anh đào (hồng)"], ["ocean", "🌊 Biển cả (xanh)"]]}
+          value={s.skin}
+          onChange={(skin) =>
+            // Đổi chủ đề thì đổi luôn hiệu ứng nền đi kèm (nếu đang dùng hiệu ứng của chủ đề kia).
+            setSettings({ skin, ...(s.effect === "sakura" || s.effect === "ocean" ? { effect: skin } : {}) })
+          }
+        />
+      </div>
+      <div className="set-row">
         <div className="lbl">Hiệu ứng nền</div>
         <Chips<S["effect"]> items={EFFECTS} value={s.effect} onChange={(effect) => setSettings({ effect })} />
       </div>
