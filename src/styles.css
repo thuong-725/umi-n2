@@ -706,7 +706,7 @@ body.has-player .foot{padding-bottom:120px}
 
 /* ===== Chủ đề Biển cả: trời xanh, biển xanh ===== */
 :root[data-skin=ocean]{
-  --bg:light-dark(#f2fbff,#06192b);--ink:light-dark(#11324a,#e4f3ff);--mut:light-dark(#527690,#90b4cb);
+  --bg:light-dark(#f2fbff,#06192b);--ink:light-dark(#11324a,#e4f3ff);--mut:light-dark(#3d6680,#a3c3d8);
   --pink:light-dark(#1683c9,#4cc3f5);--pinkbg:light-dark(#dcf1fd,#103552);--line:light-dark(#c3e4f6,#1d4866);
   --card:light-dark(rgba(255,255,255,.6),rgba(10,40,64,.62));
   --acc1:#3fb2ef;--acc2:#1784cb;--accd:#0e5e95;--acc-rgb:23,132,203;--sh-rgb:50,135,195;--sh2-rgb:140,200,235;--sh3-rgb:60,160,190;
@@ -759,3 +759,9 @@ body.has-player .foot{padding-bottom:120px}
 #sea .weed{bottom:4vh}
 @media (max-width:700px){#sea .fish:nth-of-type(n+6){display:none}}
 @media (prefers-reduced-motion:reduce){#sea .fish,#sea .bub,#sea .jelly{display:none}}
+/* Biển cả: chữ nằm trên sóng vẫn dễ đọc */
+:root[data-skin=ocean] .foot{background:light-dark(rgba(255,255,255,.86),rgba(6,25,43,.88));backdrop-filter:blur(12px) saturate(1.3);-webkit-backdrop-filter:blur(12px) saturate(1.3);border-top:1px solid var(--line);color:var(--ink)}
+:root[data-skin=ocean] .foot small{color:var(--mut)}
+:root[data-skin=ocean] .foot a{color:var(--pink);font-weight:600}
+:root[data-skin=ocean] main{text-shadow:0 0 2px var(--bg),0 0 6px var(--bg),0 0 12px var(--bg)}
+:root[data-skin=ocean] main :is(.glass,button,.btn,.chip,.go,.opt,.tile,input,textarea,select,.tag,.pill){text-shadow:none}
