@@ -149,6 +149,8 @@ test.describe("học (tiến độ lưu trên máy)", () => {
 
   test("thi thử: nộp bài và xem trong lịch sử", async ({ page }) => {
     await page.goto("/luyen-tap");
+    // máy mới chưa có bài nào xong: tự chọn Bài 1 làm phạm vi
+    await page.getByRole("checkbox", { name: "Chọn bài 1", exact: true }).check();
     await page.getByRole("button", { name: "Bắt đầu thi thử" }).click();
     await expect(page).toHaveURL(/thi-thu/);
     await page.locator(".opts .opt").first().click();
