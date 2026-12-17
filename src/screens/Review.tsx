@@ -76,14 +76,17 @@ export function ReviewSetup({ lessons, go }: { lessons: number[]; go: Go }) {
 /* ======================= Màn hình làm bài ======================= */
 type Item = { w: Word; type: QType };
 
-export function Quiz({ lessons, mode, ids, title, go }: { lessons: number[]; mode: QuizMode; ids: string[]; title: string; go: Go }) {
+export function Quiz({ lessons, mode, ids, title, go, scope: scopeIds }: { lessons: number[]; mode: QuizMode; ids: string[]; title: string; go: Go; scope?: string[] }) {
   const p = useProgress();
   const lang = p.settings.lang;
   const { available } = useSpeech();
   const scope = useMemo(() => {
+    // Bộ chuyên đề (ví dụ Katakana) lấy đáp án nhiễu trong chính bộ đó, để không lộ đáp án.
+    const own = (scopeIds ?? []).map((id) => WORD_BY_ID.get(id)).filter((w): w is Word => !!w);
+    if (own.length >= 12) return own;
     const ws = wordsOf(lessons);
     return ws.length >= 12 ? ws : ALL_WORDS;
-  }, [lessons]);
+  }, [lessons, scopeIds]);
   const make = () => shuffle(ids.map((id) => WORD_BY_ID.get(id)!).filter(Boolean)).map((w) => ({ w, type: pickType(w, mode, available) }));
 
   const [run, setRun] = useState(0);

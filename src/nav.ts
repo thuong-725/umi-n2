@@ -28,7 +28,7 @@ export const ACT_PATH = {
   mix: "on-tap",
 } as const;
 
-export type QuizState = { lessons: number[]; mode: QuizMode; ids: string[]; title: string; back?: string };
+export type QuizState = { lessons: number[]; mode: QuizMode; ids: string[]; title: string; back?: string; scope?: string[] };
 
 export function pathOf(s: Screen): string {
   const one = "lessons" in s && s.lessons.length === 1 ? s.lessons[0] : null;
@@ -67,7 +67,7 @@ export function useGo(): Go {
       if (s.name === "quiz") {
         const prev = loc.state as QuizState | null;
         const back = loc.pathname === "/lam-bai" ? prev?.back : loc.pathname + loc.search;
-        const st: QuizState = { lessons: s.lessons, mode: s.mode, ids: s.ids, title: s.title, back };
+        const st: QuizState = { lessons: s.lessons, mode: s.mode, ids: s.ids, title: s.title, back, scope: prev?.scope };
         nav("/lam-bai", { state: st });
       } else nav(pathOf(s));
     },

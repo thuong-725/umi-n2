@@ -211,3 +211,15 @@ describe("tìm Kanji", async () => {
     for (const k of K) for (const w of k.words) expect(w.w).toContain(k.char);
   });
 });
+
+describe("chuyên đề", async () => {
+  const { MISSING, TOPICS } = await import("../data/topics");
+  it("mọi từ trong chuyên đề đều có trong dữ liệu", () => {
+    expect(MISSING).toEqual([]);
+  });
+  it("bộ Katakana trọng tâm có đủ 80 từ, không trùng", () => {
+    const ws = TOPICS.find((t) => t.slug === "katakana")!.sections[0].words;
+    expect(ws).toHaveLength(80);
+    expect(new Set(ws.map((w) => w.id)).size).toBe(80);
+  });
+});

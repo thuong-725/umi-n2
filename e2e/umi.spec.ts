@@ -64,6 +64,15 @@ test.describe("khách (chưa đăng nhập)", () => {
     await expect(page.getByRole("link", { name: /^調 / })).toBeVisible();
   });
 
+  test("Chuyên đề Katakana: xem danh sách và luyện tập", async ({ page }) => {
+    await page.goto("/chuyen-de");
+    await page.getByRole("link", { name: /Từ Katakana/ }).click();
+    await expect(page).toHaveURL(/\/chuyen-de\/katakana$/);
+    await expect(page.getByRole("list", { name: "Katakana N2 trọng tâm" }).getByRole("listitem")).toHaveCount(80);
+    await page.getByRole("button", { name: "🎯 Luyện cả bộ" }).click();
+    await expect(page).toHaveURL(/\/lam-bai$/);
+  });
+
   test("thi thử: nộp bài và xem trong lịch sử", async ({ page }) => {
     await page.goto("/luyen-tap");
     await page.getByRole("button", { name: "Bắt đầu thi thử" }).click();
