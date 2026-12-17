@@ -1,7 +1,6 @@
 import { useState } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import { LESSONS, WORD_BY_ID, lessonWords } from "../data";
-import { useAuth } from "../lib/auth";
 import { isDone, useProgress } from "../lib/progressStore";
 import type { Word } from "../lib/types";
 import { Check, EmptyState, PageHeader } from "../components/kit";
@@ -65,7 +64,6 @@ function Group({ id, icon, title, desc, words, empty }: { id: string; icon: stri
 export function NeedReviewPage() {
   useTitle("Từ cần ôn");
   const p = useProgress();
-  const { user } = useAuth();
   const due = useDue().map((id) => WORD_BY_ID.get(id)!).filter(Boolean);
   const weak = Object.keys(p.weak).filter((id) => p.weak[id] > 0 && WORD_BY_ID.has(id)).map((id) => WORD_BY_ID.get(id)!).sort((a, b) => p.weak[b.id] - p.weak[a.id]);
   const unknown = LESSONS.filter((l) => l.kind === "vocab" && isDone(l, p)).flatMap(lessonWords).filter((w) => !p.known[w.id]);
@@ -73,7 +71,6 @@ export function NeedReviewPage() {
   return (
     <div className="wrap screen">
       <PageHeader title="Từ cần ôn" sub="Tích chọn vài từ để ôn riêng, hoặc ôn cả nhóm." />
-      {!user && <p className="notice">Bạn đang học ở chế độ khách: danh sách này lấy từ tiến độ lưu trên máy. <Link to="/dang-nhap" state={{ from: "/can-on" }}>Đăng nhập</Link> để đồng bộ trên mọi thiết bị.</p>}
       {none ? (
         <EmptyState icon="🎉" title="Chưa có từ nào cần ôn">Học thêm bài mới hoặc làm bài luyện tập, Umi sẽ nhắc bạn ôn đúng lúc.</EmptyState>
       ) : (

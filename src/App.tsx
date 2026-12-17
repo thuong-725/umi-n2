@@ -1,4 +1,4 @@
-import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import { Layout } from "./layout/Layout";
 import { LessonActivity, MultiGrammar, MultiReview, QuizPage } from "./pages/Activity";
 import { HomePage } from "./pages/HomePage";
@@ -11,8 +11,6 @@ import { TopicPage, TopicsPage } from "./pages/TopicsPage";
 import { ListeningPage } from "./pages/ListeningPage";
 import { NeedReviewPage } from "./pages/NeedReview";
 import { ExamPage, HistoryPage, PracticePage, SessionPage } from "./pages/Practice";
-import { ForgotPage, LoginPage, RegisterPage, RequireAuth, ResetPage } from "./pages/Auth";
-import { AccountPage } from "./pages/Account";
 import { NotFound } from "./pages/Placeholder";
 import { Settings } from "./screens/Settings";
 
@@ -43,11 +41,10 @@ export function App() {
           <Route path="luyen-tap/thi-thu" element={<ExamPage />} />
           <Route path="luyen-tap/lich-su" element={<HistoryPage />} />
           <Route path="luyen-tap/lich-su/:sid" element={<SessionPage />} />
-          <Route path="dang-nhap" element={<LoginPage />} />
-          <Route path="dang-ky" element={<RegisterPage />} />
-          <Route path="quen-mat-khau" element={<ForgotPage />} />
-          <Route path="dat-lai-mat-khau" element={<ResetPage />} />
-          <Route path="tai-khoan" element={<RequireAuth><AccountPage /></RequireAuth>} />
+          {/* Đã bỏ đăng nhập: link cũ đưa về trang chủ. */}
+          {["dang-nhap", "dang-ky", "quen-mat-khau", "dat-lai-mat-khau", "tai-khoan"].map((p) => (
+            <Route key={p} path={p} element={<Navigate to="/" replace />} />
+          ))}
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>

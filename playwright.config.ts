@@ -1,13 +1,4 @@
 import { defineConfig, devices } from "@playwright/test";
-import fs from "node:fs";
-
-// Đọc .env.local (nếu có) để biết đã cấu hình Supabase / tài khoản test chưa
-if (fs.existsSync(".env.local")) {
-  for (const line of fs.readFileSync(".env.local", "utf8").split(/\r?\n/)) {
-    const m = line.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*)\s*$/);
-    if (m && !(m[1] in process.env)) process.env[m[1]] = m[2].replace(/^["']|["']$/g, "");
-  }
-}
 
 const PORT = 5199;
 export default defineConfig({

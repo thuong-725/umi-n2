@@ -6,9 +6,7 @@ import type { Lesson } from "./types";
 
 /**
  * progressStore: nơi duy nhất các component đọc/ghi tiến độ.
- * Trạng thái nằm trong bộ nhớ (giao diện cập nhật ngay), còn việc lưu do "backend" đảm nhận:
- *  - LocalStore: khách, lưu localStorage.
- *  - SupabaseStore (lib/sync.ts): đã đăng nhập, lưu bản sao trên máy + gom thay đổi gửi lên Supabase.
+ * Trạng thái nằm trong bộ nhớ (giao diện cập nhật ngay) và được lưu vào localStorage của trình duyệt.
  */
 
 /** Những gì vừa đổi, để backend từ xa chỉ gửi phần cần thiết. */
@@ -52,15 +50,7 @@ const subscribe = (l: () => void) => {
   return () => listeners.delete(l);
 };
 
-/** Đổi nơi lưu (khi đăng nhập/đăng xuất) và nạp tiến độ tương ứng. */
-export function useBackend(b: Backend, p: Progress) {
-  backend = b;
-  state = p;
-  emit();
-}
-export const getBackend = () => backend;
-
-/** Thay toàn bộ tiến độ (khi tải từ Supabase hoặc gộp dữ liệu khách). */
+/** Thay toàn bộ tiến độ. */
 export function replaceProgress(p: Progress, change: Change = { all: true }, persist = true) {
   state = p;
   if (persist) backend.save(state, change);

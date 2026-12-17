@@ -2,7 +2,6 @@ import { Link } from "react-router-dom";
 import { ALL_WORDS, LESSONS, lessonItemIds } from "../data";
 import { ProgressBar, Stat } from "../components/kit";
 import { TodayCard, WeekChart } from "../components/TodayCard";
-import { useAuth } from "../lib/auth";
 import { isDone, streak, useProgress } from "../lib/progressStore";
 import { dayKey } from "../lib/util";
 import { useTitle } from "../layout/Layout";
@@ -48,7 +47,6 @@ function ContinueCard() {
 export function HomePage() {
   useTitle("Trang chủ");
   const p = useProgress();
-  const { user } = useAuth();
   const vocabIds = ALL_WORDS.map((w) => w.id);
   const knownWords = vocabIds.filter((id) => p.known[id]).length;
   const doneN = LESSONS.filter((l) => isDone(l, p)).length;
@@ -56,7 +54,7 @@ export function HomePage() {
   return (
     <div className="wrap screen home">
       <div className="hello">
-        <h1>Chào {user?.displayName ?? "Umi"} 🌸</h1>
+        <h1>Chào bạn 🌸</h1>
         <p>Hôm nay mình học tiếp nhé. Mỗi ngày một chút là đủ.</p>
       </div>
       <div className="home-top">

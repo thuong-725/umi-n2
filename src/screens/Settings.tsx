@@ -4,12 +4,11 @@ import { Chips, LANG_LABEL, toast } from "../components/ui";
 import { Modal, PageHeader } from "../components/kit";
 import { speak, useSpeech } from "../lib/speech";
 import { getProgress, resetProgress, setSettings, useProgress } from "../lib/progressStore";
-import { getAuth, viError } from "../lib/auth";
 import type { Settings as S } from "../lib/storage";
 import type { Lang } from "../lib/types";
 import { useTitle } from "../layout/Layout";
 
-/** Các mục cài đặt học (dùng ở /cai-dat và /tai-khoan). */
+/** Các mục cài đặt học (trang /cai-dat). */
 export function SettingsSections() {
   const { settings: s } = useProgress();
   const { available, voice } = useSpeech();
@@ -60,8 +59,7 @@ export function DataSection() {
   const [step, setStep] = useState(0);
   const [busy, setBusy] = useState(false);
   const exportJson = () => {
-    const u = getAuth().user;
-    const data = { app: "Umi", exportedAt: new Date().toISOString(), account: u ? { email: u.email, displayName: u.displayName } : null, progress: getProgress() };
+    const data = { app: "Umi", exportedAt: new Date().toISOString(), progress: getProgress() };
     const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
@@ -76,7 +74,7 @@ export function DataSection() {
       toast("Đã đặt lại toàn bộ tiến độ.");
       setStep(0);
     } catch (e) {
-      toast(viError(e));
+      toast(e instanceof Error ? e.message : "Có lỗi xảy ra, thử lại nhé.");
     } finally {
       setBusy(false);
     }
@@ -95,7 +93,7 @@ export function DataSection() {
         onClose={() => setStep(0)}
         actions={<><button className="sec" onClick={() => setStep(0)}>Huỷ</button><button className="danger" onClick={() => setStep(2)}>Tiếp tục</button></>}
       >
-        Mọi từ đã thuộc, lịch ôn tập, bài đã xong và lịch sử luyện tập sẽ bị xoá{getAuth().user ? " trên mọi thiết bị" : " trên máy này"}. Cài đặt được giữ lại.
+        Mọi từ đã thuộc, lịch ôn tập, bài đã xong và lịch sử luyện tập sẽ bị xoá trên máy này. Cài đặt được giữ lại.
       </Modal>
       <Modal
         open={step === 2}
