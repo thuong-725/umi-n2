@@ -96,6 +96,20 @@ test.describe("khách (chưa đăng nhập)", () => {
     else await page.getByRole("navigation", { name: "Menu chính" }).first().getByRole("link", { name: "Kanji" }).click();
     await expect(page).toHaveURL(/\/kanji$/);
     await expect(disc).toBeVisible();
+    // trang khác: bấm đĩa chỉ mở hộp điều khiển, không có video
+    await disc.click();
+    await expect(page.getByRole("button", { name: "Thu nhỏ thành đĩa" })).toBeVisible();
+    const vb = await page.locator(".gp-video").boundingBox();
+    expect(vb === null || vb.x < 0).toBe(true);
+    await page.getByRole("button", { name: "Thu nhỏ thành đĩa" }).click();
+    // kéo đĩa sang chỗ khác
+    const before = (await disc.boundingBox())!;
+    await page.mouse.move(before.x + before.width / 2, before.y + before.height / 2);
+    await page.mouse.down();
+    for (let i = 1; i <= 8; i++) await page.mouse.move(before.x + before.width / 2 - i * 15, before.y + before.height / 2 - i * 25);
+    await page.mouse.up();
+    const after = (await disc.boundingBox())!;
+    expect(before.y - after.y).toBeGreaterThan(100);
     await page.getByRole("button", { name: "Tắt nhạc" }).click();
     await expect(disc).toBeHidden();
     // danh sách được lưu lại sau khi tải lại trang

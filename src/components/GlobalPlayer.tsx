@@ -1,5 +1,45 @@
-import { useEffect, useRef } from "react";
-import { Link } from "react-router-dom";
+import { useEffect, useRef, useState } from "react";
+import { Link, useLocation } from "react-router-dom";
+
+/** Vị trí góc trên-trái của đĩa (px). */
+type Pos = { x: number; y: number };
+const POS_KEY = "umi-disc-pos-v2";
+const DISC = 72;
+const clampPos = (p: Pos): Pos => ({
+  x: Math.min(Math.max(p.x, 6), innerWidth - DISC - 6),
+  y: Math.min(Math.max(p.y, 6), innerHeight - DISC - 6),
+});
+/** Neo khung theo góc gần đĩa nhất, để hộp điều khiển mở về phía còn chỗ trống. */
+function anchor(p: Pos) {
+  const left = p.x + DISC / 2 < innerWidth / 2;
+  const top = p.y + DISC / 2 < innerHeight / 2;
+  return {
+    cls: " placed" + (left ? " left" : "") + (top ? " down" : ""),
+    style: {
+      // Giới hạn bề rộng hộp điều khiển trên máy tính; trên điện thoại hộp trải ngang, đặt sát trên/dưới đĩa.
+      "--gp-max": `${Math.max(240, left ? innerWidth - p.x - 12 : p.x + DISC - 12)}px`,
+      "--gp-top": top ? `${p.y + DISC + 8}px` : "auto",
+      "--gp-bot": top ? "auto" : `${innerHeight - p.y + 8}px`,
+      ...(left ? { left: p.x, right: "auto" } : { right: innerWidth - p.x - DISC, left: "auto" }),
+      ...(top ? { top: p.y, bottom: "auto" } : { bottom: innerHeight - p.y - DISC, top: "auto" }),
+    } as unknown as React.CSSProperties,
+  };
+}
+function readPos(): Pos | null {
+  try {
+    const p = JSON.parse(localStorage.getItem(POS_KEY) ?? "null") as Pos | null;
+    return p && Number.isFinite(p.x) && Number.isFinite(p.y) ? clampPos(p) : null;
+  } catch {
+    return null;
+  }
+}
+function savePos(p: Pos) {
+  try {
+    localStorage.setItem(POS_KEY, JSON.stringify(p));
+  } catch {
+    /* bỏ qua */
+  }
+}
 import {
   CAT_LABEL, closePlayer, getPlayer, isStudy, setExpanded, setPlayerError, setPlaying, setRate, step, toggleRepeat, usePlayer, type Track,
 } from "../lib/player";
@@ -24,6 +64,52 @@ export function GlobalPlayer() {
   const yt = useRef<YTPlayer | null>(null);
   const loaded = useRef<string | null>(null);
   const cur = s.current;
+  const onListen = useLocation().pathname === "/luyen-nghe";
+
+  // Rời trang Luyện nghe thì thu video lại thành đĩa (nhạc vẫn phát).
+  useEffect(() => {
+    if (!onListen && getPlayer().expanded) setExpanded(false);
+  }, [onListen]);
+
+  // ---- Kéo thả đĩa; vị trí (khoảng cách tới mép phải / dưới) được nhớ lại ----
+  const box = useRef<HTMLDivElement>(null);
+  const [pos, setPos] = useState<Pos | null>(readPos);
+  const [dragging, setDragging] = useState(false);
+  const drag = useRef<{ x: number; y: number; px: number; py: number; id: number } | null>(null);
+  const moved = useRef(false);
+  const onDown = (e: React.PointerEvent<HTMLButtonElement>) => {
+    if (e.button !== 0) return;
+    const rc = e.currentTarget.getBoundingClientRect();
+    // Đĩa trên điện thoại nhỏ hơn DISC: căn giữa để toạ độ khớp với kích thước chuẩn.
+    drag.current = { x: e.clientX, y: e.clientY, px: rc.left - (DISC - rc.width) / 2, py: rc.top - (DISC - rc.height) / 2, id: e.pointerId };
+    moved.current = false;
+    e.currentTarget.setPointerCapture(e.pointerId); // vẫn nhận sự kiện khi con trỏ ra khỏi đĩa
+  };
+  const onMove = (e: React.PointerEvent<HTMLButtonElement>) => {
+    const d = drag.current;
+    if (!d || d.id !== e.pointerId) return;
+    const dx = e.clientX - d.x, dy = e.clientY - d.y;
+    if (!moved.current) {
+      if (Math.hypot(dx, dy) < 6) return;
+      moved.current = true;
+      setDragging(true);
+    }
+    setPos(clampPos({ x: d.px + dx, y: d.py + dy }));
+  };
+  const onUp = (e: React.PointerEvent<HTMLButtonElement>) => {
+    if (!drag.current || drag.current.id !== e.pointerId) return;
+    drag.current = null;
+    if (moved.current) {
+      setDragging(false);
+      setPos((p) => (p ? (savePos(p), p) : p));
+      setTimeout(() => (moved.current = false), 0); // để onClick ngay sau đó bỏ qua
+    }
+  };
+  useEffect(() => {
+    const fit = () => setPos((p) => (p ? clampPos(p) : p));
+    addEventListener("resize", fit);
+    return () => removeEventListener("resize", fit);
+  }, []);
 
   // Nạp track hiện tại vào trình phát (tạo trình phát ở lần đầu).
   useEffect(() => {
@@ -126,25 +212,39 @@ export function GlobalPlayer() {
   const many = s.queue.length > 1;
   const thumb = cur ? ytThumb(cur.ref) : null;
   const open = s.expanded;
+  // Video chỉ hiện ở trang Luyện nghe; trang khác chỉ có hộp điều khiển nhỏ (nhạc vẫn chạy).
+  const video = open && onListen;
+  const ti = open ? 0 : -1;
+  const at = pos ? anchor(pos) : null;
 
   return (
-    <div className={"gp" + (open ? " open" : "")} role="region" aria-label="Trình phát nhạc" hidden={!cur}>
-      {/* Bảng điều khiển: khi đóng vẫn giữ video trong trang (đẩy ra ngoài màn hình) để nhạc không bị tắt. */}
+    <div
+      ref={box}
+      className={"gp" + (open ? " open" : "") + (video ? "" : " novideo") + (at?.cls ?? "")}
+      style={at?.style}
+      role="region"
+      aria-label="Trình phát nhạc"
+      hidden={!cur}
+    >
+      {/* Khi đóng hoặc ở trang khác, video vẫn nằm trong trang (đẩy ra ngoài màn hình) để nhạc không bị tắt. */}
       <div className="gp-panel glass" aria-hidden={!open}>
         <div className="gp-video" ref={host} />
         {cur && (
           <div className="gp-bar">
-            <Link className="gp-info" to={`/luyen-nghe${cur.cat === "hoi-thoai" ? "" : `?loai=${cur.cat}`}`} title={cur.title} tabIndex={open ? 0 : -1}>
+            <Link className="gp-info" to={`/luyen-nghe${cur.cat === "hoi-thoai" ? "" : `?loai=${cur.cat}`}`} title={cur.title} tabIndex={ti}>
               <b>{cur.title}</b>
               <span>{s.error ?? CAT_LABEL[cur.cat] + (s.playing ? " · đang phát" : " · tạm dừng")}</span>
             </Link>
             <div className="gp-ctl">
-              {many && <button className="gp-b" tabIndex={open ? 0 : -1} aria-label="Bài trước" onClick={() => step(-1)}>⏮</button>}
-              <button className="gp-b gp-main" tabIndex={open ? 0 : -1} aria-label={s.playing ? "Tạm dừng" : "Phát"} onClick={toggle}>{s.playing ? "⏸" : "▶"}</button>
-              {many && <button className="gp-b" tabIndex={open ? 0 : -1} aria-label="Bài tiếp" onClick={() => step(1)}>⏭</button>}
-              <button className={"gp-b" + (s.repeat ? " on" : "")} tabIndex={open ? 0 : -1} aria-label="Lặp lại bài này" aria-pressed={s.repeat} onClick={toggleRepeat}>🔁</button>
-              {isStudy(cur.cat) && <button className="gp-b gp-rate" tabIndex={open ? 0 : -1} aria-label="Tốc độ phát" onClick={nextRate}>{s.rate}×</button>}
-              <button className="gp-b" tabIndex={open ? 0 : -1} aria-label="Thu nhỏ thành đĩa" onClick={() => setExpanded(false)}>▾</button>
+              {many && <button className="gp-b" tabIndex={ti} aria-label="Bài trước" onClick={() => step(-1)}>⏮</button>}
+              <button className="gp-b gp-main" tabIndex={ti} aria-label={s.playing ? "Tạm dừng" : "Phát"} onClick={toggle}>{s.playing ? "⏸" : "▶"}</button>
+              {many && <button className="gp-b" tabIndex={ti} aria-label="Bài tiếp" onClick={() => step(1)}>⏭</button>}
+              <button className={"gp-b" + (s.repeat ? " on" : "")} tabIndex={ti} aria-label="Lặp lại bài này" aria-pressed={s.repeat} onClick={toggleRepeat}>🔁</button>
+              {isStudy(cur.cat) && video && <button className="gp-b gp-rate" tabIndex={ti} aria-label="Tốc độ phát" onClick={nextRate}>{s.rate}×</button>}
+              {!onListen && (
+                <Link className="gp-b gp-go" tabIndex={ti} to={`/luyen-nghe${cur.cat === "hoi-thoai" ? "" : `?loai=${cur.cat}`}`} aria-label="Mở trang Luyện nghe để xem video">📺</Link>
+              )}
+              <button className="gp-b" tabIndex={ti} aria-label="Thu nhỏ thành đĩa" onClick={() => setExpanded(false)}>▾</button>
             </div>
           </div>
         )}
@@ -152,10 +252,18 @@ export function GlobalPlayer() {
       {cur && (
         <div className="gp-dock">
           <button
-            className={"gp-disc" + (s.playing ? " spin" : "")}
+            className={"gp-disc" + (s.playing ? " spin" : "") + (dragging ? " drag" : "")}
             aria-label={open ? "Thu nhỏ trình phát" : `Mở trình phát: ${cur.title}`}
+            title="Bấm để mở · giữ và kéo để di chuyển"
             aria-expanded={open}
-            onClick={() => setExpanded(!open)}
+            onPointerDown={onDown}
+            onPointerMove={onMove}
+            onPointerUp={onUp}
+            onPointerCancel={onUp}
+            onClick={() => {
+              if (moved.current) return; // vừa kéo xong: không tính là bấm
+              setExpanded(!open);
+            }}
           >
             <span className="gp-vinyl" aria-hidden="true">
               <span className="gp-label" style={thumb ? { backgroundImage: `url(${thumb})` } : undefined} />
