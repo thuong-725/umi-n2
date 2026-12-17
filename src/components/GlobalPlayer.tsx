@@ -41,7 +41,7 @@ function savePos(p: Pos) {
   }
 }
 import {
-  CAT_LABEL, closePlayer, getPlayer, isStudy, setExpanded, setLoading, setNeedTap, setPlayerError, setPlaying, setRate, step, toggleRepeat, usePlayer, type Track,
+  CAT_LABEL, closePlayer, getPlayer, isStudy, setEngine, setExpanded, setLoading, setNeedTap, setPlayerError, setPlaying, setRate, step, toggleRepeat, usePlayer, type Track,
 } from "../lib/player";
 import { loadYouTubeApi, ytThumb, type YTPlayer } from "../lib/youtube";
 
@@ -143,61 +143,53 @@ export function GlobalPlayer() {
     return () => removeEventListener("resize", fit);
   }, []);
 
-  // Nạp track hiện tại vào trình phát (tạo trình phát ở lần đầu).
-  useEffect(() => {
-    if (!cur) {
-      yt.current?.destroy();
-      yt.current = null;
-      loaded.current = null;
-      if (host.current) host.current.innerHTML = "";
-      return;
-    }
-    if (loaded.current === cur.key) return;
-    let live = true;
-    const load = (p: YTPlayer, t: Track) => {
-      loaded.current = t.key;
+  // ---- Trình phát YouTube: tạo sẵn một lần (ẩn), giữ suốt phiên ----
+  // Tạo sẵn để khi bấm Phát, lệnh phát được gửi ngay trong lúc chạm: iPhone/iPad
+  // chặn tiếng nếu lệnh phát đến sau khi trình phát mới được tạo xong.
+  const created = useRef(false);
+  const load = (p: YTPlayer, t: Track) => {
+    loaded.current = t.key;
+    try {
       if (t.ref.kind === "playlist") p.loadPlaylist({ list: t.ref.list, listType: "playlist", index: 0 });
       else p.loadVideoById(t.ref.id);
-      startWatch();
-    };
-    if (yt.current) {
-      load(yt.current, cur);
-      return;
+    } catch {
+      setPlayerError("Không phát được video này.");
     }
+    startWatch();
+  };
+  useEffect(() => {
+    if (!(s.warm || cur) || created.current) return;
+    created.current = true;
     loadYouTubeApi().then(
       (YT) => {
-        if (!live || !host.current || yt.current) return;
+        if (!host.current) return;
         host.current.innerHTML = "";
         const el = document.createElement("div");
         host.current.appendChild(el);
-        const first = cur;
-        loaded.current = first.key;
-        yt.current = new YT.Player(el, {
+        new YT.Player(el, {
           host: "https://www.youtube-nocookie.com",
           width: "100%",
           height: "100%",
-          ...(first.ref.kind === "video" ? { videoId: first.ref.id } : {}),
-          playerVars: {
-            autoplay: 1,
-            playsinline: 1,
-            rel: 0,
-            ...(first.ref.kind === "playlist" ? { listType: "playlist", list: first.ref.list } : {}),
-            origin: location.origin,
-          },
+          playerVars: { playsinline: 1, rel: 0, origin: location.origin },
           events: {
             onReady: (e: { target: YTPlayer }) => {
-              e.target.setPlaybackRate(getPlayer().rate);
-              e.target.playVideo();
-              startWatch();
+              const p = e.target;
+              yt.current = p;
+              setEngine((t) => load(p, t));
+              // Đã bấm phát trước khi trình phát sẵn sàng: nạp luôn bài đó.
+              const c = getPlayer().current;
+              if (c && loaded.current !== c.key) load(p, c);
             },
             onStateChange: (e: { data: number; target: YTPlayer }) => {
               if (e.data === 1) {
                 setPlaying(true);
                 setPlayerError(null);
+                const st = getPlayer();
+                if (st.current && isStudy(st.current.cat)) e.target.setPlaybackRate(st.rate);
                 // Vừa chạm vào video để bật: nhạc giải trí hoặc đang ở trang khác thì thu lại thành đĩa.
                 if (tapped.current) {
                   tapped.current = false;
-                  const c = getPlayer().current;
+                  const c = st.current;
                   if (c && (!isStudy(c.cat) || !onListenRef.current)) setTimeout(() => setExpanded(false), 900);
                 }
               } else if (e.data === 2) setPlaying(false);
@@ -211,11 +203,29 @@ export function GlobalPlayer() {
           },
         });
       },
-      () => setPlayerError("Không tải được trình phát YouTube. Kiểm tra kết nối mạng."),
+      () => {
+        created.current = false;
+        if (getPlayer().current) setPlayerError("Không tải được trình phát YouTube. Kiểm tra kết nối mạng.");
+      },
     );
-    return () => {
-      live = false;
-    };
+  }, [s.warm, cur]);
+  useEffect(() => () => setEngine(null), []);
+
+  // Đổi bài mà chưa được nạp (dự phòng) / tắt nhạc thì dừng nhưng giữ trình phát.
+  useEffect(() => {
+    const p = yt.current;
+    if (!cur) {
+      clearInterval(watch.current);
+      loaded.current = null;
+      try {
+        p?.stopVideo();
+      } catch {
+        /* bỏ qua */
+      }
+      return;
+    }
+    if (p && loaded.current !== cur.key) load(p, cur);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [cur]);
 
   useEffect(() => {
@@ -265,11 +275,11 @@ export function GlobalPlayer() {
   return (
     <div
       ref={box}
-      className={"gp" + (open ? " open" : "") + (video ? "" : " novideo") + (at?.cls ?? "")}
+      className={"gp" + (cur ? "" : " empty") + (open ? " open" : "") + (video ? "" : " novideo") + (at?.cls ?? "")}
       style={at?.style}
       role="region"
       aria-label="Trình phát nhạc"
-      hidden={!cur}
+      aria-hidden={!cur}
     >
       {/* Khi đóng hoặc ở trang khác, video vẫn nằm trong trang (đẩy ra ngoài màn hình) để nhạc không bị tắt. */}
       <div className="gp-panel glass" aria-hidden={!open}>

@@ -1,7 +1,7 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { useSearchParams } from "react-router-dom";
-import { LISTEN_CATS, addTrack, play, playAll, removeTrack, renameTrack, tracksOf, usePlayer, type ListenCat, type Track } from "../lib/player";
-import { fetchYtTitle, isMix, loadYouTubeApi, ytThumb } from "../lib/youtube";
+import { LISTEN_CATS, addTrack, play, playAll, removeTrack, renameTrack, tracksOf, usePlayer, warmPlayer, type ListenCat, type Track } from "../lib/player";
+import { fetchYtTitle, isMix, ytThumb } from "../lib/youtube";
 import { EmptyState, PageHeader, Tabs } from "../components/kit";
 import { toast } from "../components/ui";
 import { useTitle } from "../layout/Layout";
@@ -91,7 +91,8 @@ export function ListeningPage() {
   const list = tracksOf(cat, s.library);
   // Tải sẵn thư viện YouTube để bấm phát là chạy ngay (trình duyệt điện thoại cần thao tác bấm).
   useEffect(() => {
-    loadYouTubeApi().catch(() => undefined);
+    // Tạo sẵn trình phát: bấm Phát là gửi lệnh ngay trong lúc chạm (iPhone mới cho phát có tiếng).
+    warmPlayer();
   }, []);
 
   return (

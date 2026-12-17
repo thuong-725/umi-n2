@@ -63,6 +63,8 @@ export type PlayerState = {
   loading: boolean;
   /** Trình duyệt chặn tự phát (iPhone/iPad): cần chạm vào video một lần. */
   needTap: boolean;
+  /** Đã yêu cầu tạo sẵn trình phát YouTube (ẩn). */
+  warm: boolean;
 };
 
 let state: PlayerState = {
@@ -76,6 +78,7 @@ let state: PlayerState = {
   error: null,
   loading: false,
   needTap: false,
+  warm: false,
 };
 const subs = new Set<() => void>();
 function set(patch: Partial<PlayerState>) {
@@ -121,12 +124,24 @@ const shuffled = <T,>(a: T[]) => {
   return b;
 };
 
+/**
+ * Trình phát YouTube đã sẵn sàng thì GlobalPlayer gắn hàm nạp bài vào đây.
+ * play()/step() gọi nó NGAY trong lúc người dùng chạm (không chờ React vẽ lại),
+ * vì iPhone/iPad chỉ cho phát có tiếng khi lệnh đi kèm một lần chạm.
+ */
+let engine: ((t: Track) => void) | null = null;
+export const setEngine = (e: ((t: Track) => void) | null) => {
+  engine = e;
+};
+export const warmPlayer = () => !state.warm && set({ warm: true });
+
 /** Phát một track; hàng đợi là các track cùng loại (theo thứ tự hoặc trộn). */
 export function play(t: Track, opts: { shuffle?: boolean } = {}) {
   const keys = tracksOf(t.cat).map((x) => x.key);
   const rest = keys.filter((k) => k !== t.key);
   const queue = [t.key, ...(opts.shuffle ? shuffled(rest) : [...rest.slice(keys.indexOf(t.key)), ...rest.slice(0, keys.indexOf(t.key))])];
   set({ current: t, queue, playing: false, loading: true, error: null, expanded: isStudy(t.cat) || state.needTap, rate: isStudy(t.cat) ? state.rate : 1 });
+  engine?.(t);
 }
 export function playAll(cat: ListenCat, shuffle = false) {
   const ts = tracksOf(cat);
@@ -140,7 +155,9 @@ export function step(dir: 1 | -1) {
   const i = queue.indexOf(current.key);
   const k = queue[(i + dir + queue.length) % queue.length];
   const t = library.find((x) => x.key === k);
-  if (t) set({ current: t, playing: false, loading: true, error: null });
+  if (!t) return;
+  set({ current: t, playing: false, loading: true, error: null });
+  engine?.(t);
 }
 /** Chỉ gọi theo sự kiện thật của YouTube, để đĩa không quay khi chưa có tiếng. */
 export function setPlaying(playing: boolean) {
