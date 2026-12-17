@@ -1,7 +1,8 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { ALL_GRAMMAR, GRAMMAR_BY_ID, LESSONS, lessonGrammar } from "../data";
 import { requeue } from "../lib/quiz";
-import { recordAnswer, useProgress } from "../lib/store";
+import { recordAnswer, useProgress } from "../lib/progressStore";
+import { useSessionLog } from "../lib/useSessionLog";
 import type { GrammarPoint, StarItem } from "../lib/types";
 import { shuffle } from "../lib/util";
 import { BackBar, Speak, useKeys } from "../components/ui";
@@ -22,7 +23,7 @@ function makeQ(g: GrammarPoint, mode: GrammarMode): Q {
 }
 
 /** 3 mẫu gây nhiễu: ưu tiên `similar`, rồi cùng bài, rồi toàn bộ; không trùng chữ. */
-function fillOptions(g: GrammarPoint, pool: GrammarPoint[]): GrammarPoint[] {
+export function fillOptions(g: GrammarPoint, pool: GrammarPoint[]): GrammarPoint[] {
   const seen = new Set([bare(g.pattern)]);
   const out: GrammarPoint[] = [];
   const add = (x?: GrammarPoint) => {
@@ -36,12 +37,15 @@ function fillOptions(g: GrammarPoint, pool: GrammarPoint[]): GrammarPoint[] {
   return shuffle([g, ...out]);
 }
 
-export function GrammarQuiz({ lessons, mode, go }: { lessons: number[]; mode: GrammarMode; go: Go }) {
+export function GrammarQuiz({ lessons, mode, go, limit, ids }: { lessons: number[]; mode: GrammarMode; go: Go; limit?: number; ids?: string[] }) {
   const p = useProgress();
   const lang = p.settings.lang;
-  const items = useMemo(() => LESSONS.filter((l) => lessons.includes(l.id)).flatMap(lessonGrammar), [lessons]);
+  const items = useMemo(
+    () => (ids?.length ? ids.map((x) => GRAMMAR_BY_ID.get(x)!).filter(Boolean) : LESSONS.filter((l) => lessons.includes(l.id)).flatMap(lessonGrammar)),
+    [lessons, ids],
+  );
   const pool = items.length >= 8 ? items : ALL_GRAMMAR;
-  const build = () => shuffle(items.filter((g) => mode !== "order" || g.order?.length)).map((g) => makeQ(g, mode));
+  const build = () => shuffle(items.filter((g) => mode !== "order" || g.order?.length)).slice(0, limit ?? 9999).map((g) => makeQ(g, mode));
 
   const [Q, setQ] = useState<Q[]>(build);
   const [qi, setQi] = useState(0);
@@ -54,6 +58,7 @@ export function GrammarQuiz({ lessons, mode, go }: { lessons: number[]; mode: Gr
   const [placed, setPlaced] = useState<number[]>([]); // chỉ số mảnh gốc theo thứ tự đặt
   const [starPick, setStarPick] = useState<number | null>(null);
   const [answered, setAnswered] = useState(false);
+  const log = useSessionLog();
 
   const cur = Q[qi];
   const finished = qi >= Q.length;
@@ -62,6 +67,7 @@ export function GrammarQuiz({ lessons, mode, go }: { lessons: number[]; mode: Gr
 
   const finish = (good: boolean) => {
     setTotal((t) => t + 1);
+    log.mark(cur.kind === "fill" ? "gfill" : "gorder", good);
     recordAnswer(cur.g.id, good, { leitner: false });
     if (good) setRight((r) => r + 1);
     else {
@@ -86,7 +92,7 @@ export function GrammarQuiz({ lessons, mode, go }: { lessons: number[]; mode: Gr
     window.scrollTo(0, 0);
   };
   const restart = () => {
-    setQ(build()); setQi(0); setRight(0); setTotal(0); setWrong(new Map());
+    setQ(build()); setQi(0); setRight(0); setTotal(0); setWrong(new Map()); log.reset();
     setChosen(null); setPlaced([]); setStarPick(null); setAnswered(false);
   };
   const done = cur?.kind === "fill" ? chosen !== null : answered;
@@ -98,6 +104,9 @@ export function GrammarQuiz({ lessons, mode, go }: { lessons: number[]; mode: Gr
     else if (cur.kind === "order" && !answered && e.key === "Enter") { e.preventDefault(); checkOrder(); }
   }, [cur, chosen, opts, done, answered, placed, starPick, finished]);
 
+  useEffect(() => {
+    if (finished && Q.length) log.save({ mode: mode === "mix" ? "grammar" : mode === "fill" ? "gfill" : "gorder", title: TITLE[mode], lessonIds: lessons, total, correct: right, wrongIds: [...wrong.keys()] });
+  });
   if (!Q.length)
     return (
       <section className="wrap screen">
@@ -128,7 +137,7 @@ export function GrammarQuiz({ lessons, mode, go }: { lessons: number[]; mode: Gr
         )}
         <div className="row">
           <button className="go" style={{ margin: 0 }} onClick={restart}>Làm lại</button>
-          <button className="sec" onClick={() => go({ name: "home" })}>Danh sách bài</button>
+          <button className="sec" onClick={() => go({ name: "home" })}>Quay lại</button>
         </div>
       </section>
     );

@@ -1,5 +1,5 @@
 import { GRAMMAR_BY_ID } from "../data";
-import { useProgress } from "../lib/store";
+import { useProgress } from "../lib/progressStore";
 import type { GrammarPoint } from "../lib/types";
 import { Example, TriMeaning } from "./ui";
 

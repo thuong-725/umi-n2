@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { LESSONS, lessonGrammar, lessonWords } from "../data";
 import { filterPart, groupsOf } from "../lib/pool";
 import { speak } from "../lib/speech";
-import { getProgress, recordAnswer, setKnown, useProgress } from "../lib/store";
+import { getProgress, recordAnswer, setKnown, useProgress } from "../lib/progressStore";
 import type { GrammarPoint, Word } from "../lib/types";
 import { shuffle } from "../lib/util";
 import { BackBar, Chips, PartPicker, Speak, WordDetail, useKeys, type Part } from "../components/ui";
@@ -122,7 +122,7 @@ export function Flash({ lessons, go }: { lessons: number[]; go: Go }) {
             <p className="vi">Bạn đã thuộc {knownN} trên {all.length} {isG ? "mẫu" : "từ"} của bài. Thử chơi Ghép cặp {isG ? "hoặc Sắp xếp câu ★" : "hoặc Đúng hay sai"} để nhớ chắc hơn.</p>
             <div className="row">
               <button className="go" style={{ margin: 0 }} onClick={() => { setPart(all.some((x) => !getProgress().known[x.id]) ? "unk" : "all"); setRound((r) => r + 1); }}>Lật lại bộ thẻ</button>
-              <button className="sec" onClick={() => go({ name: "home" })}>Danh sách bài</button>
+              <button className="sec" onClick={() => go({ name: "home" })}>Quay lại</button>
             </div>
           </div>
         </div>

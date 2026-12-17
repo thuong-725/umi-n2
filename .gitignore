@@ -4,3 +4,7 @@ dist
 *.local
 .vercel
 *.tsbuildinfo
+.env
+.env*.local
+test-results
+playwright-report

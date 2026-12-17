@@ -1,11 +1,15 @@
 import { useEffect, useRef, useState } from "react";
-import { Link, NavLink, Outlet, useLocation } from "react-router-dom";
+import { Link, NavLink, Outlet, useLocation, useNavigate } from "react-router-dom";
 import { Effects } from "../components/Effects";
 import { Logo } from "../components/Logo";
 import { Toast } from "../components/ui";
-import { useAuth } from "../lib/auth";
+import { answerMerge, signOut, useAuth, viError } from "../lib/auth";
+import { Modal } from "../components/kit";
+import { ErrorBoundary } from "../components/ErrorBoundary";
+import { SYNC_LABEL, useSyncStatus } from "../pages/Account";
+import { toast } from "../components/ui";
 import { stopSpeech, useSpeech } from "../lib/speech";
-import { useProgress } from "../lib/store";
+import { useProgress } from "../lib/progressStore";
 
 /** Tiêu đề tab: "Umi · <tên trang>". */
 export function useTitle(name: string) {
@@ -43,6 +47,18 @@ function AccountMenu() {
   }, [open]);
 
   const from = { from: loc.pathname + loc.search };
+  const sync = useSyncStatus();
+  const nav = useNavigate();
+  const logout = async () => {
+    setOpen(false);
+    try {
+      await signOut();
+      toast("Đã đăng xuất. Hẹn gặp lại 🌸");
+      nav("/");
+    } catch (e) {
+      toast(viError(e));
+    }
+  };
   return (
     <div className="acct" ref={ref}>
       {!user && (
@@ -62,14 +78,14 @@ function AccountMenu() {
       </button>
       {open && (
         <div className="menu glass" role="menu">
-          {user && <div className="menu-h"><b>{user.displayName}</b><span>{user.email}</span></div>}
+          {user && <div className="menu-h"><b>{user.displayName}</b><span>{user.email}</span><span className="sync-s">{SYNC_LABEL[sync]}</span></div>}
           <Link role="menuitem" to="/can-on">🔁 Từ cần ôn</Link>
           <Link role="menuitem" to="/luyen-tap/lich-su">🗂 Lịch sử luyện tập</Link>
           {user ? (
             <>
               <Link role="menuitem" to="/tai-khoan">👤 Tài khoản</Link>
               <Link role="menuitem" to="/cai-dat">⚙️ Cài đặt</Link>
-              <button role="menuitem" onClick={() => {/* giai đoạn 6 */}}>↩ Đăng xuất</button>
+              <button role="menuitem" onClick={logout}>↩ Đăng xuất</button>
             </>
           ) : (
             <>
@@ -87,8 +103,12 @@ function AccountMenu() {
 export function Layout() {
   const { settings } = useProgress();
   const { ready, available } = useSpeech();
-  const { user } = useAuth();
+  const { user, askMerge, recovery, configured } = useAuth();
   const loc = useLocation();
+  const navigate = useNavigate();
+  useEffect(() => {
+    if (recovery && loc.pathname !== "/dat-lai-mat-khau") navigate("/dat-lai-mat-khau");
+  }, [recovery, loc.pathname, navigate]);
 
   useEffect(() => {
     stopSpeech();
@@ -117,13 +137,15 @@ export function Layout() {
         </div>
       </header>
       <main id="main" className="page">
-        {!user && loc.pathname !== "/dang-nhap" && loc.pathname !== "/dang-ky" && (
+        {configured && !user && loc.pathname !== "/dang-nhap" && loc.pathname !== "/dang-ky" && (
           <div className="wrap"><p className="guest-bar">☁️ <Link to="/dang-nhap" state={{ from: loc.pathname }}>Đăng nhập</Link> để lưu tiến độ trên mọi thiết bị.</p></div>
         )}
         {ready && !available && (
           <div className="wrap"><p className="notice">🔇 Máy này chưa có giọng đọc tiếng Nhật nên tạm ẩn phần nghe. Xem hướng dẫn cài giọng trong <Link to="/cai-dat">Cài đặt</Link>.</p></div>
         )}
-        <Outlet />
+        <ErrorBoundary resetKey={loc.pathname}>
+          <Outlet />
+        </ErrorBoundary>
       </main>
       <footer className="foot">
         <div className="wrap foot-in">
@@ -144,6 +166,14 @@ export function Layout() {
           </NavLink>
         ))}
       </nav>
+      <Modal
+        open={askMerge}
+        title="Chuyển tiến độ trên máy này vào tài khoản?"
+        onClose={() => answerMerge(false)}
+        actions={<><button className="sec" onClick={() => answerMerge(false)}>Không, bỏ qua</button><button className="go" style={{ margin: 0 }} onClick={() => answerMerge(true)}>Đồng ý, chuyển vào</button></>}
+      >
+        Máy này có tiến độ học từ lúc bạn chưa đăng nhập. Umi sẽ gộp vào tài khoản: mỗi từ lấy hộp ôn cao hơn và cộng dồn số lần đúng/sai.
+      </Modal>
       <Toast />
     </>
   );

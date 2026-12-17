@@ -1,7 +1,7 @@
 import { useNavigate } from "react-router-dom";
 import { WORD_BY_ID } from "../data";
 import { dueIds } from "../lib/leitner";
-import { last7, streak, useProgress } from "../lib/store";
+import { last7, streak, useProgress } from "../lib/progressStore";
 import { dayKey } from "../lib/util";
 import type { QuizState } from "../nav";
 

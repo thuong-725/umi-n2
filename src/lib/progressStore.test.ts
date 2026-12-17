@@ -1,9 +1,12 @@
 import { describe, expect, it } from "vitest";
-import { last7, streak } from "./store";
+import { last7, streak } from "./progressStore";
 import { emptyProgress } from "./storage";
 import { ALL_GRAMMAR, GRAMMAR_BY_ID } from "../data";
 
-const withDays = (days: Record<string, string[]>) => ({ ...emptyProgress(), days });
+const withDays = (days: Record<string, string[]>) => ({
+  ...emptyProgress(),
+  days: Object.fromEntries(Object.entries(days).map(([k, v]) => [k, v.length])),
+});
 
 describe("streak / last7", () => {
   it("đếm ngày liên tiếp tính cả hôm nay", () => {

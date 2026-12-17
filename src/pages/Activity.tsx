@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { Navigate, useLocation, useParams, useSearchParams } from "react-router-dom";
 import { LESSONS } from "../data";
-import { setRecent } from "../lib/store";
+import { setRecent } from "../lib/progressStore";
 import { useTitle } from "../layout/Layout";
 import { useGo, type GrammarMode, type QuizState } from "../nav";
 import { Flash } from "../screens/Flash";
@@ -55,11 +55,14 @@ export function MultiReview() {
 export function MultiGrammar() {
   useTitle("Ôn ngữ pháp");
   const [sp] = useSearchParams();
+  const go = useGo();
   const ids = parseIds(sp.get("bai"));
+  const items = (sp.get("ids") ?? "").split(",").filter(Boolean);
+  const n = Number(sp.get("n")) || undefined;
   const d = sp.get("dang");
   const mode: GrammarMode = d === "fill" || d === "order" ? d : "mix";
-  if (!ids.length) return <Navigate to="/hoc-bai" replace />;
-  return <GrammarQuiz key={ids.join() + mode} lessons={ids} mode={mode} go={useGo()} />;
+  if (!ids.length && !items.length) return <Navigate to="/luyen-tap" replace />;
+  return <GrammarQuiz key={sp.toString()} lessons={ids} ids={items} limit={n} mode={mode} go={go} />;
 }
 
 /** /lam-bai — đề trắc nghiệm, danh sách câu truyền qua history state (F5 vẫn giữ). */

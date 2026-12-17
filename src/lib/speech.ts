@@ -1,5 +1,5 @@
 import { useSyncExternalStore } from "react";
-import { getProgress } from "./store";
+import { getProgress } from "./progressStore";
 
 /** Giọng tiếng Nhật chất lượng cao, xếp theo thứ tự ưu tiên. */
 const PREFERRED = [/kyoko/i, /otoya/i, /o-ren/i, /google.*日本語/i, /nanami/i, /keita/i, /haruka/i, /ayumi/i, /ichiro/i, /hattori/i];

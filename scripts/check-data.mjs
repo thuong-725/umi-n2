@@ -6,6 +6,8 @@ import { fileURLToPath } from "node:url";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..", "src", "data");
 const read = (p) => JSON.parse(readFileSync(join(root, p), "utf8"));
 const errors = [];
+/** Bài 1 và 2 giữ nguyên như cũ (69 và 81 từ); từ bài 3 trở đi mỗi bài phải có 80–100 từ. */
+const LEGACY_VOCAB_LESSONS = new Set([1, 2]);
 const err = (m) => errors.push(m);
 const BLANK = "＿＿";
 const count = (s, sub) => s.split(sub).length - 1;
@@ -83,6 +85,13 @@ for (const g of gps) {
     for (const x of LANGS) if (empty(o[x])) err(`${tag}: order[${i}].${x} trống`);
   });
 }
+
+// quy tắc chia bài 80–100 từ
+for (const l of lessons.filter((x) => x.kind === "vocab" && !LEGACY_VOCAB_LESSONS.has(x.id))) {
+  const n = words.filter((w) => w.lesson === l.id).length;
+  if (n && (n < 80 || n > 100)) err(`Bài ${l.id}: có ${n} từ, cần 80–100 từ mỗi bài`);
+}
+if (lessons.some((l) => l.kind === "vocab" && l.id > 100)) err("Id bài từ vựng phải nhỏ hơn 101 (101+ dành cho ngữ pháp)");
 
 if (errors.length) {
   console.error(`✗ ${errors.length} lỗi dữ liệu:\n` + errors.map((e) => "  - " + e).join("\n"));

@@ -3,7 +3,7 @@ import { ALL_WORDS, CONFUSABLES, LESSONS, lessonWords } from "../data";
 import { filterPart, groupsOf } from "../lib/pool";
 import { pickDistractors } from "../lib/quiz";
 import { speak } from "../lib/speech";
-import { getProgress, recordAnswer, useProgress } from "../lib/store";
+import { getProgress, recordAnswer, useProgress } from "../lib/progressStore";
 import { isKana, type Word } from "../lib/types";
 import { shuffle } from "../lib/util";
 import { BackBar, PartPicker, useKeys, type Part } from "../components/ui";
@@ -131,7 +131,7 @@ export function Speed({ lessons, go }: { lessons: number[]; go: Go }) {
           )}
           <div className="row">
             <button className="go" style={{ margin: 0 }} autoFocus onClick={() => setRound((r) => r + 1)}>Chơi lại</button>
-            <button className="sec" onClick={() => go({ name: "home" })}>Danh sách bài</button>
+            <button className="sec" onClick={() => go({ name: "home" })}>Quay lại</button>
           </div>
         </div>
       )}

@@ -1,5 +1,5 @@
 {
-  "name": "n2-vocab",
+  "name": "umi-n2",
   "private": true,
   "version": "0.1.0",
   "type": "module",
@@ -8,14 +8,18 @@
     "build": "npm run check-data && tsc -b && vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "check-data": "node scripts/check-data.mjs"
+    "check-data": "node scripts/check-data.mjs",
+    "import-words": "node scripts/import-words.mjs",
+    "e2e": "playwright test"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.120.1",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-router-dom": "^7.18.8"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.0",
     "@types/react": "^18.3.33",
     "@types/react-dom": "^18.3.7",
     "@vitejs/plugin-react": "^4.7.0",

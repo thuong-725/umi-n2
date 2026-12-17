@@ -1,5 +1,5 @@
 import { useCallback } from "react";
-import { useNavigate } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
 import type { QType } from "./lib/quiz";
 
 export type QuizMode = QType | "mix";
@@ -28,7 +28,7 @@ export const ACT_PATH = {
   mix: "on-tap",
 } as const;
 
-export type QuizState = { lessons: number[]; mode: QuizMode; ids: string[]; title: string };
+export type QuizState = { lessons: number[]; mode: QuizMode; ids: string[]; title: string; back?: string };
 
 export function pathOf(s: Screen): string {
   const one = "lessons" in s && s.lessons.length === 1 ? s.lessons[0] : null;
@@ -44,15 +44,33 @@ export function pathOf(s: Screen): string {
   }
 }
 
+/** Trang để "quay lại" từ màn chơi hiện tại. */
+export function backPath(pathname: string, state: unknown): string {
+  const m = pathname.match(/^\/hoc-bai\/(\d+)\//);
+  if (m) return `/hoc-bai/${m[1]}`;
+  const st = state as QuizState | null;
+  if (pathname === "/lam-bai") {
+    if (st?.back) return st.back;
+    if (st?.lessons?.length === 1) return `/hoc-bai/${st.lessons[0]}`;
+    return st?.lessons?.length ? "/luyen-tap" : "/";
+  }
+  if (pathname.startsWith("/on-tap")) return "/luyen-tap";
+  return "/";
+}
+
 export function useGo(): Go {
   const nav = useNavigate();
+  const loc = useLocation();
   return useCallback(
     (s: Screen) => {
+      if (s.name === "home") return nav(backPath(loc.pathname, loc.state));
       if (s.name === "quiz") {
-        const st: QuizState = { lessons: s.lessons, mode: s.mode, ids: s.ids, title: s.title };
+        const prev = loc.state as QuizState | null;
+        const back = loc.pathname === "/lam-bai" ? prev?.back : loc.pathname + loc.search;
+        const st: QuizState = { lessons: s.lessons, mode: s.mode, ids: s.ids, title: s.title, back };
         nav("/lam-bai", { state: st });
       } else nav(pathOf(s));
     },
-    [nav],
+    [nav, loc],
   );
 }

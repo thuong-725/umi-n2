@@ -302,3 +302,237 @@ a.btn.sec{font-size:15px}
 @keyframes spinY{0%,100%{scale:1 1}50%{scale:.15 1}}
 @keyframes twinkle{from{opacity:.35;filter:brightness(1)}to{opacity:1;filter:brightness(1.6) drop-shadow(0 0 3px #fff7c2)}}
 @media (prefers-reduced-motion:reduce){#fx{display:none}}
+
+/* =================== Umi v2: các trang mới (thiết kế cho điện thoại trước) =================== */
+.sm{font-size:13px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+a.act{text-decoration:none;color:inherit;display:block}
+.act .note{display:block;margin-top:4px;color:var(--bad);font-weight:500}
+.act.main .note{color:#fff}
+.crumb{font-size:14px;color:var(--mut);margin:14px 0 4px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.crumb a{min-height:32px;display:inline-flex;align-items:center}
+.narrow{max-width:760px}
+.card h2{font-size:20px;margin-bottom:10px}
+.card+.card,.glass.card{margin-top:14px}
+.danger{background:var(--badbg);color:var(--bad);border:1.5px solid var(--bad);border-radius:14px;padding:12px 20px;font-weight:700;min-height:48px}
+.linkbtn{background:none;border:0;color:var(--pink);font-weight:700;min-height:44px;padding:0 6px;font-size:14px}
+.linkbtn.more,.sec.more{display:block;margin:12px auto 0}
+/* tab lọc: cuộn ngang trên điện thoại */
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:14px -18px 6px;padding:4px 18px 8px;scroll-snap-type:x proximity}
+.tabs::-webkit-scrollbar{display:none}
+.tabs .chip{flex-shrink:0;white-space:nowrap;scroll-snap-align:start;min-height:44px}
+.chip[aria-pressed=true]{background:var(--pink);color:#fff;border-color:var(--pink)}
+.chip:disabled{opacity:.45;cursor:not-allowed}
+/* ô tích */
+.chk{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer;position:relative;user-select:none}
+.chk input{position:absolute;opacity:0;width:44px;height:44px;margin:0;left:0;cursor:pointer}
+.chk .box{width:26px;height:26px;flex-shrink:0;border-radius:8px;border:2px solid var(--line);background:var(--bg);display:grid;place-items:center;color:transparent;font-weight:900;font-size:16px;transition:.15s}
+.chk.on .box{background:var(--ok);border-color:var(--ok);color:#fff}
+.chk input:focus-visible+.box{outline:3px solid var(--pink);outline-offset:2px}
+.chk-t{font-size:15px}
+/* danh sách bài */
+.lrows{display:flex;flex-direction:column;gap:12px}
+.lrow{display:flex;align-items:center;gap:10px;padding:14px 14px 14px 16px}
+.lrow.done{border-left:5px solid var(--ok)}
+.lrow.done .badge{background:var(--ok)}
+.lrow-main{flex:1;display:flex;gap:12px;align-items:flex-start;text-decoration:none;color:inherit;min-width:0}
+.lrow-t{flex:1;display:flex;flex-direction:column;min-width:0}
+.lrow-t b{font:700 18px "Zen Maru Gothic";line-height:1.3}
+.lrow-meta{display:flex;gap:6px 10px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--mut);margin-top:6px}
+.lrow .prog{margin:10px 0 4px}
+.done-tag{background:var(--okbg);color:var(--ok);border-radius:999px;padding:2px 10px;font-weight:700}
+.lrow>.chk{flex-direction:column;gap:2px;padding:0 4px}
+.lrow>.chk .chk-t{font-size:12px;color:var(--mut);white-space:nowrap}
+@media (max-width:520px){
+  .lrow{flex-wrap:wrap;padding:14px}
+  .lrow-main{flex-basis:100%}
+  .lrow>.chk{flex-direction:row;margin-left:auto}
+  .lrow>.chk .chk-t{font-size:14px;color:var(--ink)}
+}
+/* chi tiết bài */
+.ld-head h1{font-size:clamp(22px,5vw,30px);flex:1 1 220px}
+.ld-head.done{border-left:5px solid var(--ok)}
+.ld-head.done .badge{background:var(--ok)}
+.ld-acts{margin-top:14px}
+.done-big{width:100%;margin-top:14px;font-size:19px;min-height:56px}
+.done-big.on{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 14px;background:var(--okbg);color:var(--ok);border-radius:14px;padding:10px 16px;font:700 17px "Zen Maru Gothic"}
+.done-big.on .undo{margin:0}
+.ld-list-h{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:26px 0 10px}
+.ld-list-h h2{font-size:22px}
+.ld-list-h .search{flex:1 1 280px;max-width:420px}
+.search{display:flex;align-items:center;gap:8px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:0 6px 0 14px;min-height:48px;margin:10px 0}
+.search:focus-within{border-color:var(--pink)}
+.search input{flex:1;border:0;background:none;font:inherit;font-size:16px;color:var(--ink);min-height:46px;outline:none}
+.search button{background:none;border:0;min-width:44px;min-height:44px;color:var(--mut)}
+/* bảng từ: lưới trên máy tính, thẻ gọn trên điện thoại */
+.wtable{display:flex;flex-direction:column;border-radius:18px;overflow:hidden}
+.wrow{display:grid;grid-template-columns:44px 1fr 92px 48px;gap:10px;align-items:center;padding:8px 12px;border-bottom:1px solid var(--line);min-height:56px}
+.wrow:last-child{border-bottom:0}
+.wrow-h{font-size:13px;font-weight:700;color:var(--mut);min-height:40px;background:var(--pinkbg)}
+.wr-no{color:var(--mut);font-size:13px;text-align:center}
+.wr-main{display:grid;grid-template-columns:minmax(90px,1.1fr) minmax(90px,1fr) minmax(70px,.8fr) 2fr;gap:10px;align-items:center;text-decoration:none;color:inherit;min-height:44px}
+.wr-w{font:700 19px "Noto Sans JP"}
+.wr-r{color:var(--mut)}
+.wr-h{font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.3px}
+.wrow-h .wr-w,.wrow-h .wr-h{font:inherit;text-transform:none;letter-spacing:0}
+.wr-m{font-size:15px}
+.wrow .chk{min-height:44px}
+.wrow:has(.chk){grid-template-columns:44px 1fr 92px 48px}
+.st{font-size:12px;font-weight:700;border-radius:999px;padding:3px 9px;text-align:center;white-space:nowrap;justify-self:start}
+.st-new{background:light-dark(#f2eef0,#3a2a32);color:var(--mut)}
+.st-learning{background:light-dark(#fff3d6,#3b3020);color:light-dark(#a06a00,#f0c060)}
+.st-known{background:var(--okbg);color:var(--ok)}
+.st-weak{background:var(--badbg);color:var(--bad)}
+@media (max-width:720px){
+  .wrow-h{display:none}
+  .wrow{grid-template-columns:32px 1fr auto;grid-template-rows:auto auto;gap:2px 8px;padding:10px 12px}
+  .wrow:has(.chk){grid-template-columns:40px 1fr auto}
+  .wrow>.wr-no,.wrow>.chk{grid-row:1/3}
+  .wr-main{grid-column:2;grid-row:1/3;display:flex;flex-wrap:wrap;gap:0 8px;align-items:baseline}
+  .wr-m{flex-basis:100%;font-size:14px;margin-top:2px}
+  .wrow>.st{grid-column:3;grid-row:1;justify-self:end}
+  .wrow>span:last-child{grid-column:3;grid-row:2;justify-self:end}
+}
+/* ngữ pháp */
+.glist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:10px}
+.gitem{display:flex;flex-direction:column;gap:4px;padding:14px;text-decoration:none;color:inherit;min-height:44px;transition:transform .15s}
+.gitem:hover{transform:translateY(-2px)}
+.gitem .gp{font:700 19px "Noto Sans JP";color:var(--pink)}
+.gitem .gm{font-size:14px;color:var(--mut)}
+.gitem .st{align-self:flex-start;margin-top:4px}
+.gsec .sh{justify-content:space-between}
+/* bộ lọc */
+.filters{display:flex;flex-direction:column;gap:6px;margin:4px 0 8px}
+.f-row{display:flex;align-items:center;gap:10px}
+.f-l{font-size:13px;font-weight:700;color:var(--mut);width:76px;flex-shrink:0}
+.f-row .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:3px 2px 6px}
+.f-row .chips::-webkit-scrollbar{display:none}
+.f-row .chip{flex-shrink:0;white-space:nowrap;min-height:40px;padding:6px 13px}
+@media (max-width:520px){.f-row{flex-direction:column;align-items:stretch;gap:2px}.f-row .chips{margin:0 -18px;padding:3px 18px 6px}}
+/* trang chi tiết từ / mẫu */
+.detail-g{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px;align-items:start}
+.detail-g>div>.card:first-child,.detail-g aside>.card:first-child{margin-top:0}
+@media (max-width:860px){.detail-g{grid-template-columns:1fr}}
+.wd-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.wd-w{font:900 clamp(40px,9vw,56px)/1.1 "Noto Sans JP"}
+.wd-r{font-size:20px;color:var(--mut);margin-top:4px}
+.wd-mean{font:700 22px "Zen Maru Gothic";margin:14px 0 6px}
+.hv-tag{background:var(--pinkbg);color:var(--pink);border-radius:8px;padding:2px 8px;font-weight:700;letter-spacing:.4px}
+.rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr));gap:8px}
+.rel-i{display:flex;flex-direction:column;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;text-decoration:none;color:inherit;background:var(--bg);min-height:44px}
+.rel-i b{font:700 18px "Noto Sans JP"}
+.rel-i span{font-size:13px;color:var(--mut)}
+.rel-i.conf{border-color:light-dark(#f3b9cd,#6a3550)}
+.side-acts{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+.side-acts .btn{min-height:50px}
+.hist h3{font-size:16px;margin:16px 0 8px}
+.hist-g{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.hist-g div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column}
+.hist-g b{font:900 24px "Zen Maru Gothic"}
+.hist-g b.sm-b{font-size:14px;font-family:inherit;font-weight:700;line-height:1.6}
+.hist-g span{font-size:12px;color:var(--mut)}
+.ok-t{color:var(--ok)}.no-t{color:var(--bad)}
+.weak-n{font-size:14px;color:var(--bad);margin:10px 0 0}
+.boxes{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.bx{border:1.5px dashed var(--line);border-radius:10px;text-align:center;padding:8px 2px}
+.bx b{display:block;font:900 20px "Zen Maru Gothic";color:var(--mut)}
+.bx small{font-size:11px;color:var(--mut)}
+.bx.past{background:var(--pinkbg);border-style:solid}
+.bx.cur{background:var(--pink);border:1.5px solid var(--pink)}
+.bx.cur b,.bx.cur small{color:#fff}
+.pager{display:flex;justify-content:space-between;gap:10px;margin-top:26px}
+.pager .btn{max-width:48%;overflow:hidden;text-overflow:ellipsis}
+/* từ cần ôn */
+.need-list{display:flex;flex-direction:column}
+.need-h{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.need-h h2{margin:0}
+.need-h .cnt{background:var(--pinkbg);color:var(--pink);border-radius:999px;padding:1px 10px;font-size:15px;vertical-align:middle}
+.need-go{margin:0;min-height:48px;font-size:16px;padding:0 20px}
+.need-empty{color:var(--mut);margin:6px 0 0}
+.need-tools{display:flex;gap:6px}
+.need .wtable{border:1px solid var(--line);border-radius:14px}
+@media (max-width:520px){.need-go{width:100%}}
+/* luyện tập */
+.sub-h{font-size:15px;margin:14px 0 6px;color:var(--ink)}
+.chk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:4px 12px}
+.ptypes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr));gap:8px}
+.ptypes .chip{border-radius:12px;min-height:48px}
+.sticky-go .go{width:100%;max-width:360px}
+@media (max-width:900px){
+  .sticky-go{position:sticky;bottom:calc(66px + env(safe-area-inset-bottom));z-index:5;margin:0 -6px;padding:6px}
+  .sticky-go .go{max-width:none;box-shadow:0 10px 24px -6px rgba(220,79,131,.6)!important}
+}
+.exam-card{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.exam-card>div{flex:1 1 300px}
+/* thi thử */
+.exam-bar{position:sticky;top:calc(70px + env(safe-area-inset-top));z-index:6;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 10px 8px 16px;margin-bottom:12px;border-radius:16px}
+.clock{font:900 22px "Zen Maru Gothic";font-variant-numeric:tabular-nums}
+.clock.low{color:var(--bad);animation:pulse 1s infinite}
+@keyframes pulse{50%{opacity:.5}}
+.opt.picked{border-color:var(--pink);background:var(--pinkbg)}
+.opt.picked .k{background:var(--pink);border-color:var(--pink);color:#fff}
+.exam-nav{justify-content:space-between}
+.qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px;margin-top:14px}
+.qgrid button{min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);font-weight:700}
+.qgrid button.on{background:var(--pinkbg);border-color:var(--pink);color:var(--pink)}
+.qgrid button.cur{outline:3px solid var(--pink);outline-offset:1px}
+.wrong-q{border-top:1px dashed var(--line);padding:14px 0}
+.wrong-q:first-of-type{border-top:0}
+.wrong-q .q{font-size:18px}
+/* lịch sử */
+.hlist{display:flex;flex-direction:column;gap:10px}
+.hrow{display:flex;align-items:center;gap:14px;padding:12px 16px;text-decoration:none;color:inherit;min-height:64px}
+.hrow-t{flex:1;display:flex;flex-direction:column}
+.score-c{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font:900 17px "Zen Maru Gothic";flex-shrink:0;background:var(--pinkbg);color:var(--pink)}
+.score-c.good{background:var(--okbg);color:var(--ok)}
+.score-c.low{background:var(--badbg);color:var(--bad)}
+.bytype{display:flex;flex-direction:column;gap:8px}
+.bt{display:grid;grid-template-columns:minmax(110px,180px) 1fr 52px;gap:10px;align-items:center;font-size:14px}
+.bt .prog{margin:0}
+.bt b{text-align:right}
+/* modal */
+.modal-bg{position:fixed;inset:0;z-index:40;background:rgba(40,10,25,.42);display:grid;place-items:center;padding:18px;animation:fade .15s}
+.modal{width:min(440px,100%);padding:22px;background:light-dark(#fff,#2a1a23)!important}
+.modal h2{font-size:21px;margin-bottom:10px}
+.modal-b{color:var(--mut);line-height:1.6}
+.modal-a{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;margin-top:18px}
+@media (max-width:520px){.modal-bg{align-items:end;padding:0}.modal{width:100%;border-radius:22px 22px 0 0;padding-bottom:calc(22px + env(safe-area-inset-bottom))}.modal-a>*{flex:1}}
+@keyframes fade{from{opacity:0}}
+/* đang tải */
+.skel{display:flex;flex-direction:column;gap:12px;padding:8px 0}
+.skel-row{height:18px;border-radius:9px;background:linear-gradient(90deg,var(--line),var(--pinkbg),var(--line));background-size:200% 100%;animation:shimmer 1.2s infinite}
+@keyframes shimmer{to{background-position:-200% 0}}
+@media (prefers-reduced-motion:reduce){.skel-row,.clock.low{animation:none}}
+/* đăng nhập / đăng ký */
+.auth{display:flex;justify-content:center}
+.auth-card{width:min(440px,100%);padding:26px 22px;margin-top:10px}
+.auth-h{text-align:center;margin-bottom:14px}
+.auth-h h1{font-size:28px;color:var(--pink);margin-top:6px}
+.auth-h p{margin:6px 0 0}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.field label{font-weight:700;font-size:14px}
+.field input{font:inherit;font-size:16px;min-height:48px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);padding:0 14px}
+.field input:focus{outline:none;border-color:var(--pink);box-shadow:0 0 0 3px var(--pinkbg)}
+.field.bad input{border-color:var(--bad)}
+.ferr,.form-err{color:var(--bad);font-size:14px}
+.form-err{background:var(--badbg);border-radius:10px;padding:10px 12px;margin:0 0 12px}
+.pw{position:relative}
+.pw .pw-t{position:absolute;right:4px;top:28px;min-width:44px;min-height:44px;background:none;border:0;font-size:18px}
+.pw .field input{padding-right:48px}
+.auth-row{display:flex;justify-content:flex-end;margin:-6px 0 12px;font-size:14px}
+.auth-row a{min-height:36px;display:inline-flex;align-items:center}
+.go.full,.btn.full,.sec.full{width:100%;margin-top:4px}
+.or{display:flex;align-items:center;gap:10px;color:var(--mut);font-size:13px;margin:16px 0}
+.or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
+.google{width:100%;display:flex;align-items:center;justify-content:center;gap:10px}
+.g-logo{font:900 18px Arial,sans-serif;color:#4285f4}
+.auth-alt{text-align:center;margin:16px 0 0;font-size:15px}
+.ok-n{background:var(--okbg);color:var(--ok)}
+/* tài khoản */
+.avatars{display:flex;flex-wrap:wrap;gap:8px}
+.av{width:52px;height:52px;border-radius:50%;border:2px solid var(--line);background:var(--bg);font-size:26px}
+.av.on{border-color:var(--pink);box-shadow:0 0 0 3px var(--pinkbg)}
+.inline-form{display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap;margin-top:16px}
+.inline-form .field{flex:1 1 220px;margin:0}
+.sync-s{font-size:12px;color:var(--mut)}
+.lrow-meta a{min-height:44px;display:inline-flex;align-items:center}

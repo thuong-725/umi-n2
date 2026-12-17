@@ -1,6 +1,6 @@
 import { Fragment, useEffect, useState, type ReactNode } from "react";
 import { speak, useSpeech } from "../lib/speech";
-import { useProgress } from "../lib/store";
+import { useProgress } from "../lib/progressStore";
 import { isKana, type Lang, type Tri, type Word } from "../lib/types";
 
 export const LANG_LABEL: Record<Lang, string> = { vi: "VI", en: "EN", zh: "中" };
@@ -139,7 +139,7 @@ export function Chips<T extends string | number>({ items, value, onChange }: { i
 export function BackBar({ onBack, right }: { onBack: () => void; right?: ReactNode }) {
   return (
     <div className="bar-top">
-      <button className="back" onClick={onBack}>← Danh sách bài</button>
+      <button className="back" onClick={onBack}>← Quay lại</button>
       {right && <span className="score">{right}</span>}
     </div>
   );

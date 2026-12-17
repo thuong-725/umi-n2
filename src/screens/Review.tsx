@@ -3,7 +3,8 @@ import { ALL_WORDS, CONFUSABLES, LESSONS, WORD_BY_ID, lessonWords } from "../dat
 import { filterPart, groupsOf } from "../lib/pool";
 import { pickDistractors, pickType, requeue, type QType } from "../lib/quiz";
 import { speak, useSpeech } from "../lib/speech";
-import { recordAnswer, useProgress } from "../lib/store";
+import { recordAnswer, useProgress } from "../lib/progressStore";
+import { useSessionLog } from "../lib/useSessionLog";
 import { isKana, type Word } from "../lib/types";
 import { shuffle } from "../lib/util";
 import { BackBar, PartPicker, Speak, WordDetail, toast, useKeys, type Part } from "../components/ui";
@@ -93,6 +94,7 @@ export function Quiz({ lessons, mode, ids, title, go }: { lessons: number[]; mod
   const [wrong, setWrong] = useState<Map<string, Word>>(new Map());
   const [chosen, setChosen] = useState<number | null>(null);
   const [hint, setHint] = useState(false);
+  const log = useSessionLog();
   const top = useRef<HTMLDivElement>(null);
 
   const cur = Q[qi];
@@ -116,6 +118,7 @@ export function Quiz({ lessons, mode, ids, title, go }: { lessons: number[]; mod
     if (chosen !== null || !cur) return;
     setChosen(i);
     setTotal((t) => t + 1);
+    log.mark(cur.type, opts[i].id === cur.w.id);
     const good = opts[i].id === cur.w.id;
     recordAnswer(cur.w.id, good);
     if (good) setRight((r) => r + 1);
@@ -132,7 +135,7 @@ export function Quiz({ lessons, mode, ids, title, go }: { lessons: number[]; mod
   };
   const restart = (newIds?: string[]) => {
     if (newIds) return go({ name: "quiz", lessons, mode, ids: newIds, title: "Ôn riêng từ sai" });
-    setQ(make()); setQi(0); setRight(0); setTotal(0); setWrong(new Map()); setChosen(null); setRun((r) => r + 1);
+    setQ(make()); setQi(0); setRight(0); setTotal(0); setWrong(new Map()); setChosen(null); setRun((r) => r + 1); log.reset();
   };
 
   useKeys((e) => {
@@ -142,6 +145,9 @@ export function Quiz({ lessons, mode, ids, title, go }: { lessons: number[]; mod
     else if (cur?.type.startsWith("listen") && (e.key === "r" || e.key === "R")) speak(cur.w.reading);
   }, [chosen, opts, finished, cur]);
 
+  useEffect(() => {
+    if (finished) log.save({ mode, title, lessonIds: lessons, total, correct: right, wrongIds: [...wrong.keys()] });
+  });
   if (finished) {
     const pct = total ? Math.round((right / total) * 100) : 0;
     const ws = [...wrong.values()];
@@ -167,7 +173,7 @@ export function Quiz({ lessons, mode, ids, title, go }: { lessons: number[]; mod
         <div className="row">
           <button className="go" style={{ margin: 0 }} onClick={() => restart()}>Làm lại</button>
           {ws.length > 0 && <button className="sec" onClick={() => restart(ws.map((w) => w.id))}>Ôn riêng từ sai</button>}
-          <button className="sec" onClick={() => go({ name: "home" })}>Danh sách bài</button>
+          <button className="sec" onClick={() => go({ name: "home" })}>Quay lại</button>
         </div>
       </section>
     );

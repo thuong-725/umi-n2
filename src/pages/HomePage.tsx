@@ -3,7 +3,7 @@ import { ALL_WORDS, LESSONS, lessonItemIds } from "../data";
 import { ProgressBar, Stat } from "../components/kit";
 import { TodayCard, WeekChart } from "../components/TodayCard";
 import { useAuth } from "../lib/auth";
-import { isDone, streak, useProgress } from "../lib/store";
+import { isDone, streak, useProgress } from "../lib/progressStore";
 import { dayKey } from "../lib/util";
 import { useTitle } from "../layout/Layout";
 
@@ -37,7 +37,7 @@ function ContinueCard() {
       </div>
       <ProgressBar value={known} max={ids.length} label="Tiến độ bài" />
       <span className="mut">Đã thuộc {known}/{ids.length} {l.kind === "vocab" ? "từ" : "mẫu"}</span>
-      <Link className="btn go" to={`/hoc-bai/${l.id}/flashcard`}>Học tiếp →</Link>
+      <Link className="btn go" to={`/hoc-bai/${l.id}`}>Học tiếp →</Link>
     </section>
   );
 }

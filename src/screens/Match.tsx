@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { LESSONS, lessonGrammar, lessonWords } from "../data";
 import { filterPart, groupsOf } from "../lib/pool";
-import { getProgress, recordAnswer, useProgress } from "../lib/store";
+import { getProgress, recordAnswer, useProgress } from "../lib/progressStore";
 import { shuffle } from "../lib/util";
 import { BackBar, PartPicker, type Part } from "../components/ui";
 import type { Go } from "../nav";
