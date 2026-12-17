@@ -159,6 +159,15 @@ describe("chuyên đề", async () => {
     expect(ws).toHaveLength(80);
     expect(new Set(ws.map((w) => w.id)).size).toBe(80);
   });
+  it("bộ đồng nghĩa: số câu không trùng, mỗi nhóm có ít nhất 2 từ và có nghĩa", async () => {
+    const { SYN_ITEMS } = await import("../data/topics");
+    expect(SYN_ITEMS.length).toBeGreaterThanOrEqual(45);
+    expect(new Set(SYN_ITEMS.map((i) => i.no)).size).toBe(SYN_ITEMS.length);
+    for (const i of SYN_ITEMS) {
+      expect(i.words.length).toBeGreaterThanOrEqual(2);
+      expect(i.vi.trim()).not.toBe("");
+    }
+  });
 });
 
 describe("link YouTube", async () => {
