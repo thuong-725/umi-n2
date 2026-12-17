@@ -121,8 +121,18 @@ test.describe("học (tiến độ lưu trên máy)", () => {
     await page.goto("/dang-nhap");
     await expect(page).toHaveURL(/\/$/);
     await expect(page.getByRole("link", { name: "Đăng nhập" })).toHaveCount(0);
-    await page.getByRole("button", { name: "Mở menu" }).click();
-    await expect(page.getByRole("menuitem", { name: /Cài đặt/ })).toBeVisible();
+    if (mobile(page)) {
+      // điện thoại: các mục phụ nằm trong bảng "Thêm" ở thanh dưới
+      await page.getByRole("button", { name: "Thêm" }).click();
+      const sheet = page.getByRole("dialog", { name: "Thêm mục" });
+      await expect(sheet.getByRole("link", { name: /Cài đặt/ })).toBeVisible();
+      await sheet.getByRole("link", { name: /Ngữ pháp/ }).click();
+      await expect(page).toHaveURL(/\/ngu-phap$/);
+      await expect(sheet).toBeHidden();
+    } else {
+      await page.getByRole("button", { name: "Mở menu" }).click();
+      await expect(page.getByRole("menuitem", { name: /Cài đặt/ })).toBeVisible();
+    }
   });
 
   test("thi thử: nộp bài và xem trong lịch sử", async ({ page }) => {

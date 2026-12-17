@@ -60,6 +60,7 @@ export type YTPlayer = {
   loadPlaylist(o: { list: string; listType: "playlist"; index?: number }): void;
   playVideo(): void;
   pauseVideo(): void;
+  getPlayerState(): number;
   stopVideo(): void;
   nextVideo(): void;
   previousVideo(): void;

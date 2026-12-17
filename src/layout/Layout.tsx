@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { Link, NavLink, Outlet, useLocation } from "react-router-dom";
 import { Effects } from "../components/Effects";
 import { GlobalPlayer } from "../components/GlobalPlayer";
@@ -15,17 +15,60 @@ export function useTitle(name: string) {
   }, [name]);
 }
 
-const NAV = [
+type NavItem = { to: string; label: string; icon: string; tab?: boolean; extra?: boolean; desc?: string };
+const NAV: NavItem[] = [
   { to: "/", label: "Trang chủ", icon: "🏠", tab: true },
   { to: "/hoc-bai", label: "Học bài", icon: "📚", tab: true },
   { to: "/tu-vung", label: "Từ vựng", icon: "🔤", tab: true },
-  { to: "/ngu-phap", label: "Ngữ pháp", icon: "📝", tab: true },
+  { to: "/ngu-phap", label: "Ngữ pháp", icon: "📝", desc: "Mẫu câu N2" },
   { to: "/kanji", label: "Kanji", icon: "字", tab: true },
-  { to: "/chuyen-de", label: "Chuyên đề", icon: "🧩", tab: true },
-  { to: "/luyen-nghe", label: "Luyện nghe", short: "Nghe", icon: "🎧", tab: true },
-  { to: "/can-on", label: "Từ cần ôn", icon: "🔁", tab: false, extra: true },
-  { to: "/luyen-tap", label: "Luyện tập", icon: "🎯", tab: true },
+  { to: "/chuyen-de", label: "Chuyên đề", icon: "🧩", desc: "Katakana, từ láy" },
+  { to: "/luyen-nghe", label: "Luyện nghe", icon: "🎧", desc: "JLPT, nhạc chill" },
+  { to: "/can-on", label: "Từ cần ôn", icon: "🔁", extra: true, desc: "Từ hay sai" },
+  { to: "/luyen-tap", label: "Luyện tập", icon: "🎯", desc: "Làm bài, thi thử" },
 ];
+/** Điện thoại: 4 mục chính ở thanh dưới, phần còn lại nằm trong "Thêm". */
+const MORE: NavItem[] = [
+  ...NAV.filter((n) => !n.tab),
+  { to: "/luyen-tap/lich-su", label: "Lịch sử", icon: "🗂", desc: "Các lần luyện tập" },
+  { to: "/cai-dat", label: "Cài đặt", icon: "⚙️", desc: "Giao diện" },
+];
+const inMore = (path: string) => MORE.some((m) => path === m.to || path.startsWith(m.to + "/")) || path.startsWith("/lam-bai");
+
+/** Bảng "Thêm" trượt lên từ dưới (kiểu ứng dụng điện thoại). */
+function MoreSheet({ open, onClose }: { open: boolean; onClose: () => void }) {
+  useEffect(() => {
+    if (!open) return;
+    const esc = (e: KeyboardEvent) => e.key === "Escape" && onClose();
+    document.addEventListener("keydown", esc);
+    document.body.classList.add("sheet-open");
+    return () => {
+      document.removeEventListener("keydown", esc);
+      document.body.classList.remove("sheet-open");
+    };
+  }, [open, onClose]);
+  if (!open) return null;
+  return (
+    <div className="sheet-wrap" onClick={onClose}>
+      <div className="sheet" role="dialog" aria-modal="true" aria-label="Thêm mục" onClick={(e) => e.stopPropagation()}>
+        <div className="sheet-grip" aria-hidden="true" />
+        <div className="sheet-h">
+          <b>Thêm</b>
+          <button className="sheet-x" aria-label="Đóng" onClick={onClose}>✕</button>
+        </div>
+        <nav className="sheet-grid" aria-label="Các mục khác">
+          {MORE.map((m) => (
+            <NavLink key={m.to} to={m.to} end={m.to === "/luyen-tap"} onClick={onClose}>
+              <span className="sheet-ico" aria-hidden="true">{m.icon}</span>
+              <b>{m.label}</b>
+              {m.desc && <small>{m.desc}</small>}
+            </NavLink>
+          ))}
+        </nav>
+      </div>
+    </div>
+  );
+}
 
 /** Menu ☰ góc phải: các trang phụ. */
 function SiteMenu() {
@@ -63,8 +106,11 @@ export function Layout() {
   const { settings } = useProgress();
   const { ready, available } = useSpeech();
   const loc = useLocation();
+  const [more, setMore] = useState(false);
+  const closeMore = useCallback(() => setMore(false), []);
 
   useEffect(() => {
+    setMore(false);
     stopSpeech();
     window.scrollTo(0, 0);
   }, [loc.pathname]);
@@ -84,7 +130,7 @@ export function Layout() {
           <Link to="/" className="brand" aria-label="Umi · về trang chủ"><Logo /></Link>
           <nav className="mainnav" aria-label="Menu chính">
             {NAV.map((n) => (
-              <NavLink key={n.to} to={n.to} end={end(n.to)} className={({ isActive }) => (isActive ? "active" : "") + ("extra" in n && n.extra ? " nav-extra" : "")}>{n.label}</NavLink>
+              <NavLink key={n.to} to={n.to} end={end(n.to)} className={({ isActive }) => (isActive ? "active" : "") + (n.extra ? " nav-extra" : "")}>{n.label}</NavLink>
             ))}
           </nav>
           <SiteMenu />
@@ -111,12 +157,22 @@ export function Layout() {
       </footer>
       <nav className="tabbar" aria-label="Menu chính">
         {NAV.filter((n) => n.tab).map((n) => (
-          <NavLink key={n.to} to={n.to} end={end(n.to)} aria-label={n.label}>
-            <span aria-hidden="true">{n.icon}</span>
-            {"short" in n ? n.short : n.label}
+          <NavLink key={n.to} to={n.to} end={end(n.to)} className={({ isActive }) => (isActive && !more ? "active" : "")}>
+            <span className="tab-ico" aria-hidden="true">{n.icon}</span>
+            {n.label}
           </NavLink>
         ))}
+        <button
+          className={more || inMore(loc.pathname) ? "active" : ""}
+          aria-haspopup="dialog"
+          aria-expanded={more}
+          onClick={() => setMore((o) => !o)}
+        >
+          <span className="tab-ico" aria-hidden="true">☰</span>
+          Thêm
+        </button>
       </nav>
+      <MoreSheet open={more} onClose={closeMore} />
       <GlobalPlayer />
       <Toast />
     </>

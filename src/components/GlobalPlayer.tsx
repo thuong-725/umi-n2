@@ -41,7 +41,7 @@ function savePos(p: Pos) {
   }
 }
 import {
-  CAT_LABEL, closePlayer, getPlayer, isStudy, setExpanded, setPlayerError, setPlaying, setRate, step, toggleRepeat, usePlayer, type Track,
+  CAT_LABEL, closePlayer, getPlayer, isStudy, setExpanded, setLoading, setNeedTap, setPlayerError, setPlaying, setRate, step, toggleRepeat, usePlayer, type Track,
 } from "../lib/player";
 import { loadYouTubeApi, ytThumb, type YTPlayer } from "../lib/youtube";
 
@@ -65,6 +65,38 @@ export function GlobalPlayer() {
   const loaded = useRef<string | null>(null);
   const cur = s.current;
   const onListen = useLocation().pathname === "/luyen-nghe";
+  const onListenRef = useRef(onListen);
+  onListenRef.current = onListen;
+
+  // ---- Kiểm tra nhạc có thật sự chạy không ----
+  // iPhone/iPad (và trình duyệt chặn tự phát) bắt buộc chạm vào chính video lần đầu.
+  // Nếu sau vài giây YouTube vẫn chưa phát, mở video ra kèm lời nhắc chạm vào.
+  const watch = useRef<number | undefined>(undefined);
+  const tapped = useRef(false); // vừa phải chạm để phát: phát được rồi thì thu lại thành đĩa
+  const startWatch = () => {
+    clearInterval(watch.current);
+    let n = 0;
+    watch.current = window.setInterval(() => {
+      const p = yt.current;
+      const st = getPlayer();
+      n++;
+      if (!p || !st.current || st.playing || st.error || !st.loading) return void clearInterval(watch.current);
+      let ps = -1;
+      try {
+        ps = p.getPlayerState();
+      } catch {
+        /* trình phát chưa sẵn sàng */
+      }
+      if (ps === 1) return void clearInterval(watch.current);
+      // Đang tải (3) thì chờ lâu hơn, mạng chậm vẫn có thể phát được.
+      if ((ps !== 3 && n >= 3) || n >= 10) {
+        clearInterval(watch.current);
+        tapped.current = true;
+        setNeedTap();
+      }
+    }, 1000);
+  };
+  useEffect(() => () => clearInterval(watch.current), []);
 
   // Rời trang Luyện nghe thì thu video lại thành đĩa (nhạc vẫn phát).
   useEffect(() => {
@@ -126,6 +158,7 @@ export function GlobalPlayer() {
       loaded.current = t.key;
       if (t.ref.kind === "playlist") p.loadPlaylist({ list: t.ref.list, listType: "playlist", index: 0 });
       else p.loadVideoById(t.ref.id);
+      startWatch();
     };
     if (yt.current) {
       load(yt.current, cur);
@@ -155,11 +188,18 @@ export function GlobalPlayer() {
             onReady: (e: { target: YTPlayer }) => {
               e.target.setPlaybackRate(getPlayer().rate);
               e.target.playVideo();
+              startWatch();
             },
             onStateChange: (e: { data: number; target: YTPlayer }) => {
               if (e.data === 1) {
                 setPlaying(true);
                 setPlayerError(null);
+                // Vừa chạm vào video để bật: nhạc giải trí hoặc đang ở trang khác thì thu lại thành đĩa.
+                if (tapped.current) {
+                  tapped.current = false;
+                  const c = getPlayer().current;
+                  if (c && (!isStudy(c.cat) || !onListenRef.current)) setTimeout(() => setExpanded(false), 900);
+                }
               } else if (e.data === 2) setPlaying(false);
               else if (e.data === 0) onEnded(e.target);
             },
@@ -206,14 +246,19 @@ export function GlobalPlayer() {
     const p = yt.current;
     if (!p) return;
     if (s.playing) p.pauseVideo();
-    else p.playVideo();
+    else {
+      p.playVideo();
+      setLoading(true);
+      startWatch();
+    }
   };
   const nextRate = () => setRate(RATES[(RATES.indexOf(s.rate) + 1) % RATES.length] ?? 1);
   const many = s.queue.length > 1;
   const thumb = cur ? ytThumb(cur.ref) : null;
   const open = s.expanded;
   // Video chỉ hiện ở trang Luyện nghe; trang khác chỉ có hộp điều khiển nhỏ (nhạc vẫn chạy).
-  const video = open && onListen;
+  // Trừ khi cần chạm vào video để bật tiếng (iPhone): lúc đó hiện video ở mọi trang.
+  const video = open && (onListen || s.needTap);
   const ti = open ? 0 : -1;
   const at = pos ? anchor(pos) : null;
 
@@ -228,12 +273,15 @@ export function GlobalPlayer() {
     >
       {/* Khi đóng hoặc ở trang khác, video vẫn nằm trong trang (đẩy ra ngoài màn hình) để nhạc không bị tắt. */}
       <div className="gp-panel glass" aria-hidden={!open}>
+        {s.needTap && video && (
+          <p className="gp-tap" role="status">👆 Chạm vào video một lần để bật tiếng (iPhone/iPad yêu cầu). Sau đó nhạc tự chạy tiếp.</p>
+        )}
         <div className="gp-video" ref={host} />
         {cur && (
           <div className="gp-bar">
             <Link className="gp-info" to={`/luyen-nghe${cur.cat === "hoi-thoai" ? "" : `?loai=${cur.cat}`}`} title={cur.title} tabIndex={ti}>
               <b>{cur.title}</b>
-              <span>{s.error ?? CAT_LABEL[cur.cat] + (s.playing ? " · đang phát" : " · tạm dừng")}</span>
+              <span>{s.error ?? CAT_LABEL[cur.cat] + (s.playing ? " · đang phát" : s.needTap ? " · chạm vào video để phát" : s.loading ? " · đang tải…" : " · tạm dừng")}</span>
             </Link>
             <div className="gp-ctl">
               {many && <button className="gp-b" tabIndex={ti} aria-label="Bài trước" onClick={() => step(-1)}>⏮</button>}
@@ -252,7 +300,7 @@ export function GlobalPlayer() {
       {cur && (
         <div className="gp-dock">
           <button
-            className={"gp-disc" + (s.playing ? " spin" : "") + (dragging ? " drag" : "")}
+            className={"gp-disc" + (s.playing ? " spin" : s.loading ? " wait" : "") + (dragging ? " drag" : "")}
             aria-label={open ? "Thu nhỏ trình phát" : `Mở trình phát: ${cur.title}`}
             title="Bấm để mở · giữ và kéo để di chuyển"
             aria-expanded={open}

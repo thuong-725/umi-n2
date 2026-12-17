@@ -59,6 +59,10 @@ export type PlayerState = {
   repeat: boolean;
   rate: number;
   error: string | null;
+  /** Đã gửi lệnh phát nhưng YouTube chưa báo là đang chạy. */
+  loading: boolean;
+  /** Trình duyệt chặn tự phát (iPhone/iPad): cần chạm vào video một lần. */
+  needTap: boolean;
 };
 
 let state: PlayerState = {
@@ -70,6 +74,8 @@ let state: PlayerState = {
   repeat: false,
   rate: 1,
   error: null,
+  loading: false,
+  needTap: false,
 };
 const subs = new Set<() => void>();
 function set(patch: Partial<PlayerState>) {
@@ -120,7 +126,7 @@ export function play(t: Track, opts: { shuffle?: boolean } = {}) {
   const keys = tracksOf(t.cat).map((x) => x.key);
   const rest = keys.filter((k) => k !== t.key);
   const queue = [t.key, ...(opts.shuffle ? shuffled(rest) : [...rest.slice(keys.indexOf(t.key)), ...rest.slice(0, keys.indexOf(t.key))])];
-  set({ current: t, queue, playing: true, error: null, expanded: isStudy(t.cat), rate: isStudy(t.cat) ? state.rate : 1 });
+  set({ current: t, queue, playing: false, loading: true, error: null, expanded: isStudy(t.cat) || state.needTap, rate: isStudy(t.cat) ? state.rate : 1 });
 }
 export function playAll(cat: ListenCat, shuffle = false) {
   const ts = tracksOf(cat);
@@ -134,11 +140,18 @@ export function step(dir: 1 | -1) {
   const i = queue.indexOf(current.key);
   const k = queue[(i + dir + queue.length) % queue.length];
   const t = library.find((x) => x.key === k);
-  if (t) set({ current: t, playing: true, error: null });
+  if (t) set({ current: t, playing: false, loading: true, error: null });
 }
-export const setPlaying = (playing: boolean) => state.playing !== playing && set({ playing });
+/** Chỉ gọi theo sự kiện thật của YouTube, để đĩa không quay khi chưa có tiếng. */
+export function setPlaying(playing: boolean) {
+  if (playing) {
+    if (!state.playing || state.loading || state.needTap) set({ playing: true, loading: false, needTap: false });
+  } else if (state.playing) set({ playing: false });
+}
+export const setLoading = (loading: boolean) => state.loading !== loading && set({ loading });
+export const setNeedTap = () => !state.needTap && set({ needTap: true, loading: false, expanded: true });
 export const setExpanded = (expanded: boolean) => set({ expanded });
 export const toggleRepeat = () => set({ repeat: !state.repeat });
 export const setRate = (rate: number) => set({ rate });
 export const setPlayerError = (error: string | null) => set({ error });
-export const closePlayer = () => set({ current: null, playing: false, expanded: false, error: null });
+export const closePlayer = () => set({ current: null, playing: false, expanded: false, error: null, loading: false, needTap: false });
