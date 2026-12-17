@@ -12,7 +12,10 @@ const SHORTCUTS = [
   { to: "/tu-vung", icon: "🔤", t: "Từ vựng", d: "Tra cứu mọi từ đã có" },
   { to: "/ngu-phap", icon: "📝", t: "Ngữ pháp", d: "110 mẫu N2 theo bài" },
   { to: "/can-on", icon: "🔁", t: "Từ cần ôn", d: "Đến hạn, hay sai, chưa thuộc" },
+  { to: "/kanji", icon: "字", t: "Kanji", d: "455 chữ Hán N2 theo chương" },
+  { to: "/chuyen-de", icon: "🧩", t: "Chuyên đề", d: "Katakana, từ láy, từ dễ nhầm" },
   { to: "/luyen-tap", icon: "🎯", t: "Luyện tập", d: "Trắc nghiệm, nghe, thi thử" },
+  { to: "/luyen-nghe", icon: "🎧", t: "Luyện nghe", d: "Video YouTube & nhạc chill" },
 ];
 
 function ContinueCard() {

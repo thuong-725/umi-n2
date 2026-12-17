@@ -8,6 +8,7 @@ import { VocabPage, WordPage } from "./pages/VocabPage";
 import { GrammarPage, GrammarPointPage } from "./pages/GrammarPage";
 import { KanjiDetail, KanjiPage } from "./pages/KanjiPage";
 import { TopicPage, TopicsPage } from "./pages/TopicsPage";
+import { ListeningPage } from "./pages/ListeningPage";
 import { NeedReviewPage } from "./pages/NeedReview";
 import { ExamPage, HistoryPage, PracticePage, SessionPage } from "./pages/Practice";
 import { ForgotPage, LoginPage, RegisterPage, RequireAuth, ResetPage } from "./pages/Auth";
@@ -36,6 +37,7 @@ export function App() {
           <Route path="kanji/:char" element={<KanjiDetail />} />
           <Route path="chuyen-de" element={<TopicsPage />} />
           <Route path="chuyen-de/:slug" element={<TopicPage />} />
+          <Route path="luyen-nghe" element={<ListeningPage />} />
           <Route path="can-on" element={<NeedReviewPage />} />
           <Route path="luyen-tap" element={<PracticePage />} />
           <Route path="luyen-tap/thi-thu" element={<ExamPage />} />

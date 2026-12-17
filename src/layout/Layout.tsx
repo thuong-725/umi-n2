@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, NavLink, Outlet, useLocation, useNavigate } from "react-router-dom";
 import { Effects } from "../components/Effects";
+import { GlobalPlayer } from "../components/GlobalPlayer";
 import { Logo } from "../components/Logo";
 import { Toast } from "../components/ui";
 import { answerMerge, signOut, useAuth, viError } from "../lib/auth";
@@ -25,7 +26,8 @@ const NAV = [
   { to: "/ngu-phap", label: "Ngữ pháp", icon: "📝", tab: true },
   { to: "/kanji", label: "Kanji", icon: "字", tab: true },
   { to: "/chuyen-de", label: "Chuyên đề", icon: "🧩", tab: true },
-  { to: "/can-on", label: "Từ cần ôn", icon: "🔁", tab: false },
+  { to: "/luyen-nghe", label: "Luyện nghe", icon: "🎧", tab: false },
+  { to: "/can-on", label: "Từ cần ôn", icon: "🔁", tab: false, extra: true },
   { to: "/luyen-tap", label: "Luyện tập", icon: "🎯", tab: true },
 ];
 
@@ -81,6 +83,7 @@ function AccountMenu() {
       {open && (
         <div className="menu glass" role="menu">
           {user && <div className="menu-h"><b>{user.displayName}</b><span>{user.email}</span><span className="sync-s">{SYNC_LABEL[sync]}</span></div>}
+          <Link role="menuitem" to="/luyen-nghe">🎧 Luyện nghe & nhạc chill</Link>
           <Link role="menuitem" to="/can-on">🔁 Từ cần ôn</Link>
           <Link role="menuitem" to="/luyen-tap/lich-su">🗂 Lịch sử luyện tập</Link>
           {user ? (
@@ -132,7 +135,7 @@ export function Layout() {
           <Link to="/" className="brand" aria-label="Umi · về trang chủ"><Logo /></Link>
           <nav className="mainnav" aria-label="Menu chính">
             {NAV.map((n) => (
-              <NavLink key={n.to} to={n.to} end={end(n.to)} className={({ isActive }) => (isActive ? "active" : "") + (n.tab ? "" : " nav-extra")}>{n.label}</NavLink>
+              <NavLink key={n.to} to={n.to} end={end(n.to)} className={({ isActive }) => (isActive ? "active" : "") + ("extra" in n && n.extra ? " nav-extra" : "")}>{n.label}</NavLink>
             ))}
           </nav>
           <AccountMenu />
@@ -176,6 +179,7 @@ export function Layout() {
       >
         Máy này có tiến độ học từ lúc bạn chưa đăng nhập. Umi sẽ gộp vào tài khoản: mỗi từ lấy hộp ôn cao hơn và cộng dồn số lần đúng/sai.
       </Modal>
+      <GlobalPlayer />
       <Toast />
     </>
   );

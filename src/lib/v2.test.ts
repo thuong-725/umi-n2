@@ -223,3 +223,33 @@ describe("chuyên đề", async () => {
     expect(new Set(ws.map((w) => w.id)).size).toBe(80);
   });
 });
+
+describe("link YouTube", async () => {
+  const { parseYouTube, ytKey } = await import("./youtube");
+  const id = "abcDEF12345";
+  it("đọc được các dạng link video", () => {
+    for (const u of [
+      `https://www.youtube.com/watch?v=${id}`,
+      `https://youtube.com/watch?v=${id}&t=30s`,
+      `https://m.youtube.com/watch?v=${id}`,
+      `https://youtu.be/${id}?si=xyz`,
+      `https://www.youtube.com/shorts/${id}`,
+      `https://www.youtube.com/live/${id}`,
+      `https://www.youtube.com/embed/${id}`,
+      `youtube.com/watch?v=${id}`,
+      id,
+    ]) expect(parseYouTube(u), u).toEqual({ kind: "video", id });
+  });
+  it("đọc playlist và video trong playlist", () => {
+    const list = "PLabcdefghijklmnop";
+    expect(parseYouTube(`https://www.youtube.com/playlist?list=${list}`)).toEqual({ kind: "playlist", list });
+    expect(parseYouTube(`https://music.youtube.com/playlist?list=${list}`)).toEqual({ kind: "playlist", list });
+    expect(parseYouTube(`https://www.youtube.com/watch?v=${id}&list=${list}`)).toEqual({ kind: "video", id, list });
+  });
+  it("từ chối link không phải YouTube", () => {
+    for (const u of ["https://vimeo.com/123", "https://example.com/watch?v=abcDEF12345", "xin chào", "https://www.youtube.com/@kenh"]) expect(parseYouTube(u), u).toBeNull();
+  });
+  it("khoá trùng nhau cho cùng một video", () => {
+    expect(ytKey(parseYouTube(`https://youtu.be/${id}`)!)).toBe(ytKey(parseYouTube(`https://www.youtube.com/watch?v=${id}&t=5`)!));
+  });
+});

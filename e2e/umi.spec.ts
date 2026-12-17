@@ -73,6 +73,31 @@ test.describe("khách (chưa đăng nhập)", () => {
     await expect(page).toHaveURL(/\/lam-bai$/);
   });
 
+  test("Luyện nghe: thêm link, đĩa nhạc nổi theo sang trang khác, bấm tắt thì biến mất", async ({ page }) => {
+    await page.goto("/luyen-nghe?loai=nhac");
+    await page.getByLabel("Link YouTube (video hoặc playlist)").fill("https://youtu.be/dQw4w9WgXcQ");
+    await page.getByLabel("Tên hiển thị (không bắt buộc)").fill("Bài thử");
+    await page.getByRole("button", { name: "＋ Thêm" }).click();
+    await expect(page.getByRole("listitem").filter({ hasText: "Bài thử" })).toBeVisible();
+    // thêm trùng thì báo lỗi
+    await page.getByLabel("Link YouTube (video hoặc playlist)").fill("https://www.youtube.com/watch?v=dQw4w9WgXcQ");
+    await page.getByRole("button", { name: "＋ Thêm" }).click();
+    await expect(page.getByText("Link này đã có trong danh sách.")).toBeVisible();
+    await page.getByRole("button", { name: "Phát Bài thử" }).click();
+    const disc = page.getByRole("button", { name: /trình phát/ });
+    await expect(disc).toBeVisible();
+    // chuyển trang trong app: đĩa vẫn còn
+    if (mobile(page)) await page.getByRole("navigation", { name: "Menu chính" }).last().getByRole("link", { name: /Kanji/ }).click();
+    else await page.getByRole("navigation", { name: "Menu chính" }).first().getByRole("link", { name: "Kanji" }).click();
+    await expect(page).toHaveURL(/\/kanji$/);
+    await expect(disc).toBeVisible();
+    await page.getByRole("button", { name: "Tắt nhạc" }).click();
+    await expect(disc).toBeHidden();
+    // danh sách được lưu lại sau khi tải lại trang
+    await page.goto("/luyen-nghe?loai=nhac");
+    await expect(page.getByRole("listitem").filter({ hasText: "Bài thử" })).toBeVisible();
+  });
+
   test("thi thử: nộp bài và xem trong lịch sử", async ({ page }) => {
     await page.goto("/luyen-tap");
     await page.getByRole("button", { name: "Bắt đầu thi thử" }).click();

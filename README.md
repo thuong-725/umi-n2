@@ -104,6 +104,7 @@ Cấu trúc dữ liệu:
 - `src/data/lessons.json`: danh sách bài (`kind`: `vocab` | `grammar`).
 - `src/data/vocab/lesson-XX.json`: từ vựng.
 - `src/data/grammar/lesson-1XX.json`: mẫu ngữ pháp (bài 101–109 = Unit 01–09). Câu ví dụ tự biên soạn.
+- `src/data/listening.json`: các link YouTube có sẵn cho trang Luyện nghe, gồm `nghe` (luyện nghe tiếng Nhật) và `nhac` (nhạc chill). Mỗi mục là `{ "url": "https://youtu.be/…", "title": "…" }`. Link người học tự thêm trên trang thì chỉ lưu trên máy của họ.
 - `src/data/kanji.json`: 455 chữ Kanji N2 (18 chương, 161 bài). Mỗi chữ có các trường `char`, `chapter`, `lesson`, `hanViet`, `on`, `kun`, `meaning`, `words`. File này được tải riêng khi mở trang `/kanji`. `npm run check-data` cũng kiểm tra file này.
 - `src/data/confusables.json`: cặp từ dễ nhầm (không làm đáp án nhiễu của nhau ở dạng Tình huống).
 
